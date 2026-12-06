@@ -1,1 +1,164 @@
 # search-r1-8803-drl
+
+A small-scale, self-written replication of **Search-R1** (Jin et al., COLM 2025,
+[arXiv 2503.09516](https://arxiv.org/abs/2503.09516)): an LLM learns with
+outcome-only RL when and what to search while it reasons.
+
+This repo is the baseline: GRPO, exact-match reward, retrieved-token loss
+masking. It does not use verl, vLLM or the authors' code.
+
+| | Paper | Here |
+| --- | --- | --- |
+| Policy | Qwen2.5-3B / 7B | Qwen2.5-1.5B-Instruct, full fine-tuning |
+| RL | PPO (default), GRPO | GRPO, G = 5, β = 0.001, clip 0.2, lr 1e-6 |
+| Retriever | E5 over 2018 Wikipedia (21M passages) | BM25 over ~59k HotpotQA / 2Wiki context paragraphs, top-3 |
+| Training data | NQ + HotpotQA | 4,800 HotpotQA questions |
+| Evaluation | 7 QA sets, EM | 1,000 HotpotQA dev + 1,000 2Wiki dev, EM |
+| Budget | 500 steps × 512, 8×H100 | 150 steps × (32 questions × 5 rollouts), 1×A100 |
+| Search budget | 4 actions in total | up to 4 searches, then one answer-only turn |
+
+## Where things are
+
+```
+searchr1/
+  rollout.py    multi-turn generation with search; Trajectory.loss_mask is the paper's mask
+  grpo.py       group advantages, clipped policy loss + KL on masked tokens, the update
+  rewards.py    reward(em, n_search); add reward variants here
+  retriever.py  BM25 search and passage formatting
+  em.py         answer extraction and exact match (shared by training and evaluation)
+  prompts.py    the paper's prompt template and the two baseline templates
+  data.py       fixed question subsets and the shared corpus
+  train.py      training CLI
+  eval.py       evaluation CLI: no_search | rag | search_r1
+configs/        baseline.yaml (A100), smoke.yaml (laptop)
+scripts/        prefetch.py, build_corpus.py, plot_curves.py, pace_*.sbatch
+tests/          unit tests; no model download needed
+docs/           design and implementation plan
+```
+
+**The loss mask.** A rollout is a list of token segments, each flagged as
+written by the model or inserted by the environment (retrieved passages, the
+rethink message). `Trajectory.loss_mask` in `rollout.py` turns those flags
+into the mask; `selected_logprobs` in `grpo.py` is the only place it is
+applied, for both the policy term and the KL term. `mask_retrieved=false`
+turns it off for the ablation.
+
+## Setup
+
+Python 3.11.
+
+```bash
+python -m venv .venv && source .venv/bin/activate
+# On a GPU cluster: first install the torch 2.15.0 build that matches the
+# cluster's CUDA version (see the install selector on pytorch.org), then:
+pip install -r requirements.txt
+```
+
+Download the model and build the data once, on a machine with internet (on a
+cluster: a login node). Everything afterwards runs offline.
+
+```bash
+export HF_HOME=$PWD/hf_cache
+python scripts/prefetch.py --model Qwen/Qwen2.5-1.5B-Instruct --data-dir data
+```
+
+This writes `data/train.jsonl` (4,800), `data/hotpot_dev.jsonl` (1,000),
+`data/2wiki_dev.jsonl` (1,000) and `data/corpus.jsonl`. The subsets are fixed
+by `--data-seed` (default 0) and do not depend on the training seed.
+
+## Tests
+
+```bash
+python -m pytest tests -q
+```
+
+## Train
+
+Run the 3-step shakedown first. It exercises bf16, checkpointing and memory
+on the real GPU and saves a checkpoint; look at `gpu_mem_gb` in the log.
+
+```bash
+export HF_HOME=$PWD/hf_cache HF_HUB_OFFLINE=1
+python -m searchr1.train --config configs/baseline.yaml --max-steps 3 --out-dir runs/shakedown
+```
+
+A full run (about 150 steps):
+
+```bash
+python -m searchr1.train --config configs/baseline.yaml --seed 0 --out-dir runs/baseline_s0
+```
+
+On Slurm, edit the placeholders in `scripts/pace_train.sbatch`, then:
+
+```bash
+sbatch --export=ALL,SEED=0,MAX_STEPS=3,RUN=shakedown scripts/pace_train.sbatch
+sbatch --export=ALL,SEED=0 scripts/pace_train.sbatch
+```
+
+Any config value can be overridden as `key=value` after the options, for
+example `lr=5e-6 token_budget=16384`.
+
+Each run directory holds:
+
+- `config.json`: the resolved configuration.
+- `log.jsonl`: one line per step. `reward`, `searches`, `answered_rate`,
+  `model_tokens` describe the rollouts; `loss`, `kl`, `clip_frac`,
+  `grad_norm` the update; `ratio_dev_first` should stay near 0 (the
+  policy-gradient ratio before the first update of a step).
+- `rollouts/step_XXXX.txt`: a few full rollouts with model and environment
+  segments labelled.
+- `ckpt/step_XXXX/`: weights only, bf16 (about 3 GB for 1.5B). There is no
+  resume; a killed run is restarted.
+
+Memory: `token_budget` is the padded size of one training micro-batch. The
+default (8192) is meant for a 40 GB A100; raise it on an 80 GB card. If the
+first learning signs are missing (reward and `searches` flat), the first
+knobs are `lr`, then the model size.
+
+## Evaluate
+
+Greedy decoding. Each call writes a JSON with a summary (EM, searches per
+question, answered rate, overall and by question type) and one record per
+question.
+
+```bash
+# inference baselines on the untrained model
+python -m searchr1.eval --config configs/baseline.yaml --mode no_search --dataset hotpot_dev --out results/no_search_hotpot_dev.json
+python -m searchr1.eval --config configs/baseline.yaml --mode rag       --dataset hotpot_dev --out results/rag_hotpot_dev.json
+# a trained checkpoint
+python -m searchr1.eval --config configs/baseline.yaml --mode search_r1 \
+    --model runs/baseline_s0/ckpt/step_0150 --dataset hotpot_dev --out results/baseline_s0_hotpot_dev.json
+```
+
+`--dataset 2wiki_dev` gives the out-of-domain set; `scripts/pace_eval.sbatch`
+runs both. `--mode search_r1` without `--model` evaluates the untrained
+model with the search prompt. An answer only counts if it is inside
+`<answer>` tags, in every mode; check `answered_rate` before reading a low
+EM as a wrong-answer problem.
+
+## Plot
+
+```bash
+python scripts/plot_curves.py runs/baseline_s0/log.jsonl runs/baseline_s1/log.jsonl --out curves.png
+```
+
+## Laptop smoke test
+
+`configs/smoke.yaml` runs two tiny steps with Qwen2.5-0.5B-Instruct on CPU
+(about 2 minutes). It checks the pipeline, not learning.
+
+```bash
+python scripts/prefetch.py --model Qwen/Qwen2.5-0.5B-Instruct --data-dir data
+python -m searchr1.train --config configs/smoke.yaml
+```
+
+## Known limitations
+
+- Small model, few steps, one GPU: results are for comparing configurations
+  under identical settings, not for matching the paper's numbers.
+- The corpus is built from the context paragraphs of the questions we train
+  and evaluate on, so every gold paragraph is present and retrieval is much
+  easier than over open Wikipedia.
+- BM25 instead of a dense retriever.
+- Full fine-tuning at 1.5B on a single A100 has only been exercised here at
+  0.5B on CPU; the shakedown run is the first test on real hardware.
