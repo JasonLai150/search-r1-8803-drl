@@ -1,0 +1,35 @@
+# Pipeline check on a laptop (no CUDA): tiny model, tiny batch, two steps.
+# Not a training configuration. Runs on CPU: full fine-tuning of even the
+# 0.5B model plus a reference copy does not fit a 16 GB Mac's GPU memory.
+model_name: Qwen/Qwen2.5-0.5B-Instruct
+data_dir: data
+out_dir: runs/smoke
+device: cpu
+seed: 0
+
+steps: 2
+questions_per_step: 2
+group_size: 2
+minibatches_per_step: 2
+
+lr: 1.0e-6
+warmup_ratio: 0.285
+weight_decay: 0.01
+max_grad_norm: 1.0
+
+clip_eps: 0.2
+beta: 0.001
+mask_retrieved: true
+reward: em
+
+top_k: 3
+max_search_actions: 4
+max_new_tokens_per_turn: 64
+max_seq_len: 2048
+max_passage_words: 50
+
+token_budget: 1024
+gen_batch_size: 4
+
+ckpt_every: 2
+log_rollouts_every: 1

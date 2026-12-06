@@ -1,0 +1,15 @@
+# Versions the code was written and smoke-tested against (Python 3.11).
+# On the cluster, install torch first with the build that matches its CUDA
+# (see README), then: pip install -r requirements.txt
+torch==2.15.0
+transformers==5.26.0
+tokenizers==0.23.3
+safetensors==0.8.0
+huggingface-hub==2.6.0
+datasets==5.2.0
+bm25s==0.3.17
+PyStemmer==3.1.0
+numpy==2.4.6
+PyYAML==6.0.4
+matplotlib==3.11.2
+pytest==9.2.0

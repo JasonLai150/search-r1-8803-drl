@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+
+# Generated: datasets, corpus, model cache, run outputs
+data/
+hf_cache/
+runs/
+results/
+*.png
