@@ -109,7 +109,8 @@ question had both a right and a wrong rollout.
 
 Outputs go to `runs/<RUN>_s<SEED>/` and Slurm logs to `logs/`. Set `GPUS="a100"`
 to restrict the GPU types, `EXTRA="key=value ..."` for config overrides, and
-`MAIL_USER=you@example.com` to be emailed when a job ends or fails.
+`MAIL_USER=you@example.com` to be emailed when the run ends or fails (the
+spare copies are cancelled silently).
 
 Any config value can be overridden as `key=value` after the options, for
 example `lr=5e-6 token_budget=16384`.
@@ -126,10 +127,18 @@ Each run directory holds:
 - `ckpt/step_XXXX/`: weights only, bf16 (about 3 GB for 1.5B). There is no
   resume; a killed run is restarted.
 
-Memory: `token_budget` is the padded size of one training micro-batch. The
-default (8192) is meant for a 40 GB A100; raise it on an 80 GB card. If the
-first learning signs are missing (reward and `searches` flat), the first
-knobs are `lr`, then the model size.
+Memory: full fine-tuning of the 1.5B model holds about 28 GB before any
+batch is processed (fp32 weights, gradients, two AdamW moments, the bf16
+reference copy). On top of that, `token_budget` is the padded size of one
+training micro-batch and `gen_token_budget` the padded size (context plus
+new tokens) of one `generate()` call. Both only change how the work is split
+into batches. `log.jsonl` records `rollout_mem_gb` and `update_mem_gb` per
+step, and the shakedown check warns above 85% of the card. If the pipeline's
+shakedown runs out of memory it retries once with both budgets halved
+(`LOW_MEMORY`) and keeps them for the full run.
+
+If the first learning signs are missing (reward and `searches` flat), the
+first knobs are `lr`, then the model size.
 
 ## Evaluate
 

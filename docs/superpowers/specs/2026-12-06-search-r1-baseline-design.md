@@ -251,6 +251,26 @@ question type, mean searches overall and by type, and a per-question record
 - Not exercised here: CUDA, bf16 autocast, and the 1.5B model. The 3-step
   shakedown on the cluster is the first test of those.
 
+## Notes from the first cluster run (2026-12-06)
+
+- transformers 5.x replaces some layers with compiled kernels downloaded
+  from the Hub on Linux/CUDA, again at every `train()`/`eval()` switch. The
+  compute nodes are offline, so the first shakedown crashed at
+  `model.train()`. Models are now loaded with `use_kernels=False`, which
+  also keeps sampling and the update on the same code path.
+- The Blackwell allocation is a 48 GB slice, not the full 96 GB card. The
+  update ran out of memory there. Changes: the vocabulary projection is
+  chunked and recomputed in the backward pass, AdamW uses the per-tensor
+  implementation, gradients are freed after the update, and `generate()`
+  batches are bounded by `gen_token_budget`.
+- Untrained Qwen2.5-1.5B-Instruct follows the tag format when decoding
+  greedily: 90% of HotpotQA dev rollouts end in an `<answer>` tag with 0.94
+  searches per question (EM 0.058; no-search 0.074, naive RAG 0.172).
+- With those changes the shakedown passed on the 48 GB slice: 85 s per step
+  (rollout 57 s, update 28 s), peak memory 35.5 GB (rollout 35.5, update
+  31.4), 73% of sampled rollouts ending in an `<answer>` tag, 0.79 searches
+  per rollout.
+
 ## Left to the builder
 
 - Micro-batch size and length bucketing for the A100.

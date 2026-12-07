@@ -27,6 +27,10 @@ set -euo pipefail
 # the first copy to start cancels the ones still waiting, and a copy that
 # starts while an older one is already running steps aside.
 if [ -n "${RACE:-}" ]; then
+  # Silence the spare copies first, so only the copy that runs sends mail.
+  for spare in $(squeue -h -u "$USER" --name "$SLURM_JOB_NAME" -t PENDING -o %i); do
+    scontrol update JobId="$spare" MailType=NONE || true
+  done
   scancel -u "$USER" --name "$SLURM_JOB_NAME" --state=PENDING || true
   oldest=$(squeue -h -u "$USER" --name "$SLURM_JOB_NAME" -t RUNNING -o %i | sort -n | head -1)
   if [ -n "$oldest" ] && [ "$oldest" != "$SLURM_JOB_ID" ]; then
@@ -43,6 +47,7 @@ source .venv/bin/activate                       # EDIT: or your conda env
 export HF_HOME=${HF_HOME:-$REPO/hf_cache}       # EDIT: put this on scratch if home is small
 export HF_HUB_OFFLINE=1
 export TOKENIZERS_PARALLELISM=false
+export PYTORCH_CUDA_ALLOC_CONF=${PYTORCH_CUDA_ALLOC_CONF:-expandable_segments:True}
 
 SEED=${SEED:-0}
 CONFIG=${CONFIG:-configs/baseline.yaml}

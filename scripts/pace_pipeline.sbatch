@@ -25,6 +25,10 @@
 set -uo pipefail
 
 if [ -n "${RACE:-}" ]; then
+  # Silence the spare copies first, so only the copy that runs sends mail.
+  for spare in $(squeue -h -u "$USER" --name "$SLURM_JOB_NAME" -t PENDING -o %i); do
+    scontrol update JobId="$spare" MailType=NONE || true
+  done
   scancel -u "$USER" --name "$SLURM_JOB_NAME" --state=PENDING || true
   oldest=$(squeue -h -u "$USER" --name "$SLURM_JOB_NAME" -t RUNNING -o %i | sort -n | head -1)
   if [ -n "$oldest" ] && [ "$oldest" != "$SLURM_JOB_ID" ]; then
@@ -40,6 +44,7 @@ source .venv/bin/activate
 export HF_HOME=${HF_HOME:-$REPO/hf_cache}
 export HF_HUB_OFFLINE=1
 export TOKENIZERS_PARALLELISM=false
+export PYTORCH_CUDA_ALLOC_CONF=${PYTORCH_CUDA_ALLOC_CONF:-expandable_segments:True}
 
 SEED=${SEED:-0}
 CONFIG=${CONFIG:-configs/baseline.yaml}
@@ -62,9 +67,25 @@ stamp "node $(hostname), job $SLURM_JOB_ID"
 nvidia-smi
 python -c "import torch; print('torch', torch.__version__, 'cuda', torch.version.cuda, torch.cuda.get_device_name(0))" || exit 1
 
+# A queue wait is expensive, so one out-of-memory failure gets a second try
+# with smaller batches. These two settings change how the work is split into
+# batches, not what is computed; the full run then uses them too.
+LOW_MEMORY=${LOW_MEMORY:-"token_budget=4096 gen_token_budget=80000"}
+shakedown() {  # shakedown [key=value ...]
+  rm -rf "$SHAKE"
+  python -m searchr1.train --config "$CONFIG" --seed "$SEED" --max-steps 3 --out-dir "$SHAKE" "$@" 2>&1 \
+    | tee "logs/${SLURM_JOB_NAME}-${SLURM_JOB_ID}.shakedown.txt"
+}
+
 stamp "1/4 shakedown (3 steps)"
-python -m searchr1.train --config "$CONFIG" --seed "$SEED" --max-steps 3 --out-dir "$SHAKE" $EXTRA
+shakedown $EXTRA
 train_status=$?
+if [ $train_status -ne 0 ] && grep -q "OutOfMemoryError" "logs/${SLURM_JOB_NAME}-${SLURM_JOB_ID}.shakedown.txt"; then
+  EXTRA="$EXTRA $LOW_MEMORY"
+  stamp "1/4 out of GPU memory: retrying the shakedown with $LOW_MEMORY"
+  shakedown $EXTRA
+  train_status=$?
+fi
 
 stamp "2/4 checks"
 status=1

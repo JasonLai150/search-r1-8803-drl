@@ -9,8 +9,8 @@
 #   scripts/pace_submit.sh eval MODE=rag NAME=rag
 #   scripts/pace_submit.sh eval MODE=search_r1 NAME=baseline_s0 MODEL=runs/baseline_s0/ckpt/step_0150
 #
-# MAIL_USER=you@example.com emails you when a copy ends or fails. Every copy
-# mails, so the copies cancelled by the winner each send a "cancelled" note.
+# MAIL_USER=you@example.com emails you when the run ends or fails. The copy
+# that starts turns mail off on the spare copies before cancelling them.
 #
 # GPUS picks the types to try (default below: every type on PACE-ICE with at
 # least 40 GB that had a queue estimate before the deadline).
