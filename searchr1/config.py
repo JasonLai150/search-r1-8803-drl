@@ -43,7 +43,8 @@ class Config:
 
     # Memory
     token_budget: int = 8192  # padded tokens per training micro-batch
-    gen_batch_size: int = 160  # sequences per generate() call
+    gen_batch_size: int = 160  # most sequences per generate() call
+    gen_token_budget: int = 160_000  # most padded tokens (context + new) per generate() call
 
     # Logging
     ckpt_every: int = 50

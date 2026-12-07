@@ -103,7 +103,8 @@ def main(argv=None) -> None:
     rng.shuffle(order)  # question order depends on the run seed; the subset does not
 
     generator = HFGenerator(model, tokenizer, cfg)
-    optimizer = torch.optim.AdamW(model.parameters(), lr=cfg.lr, weight_decay=cfg.weight_decay)
+    # foreach=False: the batched implementation makes model-sized temporaries in step().
+    optimizer = torch.optim.AdamW(model.parameters(), lr=cfg.lr, weight_decay=cfg.weight_decay, foreach=False)
     scheduler = make_scheduler(optimizer, cfg)
 
     log_path = os.path.join(cfg.out_dir, "log.jsonl")
@@ -114,11 +115,16 @@ def main(argv=None) -> None:
         batch = [q for q in questions for _ in range(cfg.group_size)]  # G rollouts per question
 
         t0 = time.time()
+        if device.type == "cuda":
+            torch.cuda.reset_peak_memory_stats()
         trajs = run_rollouts(generator, tokenizer, retriever, batch, SEARCH_R1_TEMPLATE, cfg, sample=True)
         ems = [exact_match(t.answer, t.example.answers) for t in trajs]
         rewards = [compute_reward(cfg.reward, em, t.n_search) for em, t in zip(ems, trajs)]
         t1 = time.time()
         free_memory(device)
+        if device.type == "cuda":
+            rollout_mem = torch.cuda.max_memory_allocated()
+            torch.cuda.reset_peak_memory_stats()
         lr = scheduler.get_last_lr()[0]
         update = grpo_step(model, ref_model, optimizer, scheduler, trajs, rewards, cfg, rng, pad_id)
         free_memory(device)
@@ -127,7 +133,11 @@ def main(argv=None) -> None:
         record = {"step": step, **rollout_stats(trajs, ems, rewards), **update, "lr": lr,
                   "rollout_s": round(t1 - t0, 1), "update_s": round(t2 - t1, 1)}
         if device.type == "cuda":
-            record["gpu_mem_gb"] = round(torch.cuda.max_memory_allocated() / 2**30, 2)
+            update_mem = torch.cuda.max_memory_allocated()
+            record["rollout_mem_gb"] = round(rollout_mem / 2**30, 2)
+            record["update_mem_gb"] = round(update_mem / 2**30, 2)
+            record["gpu_mem_gb"] = round(max(rollout_mem, update_mem) / 2**30, 2)
+            record["gpu_total_gb"] = round(torch.cuda.get_device_properties(device).total_memory / 2**30, 2)
         with open(log_path, "a") as f:
             f.write(json.dumps(record) + "\n")
         print(f"step {step:4d} reward {record['reward']:.3f} searches {record['searches']:.2f} "

@@ -117,6 +117,27 @@ def test_selected_logprobs_match_a_full_forward_pass():
     assert torch.allclose(got, torch.stack(expected), atol=1e-5)
 
 
+def test_chunked_projection_gives_the_same_values_and_gradients(monkeypatch):
+    import searchr1.grpo as grpo
+
+    trajs = [traj(1), traj(2, pieces=((2, True), (9, False), (7, True), (4, False)))]
+    batch = collate([t.input_ids() for t in trajs], [t.loss_mask(True) for t in trajs], PAD)
+
+    def run(chunk):
+        monkeypatch.setattr(grpo, "LOGIT_CHUNK", chunk)
+        model = tiny_model().train()
+        logp = selected_logprobs(model, *batch)
+        (logp * torch.arange(1, logp.numel() + 1)).sum().backward()
+        return logp.detach(), torch.cat([p.grad.flatten() for p in model.parameters()])
+
+    whole, whole_grad = run(10_000)
+    for chunk in (1, 4, 17):  # 17 tokens are selected: uneven chunks and an exact fit
+        logp, grad = run(chunk)
+        assert torch.allclose(logp, whole, atol=1e-6)
+        assert torch.allclose(grad, whole_grad, atol=1e-5)
+    assert whole.numel() == 17 and whole_grad.abs().sum() > 0
+
+
 def test_retrieved_tokens_never_reach_the_loss():
     """Same trajectory, mask on vs off: the selected set is exactly the model
     tokens vs everything after the prompt."""

@@ -27,9 +27,10 @@ max_new_tokens_per_turn: 256
 max_seq_len: 4096
 max_passage_words: 150
 
-# Sized for a 40 GB A100. On an 80 GB card, 16384 is safe.
+# Batch sizes for memory only (see README, Memory). Meant for a 48 GB card.
 token_budget: 8192
 gen_batch_size: 160
+gen_token_budget: 160000
 
 ckpt_every: 50
 log_rollouts_every: 10

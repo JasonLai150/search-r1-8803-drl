@@ -5,7 +5,7 @@ from searchr1.config import Config
 from searchr1.data import Example
 from searchr1.prompts import RAG_TEMPLATE, RETHINK_TEXT, SEARCH_R1_TEMPLATE
 from searchr1.retriever import BM25Retriever
-from searchr1.rollout import parse_action, run_rollouts, trim_generated
+from searchr1.rollout import generation_batches, parse_action, run_rollouts, trim_generated
 
 CORPUS = [
     {"title": "Curious (fragrance)", "text": "Curious is a fragrance by Britney Spears."},
@@ -223,3 +223,21 @@ def test_rag_prompt_carries_the_top_passages(retriever):
                         max_search_actions=0, passages_for_prompt=True)
     assert '<information>Doc 1(Title: "Dogs") Dogs are great pets.</information>' in tok.decode(t.prompt_ids)
     assert t.answer == "yes" and t.n_search == 0
+
+
+# --- generation batches -----------------------------------------------------
+
+def test_generation_batches_respect_count_and_token_budget():
+    lengths = [900, 100, 120, 110, 4000, 950, 105, 3000]
+    batches = generation_batches(lengths, max_count=3, token_budget=2000)
+    assert sorted(i for b in batches for i in b) == list(range(len(lengths)))
+    for b in batches:
+        assert len(b) <= 3
+        assert len(b) == 1 or len(b) * max(lengths[i] for i in b) <= 2000
+    assert [4] in batches and [7] in batches  # longer than the budget: alone
+    assert batches[0] == [1, 6, 3]  # shortest first, similar lengths together
+
+
+def test_generation_batches_without_a_binding_budget_are_plain_chunks():
+    assert [len(b) for b in generation_batches([10] * 7, max_count=3, token_budget=10**9)] == [3, 3, 1]
+    assert generation_batches([], 3, 100) == []

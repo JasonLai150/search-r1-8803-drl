@@ -10,8 +10,11 @@ import math
 import random
 
 import torch
+from torch.utils.checkpoint import checkpoint
 
 from .modeling import autocast_ctx
+
+LOGIT_CHUNK = 1024  # selected tokens per vocabulary projection
 
 
 def group_advantages(rewards: torch.Tensor, eps: float = 1e-6) -> torch.Tensor:
@@ -60,15 +63,31 @@ def selected_logprobs(model, input_ids, attention_mask, loss_mask) -> torch.Tens
     row-major order. Shape [number of selected tokens].
 
     Token t is predicted from the hidden state at t-1. The vocabulary
-    projection is applied at the selected positions only, which is where
-    most of the memory would otherwise go.
+    projection is where most of the memory would go (tokens x 152k logits),
+    so it is applied at the selected positions only, LOGIT_CHUNK tokens at a
+    time, and recomputed in the backward pass instead of being kept.
     """
     hidden = model.base_model(
         input_ids=input_ids, attention_mask=attention_mask, use_cache=False
     ).last_hidden_state
     select = loss_mask[:, 1:].bool()
-    logits = model.get_output_embeddings()(hidden[:, :-1][select]).float()
+    picked = hidden[:, :-1][select]
     targets = input_ids[:, 1:][select]
+    head = model.get_output_embeddings()
+    chunks = []
+    for start in range(0, picked.shape[0], LOGIT_CHUNK):
+        h, t = picked[start : start + LOGIT_CHUNK], targets[start : start + LOGIT_CHUNK]
+        if h.requires_grad:
+            chunks.append(checkpoint(_token_logprobs, head, h, t, use_reentrant=False))
+        else:
+            chunks.append(_token_logprobs(head, h, t))
+    if not chunks:
+        return picked.new_zeros((0,), dtype=torch.float32)
+    return torch.cat(chunks)
+
+
+def _token_logprobs(head, hidden, targets) -> torch.Tensor:
+    logits = head(hidden).float()
     return torch.log_softmax(logits, dim=-1).gather(-1, targets[:, None]).squeeze(-1)
 
 
@@ -179,6 +198,7 @@ def grpo_step(model, ref_model, optimizer, scheduler, trajs, rewards: list[float
             "skipped": not (n_tokens > 0 and math.isfinite(grad_norm)),
         })
 
+    optimizer.zero_grad(set_to_none=True)  # the rollout phase does not need the gradients' memory
     mean = lambda key: sum(m[key] for m in per_mb) / len(per_mb)  # noqa: E731
     return {
         "loss": mean("pg_loss") + cfg.beta * mean("kl"),

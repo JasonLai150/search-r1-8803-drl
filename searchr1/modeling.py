@@ -41,13 +41,20 @@ def load_tokenizer(model_name: str):
     return AutoTokenizer.from_pretrained(model_name)
 
 
+# transformers swaps some layers for compiled kernels fetched from the Hub
+# (on Linux/CUDA, again on every train()/eval() switch). Compute nodes are
+# offline, and sampling and the update must use the same code path, so keep
+# the plain PyTorch layers.
+_PLAIN_TORCH = {"use_kernels": False}
+
+
 def load_policy(model_name: str, device: torch.device, train: bool = True):
     """The trainable policy. Weights stay fp32: at lr 1e-6 the updates are
     far below bf16 resolution and would be rounded away."""
     from transformers import AutoModelForCausalLM
 
     dtype = torch.float32 if train else _half_dtype(device)
-    model = AutoModelForCausalLM.from_pretrained(model_name, dtype=dtype).to(device)
+    model = AutoModelForCausalLM.from_pretrained(model_name, dtype=dtype, **_PLAIN_TORCH).to(device)
     if train:
         # Trades compute for memory in the update pass. Renamed in newer
         # transformers releases.
@@ -60,7 +67,7 @@ def load_reference(model_name: str, device: torch.device):
     """Frozen copy of the initial model for the KL term."""
     from transformers import AutoModelForCausalLM
 
-    model = AutoModelForCausalLM.from_pretrained(model_name, dtype=_half_dtype(device)).to(device)
+    model = AutoModelForCausalLM.from_pretrained(model_name, dtype=_half_dtype(device), **_PLAIN_TORCH).to(device)
     model.eval()
     model.requires_grad_(False)
     return model

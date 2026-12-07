@@ -14,6 +14,7 @@ import os
 import sys
 
 MIN_ANSWERED_RATE = 0.05  # below this the model is not using <answer> tags
+MAX_MEMORY_FRACTION = 0.85  # warn above this share of the card's memory
 MAX_RATIO_DEV = 0.05  # policy-gradient ratio before the first update must be ~1
 
 
@@ -86,7 +87,16 @@ def check(records: list[dict], expect_steps: int, planned_steps: int,
         lines.append(f"WARN  that is more than the {seconds_left / 3600:.1f} h left in this job; "
                      "the run will be cut short (checkpoints are kept)")
     if "gpu_mem_gb" in records[-1]:
-        lines.append(f"info  peak GPU memory {max(r['gpu_mem_gb'] for r in records):.1f} GB")
+        peak = max(r["gpu_mem_gb"] for r in records)
+        detail = ""
+        if "rollout_mem_gb" in records[-1]:
+            detail = (f" (rollout {max(r['rollout_mem_gb'] for r in records):.1f}, "
+                      f"update {max(r['update_mem_gb'] for r in records):.1f})")
+        total = records[-1].get("gpu_total_gb")
+        lines.append(f"info  peak GPU memory {peak:.1f} GB{detail}" + (f" of {total:.1f} GB" if total else ""))
+        if total and peak > MAX_MEMORY_FRACTION * total:
+            lines.append(f"WARN  that is over {MAX_MEMORY_FRACTION:.0%} of the card; longer rollouts later "
+                         "in training may run out of memory (lower token_budget / gen_token_budget)")
     return ok, lines
 
 

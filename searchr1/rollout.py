@@ -194,6 +194,20 @@ def run_rollouts(
     return trajs
 
 
+def generation_batches(lengths: list[int], max_count: int, token_budget: int) -> list[list[int]]:
+    """Group sequences of similar length for generate(): at most max_count
+    per batch, and padded size (longest length x count) within token_budget,
+    so memory stays bounded as contexts grow. A sequence longer than the
+    budget gets a batch of its own."""
+    batches: list[list[int]] = []
+    for i in sorted(range(len(lengths)), key=lambda i: lengths[i]):
+        if batches and len(batches[-1]) < max_count and (len(batches[-1]) + 1) * lengths[i] <= token_budget:
+            batches[-1].append(i)
+        else:
+            batches.append([i])
+    return batches
+
+
 class HFGenerator:
     """Batched generation with Hugging Face `generate`, one chunk per call."""
 
@@ -230,12 +244,13 @@ class HFGenerator:
         if sample:
             kwargs.update(temperature=1.0, top_p=1.0, top_k=0)
         results: list = [None] * len(contexts)
-        order = sorted(range(len(contexts)), key=lambda i: len(contexts[i]))
         was_training = self.model.training
         self.model.eval()
         try:
-            for start in range(0, len(order), self.cfg.gen_batch_size):
-                batch = order[start : start + self.cfg.gen_batch_size]
+            for batch in generation_batches(
+                [len(c) + self.cfg.max_new_tokens_per_turn for c in contexts],
+                self.cfg.gen_batch_size, self.cfg.gen_token_budget,
+            ):
                 width = max(len(contexts[i]) for i in batch)
                 input_ids = torch.full((len(batch), width), self.pad_id, dtype=torch.long)
                 attention = torch.zeros((len(batch), width), dtype=torch.long)
