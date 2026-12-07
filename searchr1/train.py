@@ -119,7 +119,7 @@ def main(argv=None) -> None:
             torch.cuda.reset_peak_memory_stats()
         trajs = run_rollouts(generator, tokenizer, retriever, batch, SEARCH_R1_TEMPLATE, cfg, sample=True)
         ems = [exact_match(t.answer, t.example.answers) for t in trajs]
-        rewards = [compute_reward(cfg.reward, em, t.n_search) for em, t in zip(ems, trajs)]
+        rewards = [compute_reward(cfg.reward, em, t.n_search, cfg.reward_lambda) for em, t in zip(ems, trajs)]
         t1 = time.time()
         free_memory(device)
         if device.type == "cuda":

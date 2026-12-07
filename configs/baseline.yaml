@@ -20,6 +20,7 @@ clip_eps: 0.2
 beta: 0.001
 mask_retrieved: true
 reward: em
+reward_lambda: 0.1  # only used by reward: cost | flat
 
 top_k: 3
 max_search_actions: 4

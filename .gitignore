@@ -10,3 +10,4 @@ hf_cache/
 runs/
 results/
 *.png
+logs/

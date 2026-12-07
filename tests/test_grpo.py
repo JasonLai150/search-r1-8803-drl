@@ -55,7 +55,29 @@ def test_em_reward_ignores_search_count():
     assert compute_reward("em", 1.0, 0) == compute_reward("em", 1.0, 4) == 1.0
     assert compute_reward("em", 0.0, 2) == 0.0
     with pytest.raises(ValueError, match="unknown reward"):
-        compute_reward("cost", 1.0, 1)
+        compute_reward("bonus", 1.0, 1)
+
+
+def test_cost_reward_only_charges_correct_answers():
+    assert compute_reward("cost", 1.0, 0, 0.1) == 1.0
+    assert compute_reward("cost", 1.0, 1, 0.1) == pytest.approx(0.9)
+    assert compute_reward("cost", 1.0, 4, 0.1) == pytest.approx(0.6)
+    assert compute_reward("cost", 1.0, 2, 0.2) == pytest.approx(0.6)
+    assert compute_reward("cost", 0.0, 0, 0.1) == compute_reward("cost", 0.0, 4, 0.1) == 0.0
+    # a right answer always beats a wrong one, whatever the search count
+    assert compute_reward("cost", 1.0, 4, 0.2) > compute_reward("cost", 0.0, 0, 0.2)
+
+
+def test_flat_penalty_also_charges_wrong_answers():
+    assert compute_reward("flat", 1.0, 1, 0.1) == pytest.approx(0.9)
+    assert compute_reward("flat", 0.0, 2, 0.1) == pytest.approx(-0.2)
+    assert compute_reward("flat", 0.0, 0, 0.1) == 0.0
+
+
+def test_cost_reward_prefers_the_cheaper_correct_rollout_within_a_group():
+    rewards = torch.tensor([[compute_reward("cost", em, n) for em, n in [(1, 0), (1, 1), (1, 2), (0, 1), (0, 0)]]])
+    adv = group_advantages(rewards)[0]
+    assert adv[0] > adv[1] > adv[2] > adv[3] and adv[3] == adv[4]
 
 
 # --- group_advantages -------------------------------------------------------

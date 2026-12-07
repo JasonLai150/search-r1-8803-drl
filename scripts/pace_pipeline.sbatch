@@ -6,6 +6,10 @@
 #   4. inference baselines on the untrained model (run even if the checks fail)
 #
 #   scripts/pace_submit.sh pipeline RUN=baseline SEED=0
+#   scripts/pace_submit.sh pipeline RUN=cost SEED=0 EXTRA="reward=cost" SHAKEDOWN=0 BASELINES=0
+#
+# SHAKEDOWN=0 skips steps 1-2 and BASELINES=0 skips step 4, for runs after
+# the first one on a GPU type that is known to work.
 #
 # Exit status is non-zero if the checks failed or training did not finish.
 # Set up for PACE-ICE; see pace_train.sbatch.
@@ -77,9 +81,14 @@ shakedown() {  # shakedown [key=value ...]
     | tee "logs/${SLURM_JOB_NAME}-${SLURM_JOB_ID}.shakedown.txt"
 }
 
-stamp "1/4 shakedown (3 steps)"
-shakedown $EXTRA
-train_status=$?
+if [ "${SHAKEDOWN:-1}" = 0 ]; then
+  stamp "1/4 shakedown skipped (SHAKEDOWN=0)"
+  train_status=0
+else
+  stamp "1/4 shakedown (3 steps)"
+  shakedown $EXTRA
+  train_status=$?
+fi
 if [ $train_status -ne 0 ] && grep -q "OutOfMemoryError" "logs/${SLURM_JOB_NAME}-${SLURM_JOB_ID}.shakedown.txt"; then
   EXTRA="$EXTRA $LOW_MEMORY"
   stamp "1/4 out of GPU memory: retrying the shakedown with $LOW_MEMORY"
@@ -89,7 +98,7 @@ fi
 
 stamp "2/4 checks"
 status=1
-if [ $train_status -eq 0 ] && python -m searchr1.shakedown "$SHAKE" --time-left "$(squeue -h -j "$SLURM_JOB_ID" -o %L)"; then
+if [ $train_status -eq 0 ] && { [ "${SHAKEDOWN:-1}" = 0 ] || python -m searchr1.shakedown "$SHAKE" --time-left "$(squeue -h -j "$SLURM_JOB_ID" -o %L)"; }; then
   rm -rf "$SHAKE/ckpt"  # the shakedown checkpoint has served its purpose
   stamp "3/4 training ($OUT)"
   if python -m searchr1.train --config "$CONFIG" --seed "$SEED" --out-dir "$OUT" $EXTRA; then
@@ -107,10 +116,14 @@ else
   echo "see $SHAKE/log.jsonl and $SHAKE/rollouts/"
 fi
 
-stamp "4/4 inference baselines on the untrained model"
-evaluate no_search untrained
-evaluate rag untrained
-evaluate search_r1 untrained
+if [ "${BASELINES:-1}" = 0 ]; then
+  stamp "4/4 inference baselines skipped (BASELINES=0)"
+else
+  stamp "4/4 inference baselines on the untrained model"
+  evaluate no_search untrained
+  evaluate rag untrained
+  evaluate search_r1 untrained
+fi
 
 stamp "done, status $status"
 exit $status

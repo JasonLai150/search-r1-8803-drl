@@ -112,8 +112,14 @@ def main(argv=None) -> None:
         "records": records,
     }
     os.makedirs(os.path.dirname(args.out) or ".", exist_ok=True)
-    with open(args.out, "w") as f:
+    # Written to a new file and renamed: overwriting in place on the cluster's
+    # Lustre scratch once left a result padded with NUL bytes.
+    tmp = args.out + ".tmp"
+    with open(tmp, "w") as f:
         json.dump(result, f, indent=1)
+        f.flush()
+        os.fsync(f.fileno())
+    os.replace(tmp, args.out)
     print(f"{args.mode} on {args.dataset}: EM {summary['em']:.3f}, "
           f"{summary['avg_searches']:.2f} searches/question, answered {summary['answered_rate']:.2f} "
           f"-> {args.out}")

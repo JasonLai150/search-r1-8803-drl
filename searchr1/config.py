@@ -32,7 +32,8 @@ class Config:
     clip_eps: float = 0.2
     beta: float = 0.001  # KL coefficient
     mask_retrieved: bool = True  # the paper's retrieved-token loss mask
-    reward: str = "em"
+    reward: str = "em"  # em | cost | flat (see rewards.py)
+    reward_lambda: float = 0.1  # search-cost weight for cost and flat
 
     # Rollout
     top_k: int = 3  # passages per search
