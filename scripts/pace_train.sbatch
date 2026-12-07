@@ -4,20 +4,35 @@
 #   sbatch --export=ALL,SEED=0 scripts/pace_train.sbatch
 #   sbatch --export=ALL,SEED=0,MAX_STEPS=3,RUN=shakedown scripts/pace_train.sbatch   # do this first
 #
-# Lines marked EDIT are placeholders: account, GPU request syntax and paths
-# differ per cluster and per user. Check them against your cluster's docs.
+# Set up for PACE-ICE (account coc, QOS coc-ice). Lines marked EDIT are the
+# ones to change for another user or cluster.
 
 #SBATCH --job-name=searchr1
-#SBATCH --account=EDIT_ACCOUNT          # EDIT
+#SBATCH --account=coc
+#SBATCH --qos=coc-ice
 #SBATCH --nodes=1
 #SBATCH --ntasks=1
-#SBATCH --cpus-per-task=8
-#SBATCH --mem=64G
-#SBATCH --gres=gpu:1                    # EDIT: request an A100 the way your cluster expects
-#SBATCH --time=04:00:00                 # a 150-step run is planned at ~2.5 h
-#SBATCH --output=logs/%x-%j.out
+#SBATCH --cpus-per-task=4
+#SBATCH --mem=32G
+# Default GPU: RTX PRO 6000 Blackwell (96 GB). scripts/pace_submit.sh overrides
+# partition and GPU type on the command line to try several types at once.
+#SBATCH --partition=ice-bw-cpu
+#SBATCH --gres=gpu:rtx_pro_6000_blackwell:1
+#SBATCH --time=06:00:00
+#SBATCH --output=logs/%x-%j.out         # logs/ must exist before submitting
 
 set -euo pipefail
+
+# When the same run was submitted for several GPU types (pace_submit.sh),
+# the first copy to start cancels the ones still waiting, and a copy that
+# starts while an older one is already running steps aside.
+if [ -n "${RACE:-}" ]; then
+  scancel -u "$USER" --name "$SLURM_JOB_NAME" --state=PENDING || true
+  oldest=$(squeue -h -u "$USER" --name "$SLURM_JOB_NAME" -t RUNNING -o %i | sort -n | head -1)
+  if [ -n "$oldest" ] && [ "$oldest" != "$SLURM_JOB_ID" ]; then
+    echo "job $oldest is already running this; exiting"; exit 0
+  fi
+fi
 
 REPO=${REPO:-$SLURM_SUBMIT_DIR}                 # EDIT if you submit from elsewhere
 cd "$REPO"

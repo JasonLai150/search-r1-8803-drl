@@ -1,0 +1,95 @@
+#!/bin/bash
+# One allocation, everything in order:
+#   1. 3-step shakedown on this GPU
+#   2. automatic checks on the shakedown (python -m searchr1.shakedown)
+#   3. if they pass: the full training run, then evaluation of its last checkpoint
+#   4. inference baselines on the untrained model (run even if the checks fail)
+#
+#   scripts/pace_submit.sh pipeline RUN=baseline SEED=0
+#
+# Exit status is non-zero if the checks failed or training did not finish.
+# Set up for PACE-ICE; see pace_train.sbatch.
+
+#SBATCH --job-name=searchr1-pipeline
+#SBATCH --account=coc
+#SBATCH --qos=coc-ice
+#SBATCH --nodes=1
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=4
+#SBATCH --mem=32G
+#SBATCH --partition=ice-bw-cpu
+#SBATCH --gres=gpu:rtx_pro_6000_blackwell:1
+#SBATCH --time=10:00:00
+#SBATCH --output=logs/%x-%j.out         # logs/ must exist before submitting
+
+set -uo pipefail
+
+if [ -n "${RACE:-}" ]; then
+  scancel -u "$USER" --name "$SLURM_JOB_NAME" --state=PENDING || true
+  oldest=$(squeue -h -u "$USER" --name "$SLURM_JOB_NAME" -t RUNNING -o %i | sort -n | head -1)
+  if [ -n "$oldest" ] && [ "$oldest" != "$SLURM_JOB_ID" ]; then
+    echo "job $oldest is already running this; exiting"; exit 0
+  fi
+fi
+
+REPO=${REPO:-$SLURM_SUBMIT_DIR}
+cd "$REPO" || exit 1
+mkdir -p logs results
+source .venv/bin/activate
+
+export HF_HOME=${HF_HOME:-$REPO/hf_cache}
+export HF_HUB_OFFLINE=1
+export TOKENIZERS_PARALLELISM=false
+
+SEED=${SEED:-0}
+CONFIG=${CONFIG:-configs/baseline.yaml}
+RUN=${RUN:-baseline}
+EXTRA=${EXTRA:-}
+OUT="runs/${RUN}_s${SEED}"
+SHAKE="${OUT}_shakedown"
+TAG="${RUN}_s${SEED}"
+
+stamp() { echo; echo "=== $(date '+%F %T') $*"; }
+evaluate() {  # evaluate MODE NAME [--model PATH]
+  local mode=$1 name=$2; shift 2
+  for dataset in hotpot_dev 2wiki_dev; do
+    python -m searchr1.eval --config "$CONFIG" --mode "$mode" --dataset "$dataset" "$@" \
+      --out "results/${name}_${mode}_${dataset}.json" $EXTRA || echo "eval $name $mode $dataset failed"
+  done
+}
+
+stamp "node $(hostname), job $SLURM_JOB_ID"
+nvidia-smi
+python -c "import torch; print('torch', torch.__version__, 'cuda', torch.version.cuda, torch.cuda.get_device_name(0))" || exit 1
+
+stamp "1/4 shakedown (3 steps)"
+python -m searchr1.train --config "$CONFIG" --seed "$SEED" --max-steps 3 --out-dir "$SHAKE" $EXTRA
+train_status=$?
+
+stamp "2/4 checks"
+status=1
+if [ $train_status -eq 0 ] && python -m searchr1.shakedown "$SHAKE" --time-left "$(squeue -h -j "$SLURM_JOB_ID" -o %L)"; then
+  rm -rf "$SHAKE/ckpt"  # the shakedown checkpoint has served its purpose
+  stamp "3/4 training ($OUT)"
+  if python -m searchr1.train --config "$CONFIG" --seed "$SEED" --out-dir "$OUT" $EXTRA; then
+    status=0
+  else
+    echo "training did not finish; evaluating the last checkpoint that exists"
+  fi
+  last=$(ls -d "$OUT"/ckpt/step_* 2>/dev/null | sort | tail -1)
+  if [ -n "$last" ]; then
+    stamp "evaluating $last"
+    evaluate search_r1 "$TAG" --model "$last"
+  fi
+else
+  echo "checks failed (or the shakedown crashed): the full run was NOT started"
+  echo "see $SHAKE/log.jsonl and $SHAKE/rollouts/"
+fi
+
+stamp "4/4 inference baselines on the untrained model"
+evaluate no_search untrained
+evaluate rag untrained
+evaluate search_r1 untrained
+
+stamp "done, status $status"
+exit $status

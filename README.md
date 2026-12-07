@@ -88,12 +88,27 @@ A full run (about 150 steps):
 python -m searchr1.train --config configs/baseline.yaml --seed 0 --out-dir runs/baseline_s0
 ```
 
-On Slurm, edit the placeholders in `scripts/pace_train.sbatch`, then:
+On PACE-ICE the sbatch files are already set up (account `coc`, QOS
+`coc-ice`). `scripts/pace_submit.sh` submits one run to several GPU types at
+once (RTX PRO 6000 Blackwell, L40S, A40, A100 by default); the first copy to
+start cancels the others.
 
 ```bash
-sbatch --export=ALL,SEED=0,MAX_STEPS=3,RUN=shakedown scripts/pace_train.sbatch
-sbatch --export=ALL,SEED=0 scripts/pace_train.sbatch
+# everything in one allocation: 3-step shakedown, automatic checks, and only
+# if they pass the full run; then evaluation and the inference baselines
+scripts/pace_submit.sh pipeline RUN=baseline SEED=0
+# or the pieces on their own
+scripts/pace_submit.sh train RUN=shakedown SEED=0 MAX_STEPS=3 TIME=00:45:00
+scripts/pace_submit.sh train RUN=baseline SEED=0
 ```
+
+The checks (`python -m searchr1.shakedown <run_dir>`) fail the pipeline if
+the shakedown crashed, losses are not finite, the policy-gradient ratio does
+not start at 1, fewer than 5% of rollouts end in an `<answer>` tag, or no
+question had both a right and a wrong rollout.
+
+Outputs go to `runs/<RUN>_s<SEED>/` and Slurm logs to `logs/`. Set `GPUS="a100"`
+to restrict the GPU types, and `EXTRA="key=value ..."` for config overrides.
 
 Any config value can be overridden as `key=value` after the options, for
 example `lr=5e-6 token_budget=16384`.
@@ -131,7 +146,7 @@ python -m searchr1.eval --config configs/baseline.yaml --mode search_r1 \
 ```
 
 `--dataset 2wiki_dev` gives the out-of-domain set; `scripts/pace_eval.sbatch`
-runs both. `--mode search_r1` without `--model` evaluates the untrained
+runs both (`scripts/pace_submit.sh eval MODE=rag NAME=rag`). `--mode search_r1` without `--model` evaluates the untrained
 model with the search prompt. An answer only counts if it is inside
 `<answer>` tags, in every mode; check `answered_rate` before reading a low
 EM as a wrong-answer problem.

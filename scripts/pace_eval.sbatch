@@ -7,19 +7,34 @@
 #   # a trained checkpoint
 #   sbatch --export=ALL,MODE=search_r1,MODEL=runs/baseline_s0/ckpt/step_0150,NAME=baseline_s0 scripts/pace_eval.sbatch
 #
-# Lines marked EDIT are placeholders (see pace_train.sbatch).
+# Set up for PACE-ICE; see pace_train.sbatch.
 
 #SBATCH --job-name=searchr1-eval
-#SBATCH --account=EDIT_ACCOUNT          # EDIT
+#SBATCH --account=coc
+#SBATCH --qos=coc-ice
 #SBATCH --nodes=1
 #SBATCH --ntasks=1
-#SBATCH --cpus-per-task=8
+#SBATCH --cpus-per-task=4
 #SBATCH --mem=32G
-#SBATCH --gres=gpu:1                    # EDIT
-#SBATCH --time=01:00:00
-#SBATCH --output=logs/%x-%j.out
+# Default GPU: RTX PRO 6000 Blackwell (96 GB). scripts/pace_submit.sh overrides
+# partition and GPU type on the command line to try several types at once.
+#SBATCH --partition=ice-bw-cpu
+#SBATCH --gres=gpu:rtx_pro_6000_blackwell:1
+#SBATCH --time=01:30:00
+#SBATCH --output=logs/%x-%j.out         # logs/ must exist before submitting
 
 set -euo pipefail
+
+# When the same run was submitted for several GPU types (pace_submit.sh),
+# the first copy to start cancels the ones still waiting, and a copy that
+# starts while an older one is already running steps aside.
+if [ -n "${RACE:-}" ]; then
+  scancel -u "$USER" --name "$SLURM_JOB_NAME" --state=PENDING || true
+  oldest=$(squeue -h -u "$USER" --name "$SLURM_JOB_NAME" -t RUNNING -o %i | sort -n | head -1)
+  if [ -n "$oldest" ] && [ "$oldest" != "$SLURM_JOB_ID" ]; then
+    echo "job $oldest is already running this; exiting"; exit 0
+  fi
+fi
 
 REPO=${REPO:-$SLURM_SUBMIT_DIR}
 cd "$REPO"
