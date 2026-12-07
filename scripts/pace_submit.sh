@@ -9,6 +9,9 @@
 #   scripts/pace_submit.sh eval MODE=rag NAME=rag
 #   scripts/pace_submit.sh eval MODE=search_r1 NAME=baseline_s0 MODEL=runs/baseline_s0/ckpt/step_0150
 #
+# MAIL_USER=you@example.com emails you when a copy ends or fails. Every copy
+# mails, so the copies cancelled by the winner each send a "cancelled" note.
+#
 # GPUS picks the types to try (default below: every type on PACE-ICE with at
 # least 40 GB that had a queue estimate before the deadline).
 set -euo pipefail
@@ -34,6 +37,7 @@ for gpu in $GPUS; do
     *) part=coc-gpu,ice-gpu ;;
   esac
   sbatch --job-name "$JOB" --partition "$part" --gres "gpu:$gpu:1" ${TIME:+--time "$TIME"} \
+    ${MAIL_USER:+--mail-type=END,FAIL --mail-user "$MAIL_USER"} \
     --export=ALL "scripts/pace_$KIND.sbatch"
 done
 squeue -u "$USER" --name "$JOB" -o "%.10i %.12P %.34j %.3t %.20S %b"

@@ -108,7 +108,8 @@ not start at 1, fewer than 5% of rollouts end in an `<answer>` tag, or no
 question had both a right and a wrong rollout.
 
 Outputs go to `runs/<RUN>_s<SEED>/` and Slurm logs to `logs/`. Set `GPUS="a100"`
-to restrict the GPU types, and `EXTRA="key=value ..."` for config overrides.
+to restrict the GPU types, `EXTRA="key=value ..."` for config overrides, and
+`MAIL_USER=you@example.com` to be emailed when a job ends or fails.
 
 Any config value can be overridden as `key=value` after the options, for
 example `lr=5e-6 token_budget=16384`.
