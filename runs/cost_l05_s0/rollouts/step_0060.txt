@@ -1,0 +1,109 @@
+### question: Barry Allen Drew is a part of which professional wrestling tag team?
+### gold: ['Demolition'] | predicted: 'Demolition' | reward: 0.5 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<search>Barry Allen Drew professional wrestling tag team</search>
+
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Smash (wrestler)") Barry Allen Darsow (born October 6, 1959) is an American semi-retired professional wrestler who performs as Smash, one half of the tag team Demolition. He has also wrestled as Krusher Khruschev, Repo Man, The Blacktop Bully and "Mr. Hole in One" Barry Darsow. Throughout his career he worked for Jim Crockett Promotions, the World Wrestling Federation (WWF), World Championship Wrestling (WCW), and several regional promotions in the 1980s and 1990s. He is a four-time former world tag team champion, winning three WWF World Tag Team Championships as part of Demolition and one NWA World Tag Team Championship as part of a three-man team with Ivan and Nikita Koloff (although the NWA no longer recognizes any former tag team champions prior to 1992; Darsow's championship is considered part of the WCW World tag team championship lineage), and a one-time NWA United States Tag Team Champion.
+Doc 2(Title: "CMLL World Tag Team Championship") The CMLL World Tag Team Championship ("CMLL Campeonato Mundial de Parejas" in Spanish) is a professional wrestling World Tag Team Championship promoted by Consejo Mundial de Lucha Libre (CMLL; Spanish for "World Wrestling Council") in Mexico and is for two-man tag teams only. The championship was created in 1993 to replace the Mexican National Tag Team Championship and is still promoted by CMLL to this day. It is the top championship promoted by CMLL, with the CMLL Arena Coliseo Tag Team Championship and the Occidente Tag Team Championship considered lower ranked, regional tag team championships. As it is a professional wrestling championship, it is not won or lost competitively but instead by the decision of the bookers of a wrestling promotion. The title is awarded after the chosen team "wins" a match to maintain the illusion that professional wrestling is a competitive sport.
+Doc 3(Title: "Demolition (professional wrestling)") Demolition is a professional wrestling tag team most prominent during the late 1980s and early 1990s in the World Wrestling Federation (WWF) made up of Ax (Bill Eadie), Smash (Barry Darsow), and later Crush (Brian Adams). In the WWF, Demolition were three-time WWF World Tag Team Champions, and hold the record for the most combined days as reigning champions with that championship. Their first reign with the WWF World Tag Team Championship is the second longest reign with any tag team championship in WWE history (behind The New Day's reign with the WWE (Raw) Tag Team Championship) and is the longest reign on record for that specific championship (which has been defunct since 2010). Beginning in 2007, Ax and Smash reunited for several appearances at various independent shows and legends conventions.</information>
+
+
+--- MODEL ---
+<answer>Demolition</answer>
+
+================================================================================
+
+### question: Barry Allen Drew is a part of which professional wrestling tag team?
+### gold: ['Demolition'] | predicted: 'Demolition' | reward: 0.5 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+We need to determine which professional wrestling tag team Barry Allen Drew is a part of.
+</think>
+
+<search>Barry Allen Drew professional wrestling tag team</search>
+
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Smash (wrestler)") Barry Allen Darsow (born October 6, 1959) is an American semi-retired professional wrestler who performs as Smash, one half of the tag team Demolition. He has also wrestled as Krusher Khruschev, Repo Man, The Blacktop Bully and "Mr. Hole in One" Barry Darsow. Throughout his career he worked for Jim Crockett Promotions, the World Wrestling Federation (WWF), World Championship Wrestling (WCW), and several regional promotions in the 1980s and 1990s. He is a four-time former world tag team champion, winning three WWF World Tag Team Championships as part of Demolition and one NWA World Tag Team Championship as part of a three-man team with Ivan and Nikita Koloff (although the NWA no longer recognizes any former tag team champions prior to 1992; Darsow's championship is considered part of the WCW World tag team championship lineage), and a one-time NWA United States Tag Team Champion.
+Doc 2(Title: "CMLL World Tag Team Championship") The CMLL World Tag Team Championship ("CMLL Campeonato Mundial de Parejas" in Spanish) is a professional wrestling World Tag Team Championship promoted by Consejo Mundial de Lucha Libre (CMLL; Spanish for "World Wrestling Council") in Mexico and is for two-man tag teams only. The championship was created in 1993 to replace the Mexican National Tag Team Championship and is still promoted by CMLL to this day. It is the top championship promoted by CMLL, with the CMLL Arena Coliseo Tag Team Championship and the Occidente Tag Team Championship considered lower ranked, regional tag team championships. As it is a professional wrestling championship, it is not won or lost competitively but instead by the decision of the bookers of a wrestling promotion. The title is awarded after the chosen team "wins" a match to maintain the illusion that professional wrestling is a competitive sport.
+Doc 3(Title: "Demolition (professional wrestling)") Demolition is a professional wrestling tag team most prominent during the late 1980s and early 1990s in the World Wrestling Federation (WWF) made up of Ax (Bill Eadie), Smash (Barry Darsow), and later Crush (Brian Adams). In the WWF, Demolition were three-time WWF World Tag Team Champions, and hold the record for the most combined days as reigning champions with that championship. Their first reign with the WWF World Tag Team Championship is the second longest reign with any tag team championship in WWE history (behind The New Day's reign with the WWE (Raw) Tag Team Championship) and is the longest reign on record for that specific championship (which has been defunct since 2010). Beginning in 2007, Ax and Smash reunited for several appearances at various independent shows and legends conventions.</information>
+
+
+--- MODEL ---
+<answer>Demolition</answer>
+
+================================================================================
+
+### question: Barry Allen Drew is a part of which professional wrestling tag team?
+### gold: ['Demolition'] | predicted: 'Demolition' | reward: 0.5 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+We need to determine which professional wrestling tag team Barry Allen Drew is a part of.
+
+Barry Allen Drew is the full name of a wrestler. This suggests he might be part of a specific tag team in professional wrestling.
+</think>
+
+<search>Barry Allen Drew professional wrestling tag team</search>
+
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Smash (wrestler)") Barry Allen Darsow (born October 6, 1959) is an American semi-retired professional wrestler who performs as Smash, one half of the tag team Demolition. He has also wrestled as Krusher Khruschev, Repo Man, The Blacktop Bully and "Mr. Hole in One" Barry Darsow. Throughout his career he worked for Jim Crockett Promotions, the World Wrestling Federation (WWF), World Championship Wrestling (WCW), and several regional promotions in the 1980s and 1990s. He is a four-time former world tag team champion, winning three WWF World Tag Team Championships as part of Demolition and one NWA World Tag Team Championship as part of a three-man team with Ivan and Nikita Koloff (although the NWA no longer recognizes any former tag team champions prior to 1992; Darsow's championship is considered part of the WCW World tag team championship lineage), and a one-time NWA United States Tag Team Champion.
+Doc 2(Title: "CMLL World Tag Team Championship") The CMLL World Tag Team Championship ("CMLL Campeonato Mundial de Parejas" in Spanish) is a professional wrestling World Tag Team Championship promoted by Consejo Mundial de Lucha Libre (CMLL; Spanish for "World Wrestling Council") in Mexico and is for two-man tag teams only. The championship was created in 1993 to replace the Mexican National Tag Team Championship and is still promoted by CMLL to this day. It is the top championship promoted by CMLL, with the CMLL Arena Coliseo Tag Team Championship and the Occidente Tag Team Championship considered lower ranked, regional tag team championships. As it is a professional wrestling championship, it is not won or lost competitively but instead by the decision of the bookers of a wrestling promotion. The title is awarded after the chosen team "wins" a match to maintain the illusion that professional wrestling is a competitive sport.
+Doc 3(Title: "Demolition (professional wrestling)") Demolition is a professional wrestling tag team most prominent during the late 1980s and early 1990s in the World Wrestling Federation (WWF) made up of Ax (Bill Eadie), Smash (Barry Darsow), and later Crush (Brian Adams). In the WWF, Demolition were three-time WWF World Tag Team Champions, and hold the record for the most combined days as reigning champions with that championship. Their first reign with the WWF World Tag Team Championship is the second longest reign with any tag team championship in WWE history (behind The New Day's reign with the WWE (Raw) Tag Team Championship) and is the longest reign on record for that specific championship (which has been defunct since 2010). Beginning in 2007, Ax and Smash reunited for several appearances at various independent shows and legends conventions.</information>
+
+
+--- MODEL ---
+<answer>Demolition</answer>
+
+================================================================================
+
+### question: Barry Allen Drew is a part of which professional wrestling tag team?
+### gold: ['Demolition'] | predicted: 'Demolition' | reward: 0.5 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+Task is to find out which professional wrestling tag team Barry Allen Drew is a part of.
+</think>
+
+<search>Barry Allen Drew professional wrestling tag team</search>
+
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Smash (wrestler)") Barry Allen Darsow (born October 6, 1959) is an American semi-retired professional wrestler who performs as Smash, one half of the tag team Demolition. He has also wrestled as Krusher Khruschev, Repo Man, The Blacktop Bully and "Mr. Hole in One" Barry Darsow. Throughout his career he worked for Jim Crockett Promotions, the World Wrestling Federation (WWF), World Championship Wrestling (WCW), and several regional promotions in the 1980s and 1990s. He is a four-time former world tag team champion, winning three WWF World Tag Team Championships as part of Demolition and one NWA World Tag Team Championship as part of a three-man team with Ivan and Nikita Koloff (although the NWA no longer recognizes any former tag team champions prior to 1992; Darsow's championship is considered part of the WCW World tag team championship lineage), and a one-time NWA United States Tag Team Champion.
+Doc 2(Title: "CMLL World Tag Team Championship") The CMLL World Tag Team Championship ("CMLL Campeonato Mundial de Parejas" in Spanish) is a professional wrestling World Tag Team Championship promoted by Consejo Mundial de Lucha Libre (CMLL; Spanish for "World Wrestling Council") in Mexico and is for two-man tag teams only. The championship was created in 1993 to replace the Mexican National Tag Team Championship and is still promoted by CMLL to this day. It is the top championship promoted by CMLL, with the CMLL Arena Coliseo Tag Team Championship and the Occidente Tag Team Championship considered lower ranked, regional tag team championships. As it is a professional wrestling championship, it is not won or lost competitively but instead by the decision of the bookers of a wrestling promotion. The title is awarded after the chosen team "wins" a match to maintain the illusion that professional wrestling is a competitive sport.
+Doc 3(Title: "Demolition (professional wrestling)") Demolition is a professional wrestling tag team most prominent during the late 1980s and early 1990s in the World Wrestling Federation (WWF) made up of Ax (Bill Eadie), Smash (Barry Darsow), and later Crush (Brian Adams). In the WWF, Demolition were three-time WWF World Tag Team Champions, and hold the record for the most combined days as reigning champions with that championship. Their first reign with the WWF World Tag Team Championship is the second longest reign with any tag team championship in WWE history (behind The New Day's reign with the WWE (Raw) Tag Team Championship) and is the longest reign on record for that specific championship (which has been defunct since 2010). Beginning in 2007, Ax and Smash reunited for several appearances at various independent shows and legends conventions.</information>
+
+
+--- MODEL ---
+<answer>Demolition</answer>
+
+================================================================================
+
+### question: Barry Allen Drew is a part of which professional wrestling tag team?
+### gold: ['Demolition'] | predicted: 'Demolition' | reward: 0.5 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<search>Barry Allen Drew professional wrestling tag team</search>
+
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Smash (wrestler)") Barry Allen Darsow (born October 6, 1959) is an American semi-retired professional wrestler who performs as Smash, one half of the tag team Demolition. He has also wrestled as Krusher Khruschev, Repo Man, The Blacktop Bully and "Mr. Hole in One" Barry Darsow. Throughout his career he worked for Jim Crockett Promotions, the World Wrestling Federation (WWF), World Championship Wrestling (WCW), and several regional promotions in the 1980s and 1990s. He is a four-time former world tag team champion, winning three WWF World Tag Team Championships as part of Demolition and one NWA World Tag Team Championship as part of a three-man team with Ivan and Nikita Koloff (although the NWA no longer recognizes any former tag team champions prior to 1992; Darsow's championship is considered part of the WCW World tag team championship lineage), and a one-time NWA United States Tag Team Champion.
+Doc 2(Title: "CMLL World Tag Team Championship") The CMLL World Tag Team Championship ("CMLL Campeonato Mundial de Parejas" in Spanish) is a professional wrestling World Tag Team Championship promoted by Consejo Mundial de Lucha Libre (CMLL; Spanish for "World Wrestling Council") in Mexico and is for two-man tag teams only. The championship was created in 1993 to replace the Mexican National Tag Team Championship and is still promoted by CMLL to this day. It is the top championship promoted by CMLL, with the CMLL Arena Coliseo Tag Team Championship and the Occidente Tag Team Championship considered lower ranked, regional tag team championships. As it is a professional wrestling championship, it is not won or lost competitively but instead by the decision of the bookers of a wrestling promotion. The title is awarded after the chosen team "wins" a match to maintain the illusion that professional wrestling is a competitive sport.
+Doc 3(Title: "Demolition (professional wrestling)") Demolition is a professional wrestling tag team most prominent during the late 1980s and early 1990s in the World Wrestling Federation (WWF) made up of Ax (Bill Eadie), Smash (Barry Darsow), and later Crush (Brian Adams). In the WWF, Demolition were three-time WWF World Tag Team Champions, and hold the record for the most combined days as reigning champions with that championship. Their first reign with the WWF World Tag Team Championship is the second longest reign with any tag team championship in WWE history (behind The New Day's reign with the WWE (Raw) Tag Team Championship) and is the longest reign on record for that specific championship (which has been defunct since 2010). Beginning in 2007, Ax and Smash reunited for several appearances at various independent shows and legends conventions.</information>
+
+
+--- MODEL ---
+<answer>Demolition</answer>
+
+================================================================================
+

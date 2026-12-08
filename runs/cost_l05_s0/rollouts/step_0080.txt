@@ -1,0 +1,93 @@
+### question: What is the name of an Afghanistan Sarbani tribe?
+### gold: ['Alakozai'] | predicted: 'Sarbani' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think> </think>
+<search> name of an Afghanistan Sarbani tribe </search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Kheshgi") The Kheshgi or Kheshki is a Sarbani Pashtun tribe in Afghanistan and Pakistan.
+Doc 2(Title: "Muhammadzai (Hashtnagar)") The Muhammadzai (also Mohammadzai, Mohammedzai, Mohmandzai, Mamanzai, etc.) are a Sarbani Pashtun tribe. There should not be confused with the Muhammadzai of the Barakzai Durrani, who were for many years the ruling family of Afghanistan.
+Doc 3(Title: "Durrani (disambiguation)") Durrani (Pashto: دراني‎ ) or Abdali (Pashto: ابدالی‎ ) is the name of a chief Sarbani Pashtun tribal confederation in Afghanistan and Pakistan. It is a surname found in Afghanistan, India, and Pakistan.</information>
+
+
+--- MODEL ---
+<answer> Sarbani </answer>
+
+================================================================================
+
+### question: What is the name of an Afghanistan Sarbani tribe?
+### gold: ['Alakozai'] | predicted: '索芭尼' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think> </think>
+<search>阿富汗索芭尼部落的名称</search>
+
+--- ENV (masked) ---
+
+
+<information>No results found.</information>
+
+
+--- MODEL ---
+<answer>索芭尼</answer>
+
+================================================================================
+
+### question: What is the name of an Afghanistan Sarbani tribe?
+### gold: ['Alakozai'] | predicted: 'Kheshgi' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think> </think>
+<search>name of an Afghanistan Sarbani tribe</search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Kheshgi") The Kheshgi or Kheshki is a Sarbani Pashtun tribe in Afghanistan and Pakistan.
+Doc 2(Title: "Muhammadzai (Hashtnagar)") The Muhammadzai (also Mohammadzai, Mohammedzai, Mohmandzai, Mamanzai, etc.) are a Sarbani Pashtun tribe. There should not be confused with the Muhammadzai of the Barakzai Durrani, who were for many years the ruling family of Afghanistan.
+Doc 3(Title: "Durrani (disambiguation)") Durrani (Pashto: دراني‎ ) or Abdali (Pashto: ابدالی‎ ) is the name of a chief Sarbani Pashtun tribal confederation in Afghanistan and Pakistan. It is a surname found in Afghanistan, India, and Pakistan.</information>
+
+
+--- MODEL ---
+<answer> Kheshgi </answer>
+
+================================================================================
+
+### question: What is the name of an Afghanistan Sarbani tribe?
+### gold: ['Alakozai'] | predicted: 'Sarbani' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think> </think>
+<search> Sarbani tribe in Afghanistan </search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Kheshgi") The Kheshgi or Kheshki is a Sarbani Pashtun tribe in Afghanistan and Pakistan.
+Doc 2(Title: "Muhammadzai (Hashtnagar)") The Muhammadzai (also Mohammadzai, Mohammedzai, Mohmandzai, Mamanzai, etc.) are a Sarbani Pashtun tribe. There should not be confused with the Muhammadzai of the Barakzai Durrani, who were for many years the ruling family of Afghanistan.
+Doc 3(Title: "Sarbani") Sarbaṇī (Pashto: سربڼي‎ ) are the largest tribal group of Pashtuns. They are situated in Afghanistan and Pakistan. The Sarbani include many Pashtun tribes, among whom the most numerous are the Tareen, Durrani historically Abdali, Barakzai, Alakozai, Achakzai, Gigyani, Yusufzai, Momand, Khalil, Ghoryakhel, Shinwari, Kasi, and Muhammadzai (Hashtnagar). According to the Pashtun legend of origins, the members of the Sarbani group all descend from Sarban, who was the first son of the legendary founding father of the Pashtun people, Qais Abdur Rashid.</information>
+
+
+--- MODEL ---
+<answer> Sarbani </answer>
+
+================================================================================
+
+### question: What is the name of an Afghanistan Sarbani tribe?
+### gold: ['Alakozai'] | predicted: 'Kheshgi' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think> </think>
+<search>name of an Afghanistan Sarbani tribe</search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Kheshgi") The Kheshgi or Kheshki is a Sarbani Pashtun tribe in Afghanistan and Pakistan.
+Doc 2(Title: "Muhammadzai (Hashtnagar)") The Muhammadzai (also Mohammadzai, Mohammedzai, Mohmandzai, Mamanzai, etc.) are a Sarbani Pashtun tribe. There should not be confused with the Muhammadzai of the Barakzai Durrani, who were for many years the ruling family of Afghanistan.
+Doc 3(Title: "Durrani (disambiguation)") Durrani (Pashto: دراني‎ ) or Abdali (Pashto: ابدالی‎ ) is the name of a chief Sarbani Pashtun tribal confederation in Afghanistan and Pakistan. It is a surname found in Afghanistan, India, and Pakistan.</information>
+
+
+--- MODEL ---
+<answer> Kheshgi </answer>
+
+================================================================================
+

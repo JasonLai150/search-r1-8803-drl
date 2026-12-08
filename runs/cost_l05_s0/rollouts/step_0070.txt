@@ -1,0 +1,106 @@
+### question: Who has won more Grand Slam titles, Rennae Stubbs or Alicia Molik?
+### gold: ['Rennae Stubbs'] | predicted: 'Rennae Stubbs' | reward: 0.5 | searches: 1 | type: comparison | stop: answer
+--- MODEL ---
+<think>
+</think>
+
+<search>Rennae Stubbs Grand Slam titles Alicia Molik Grand Slam titles</search>
+
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Rennae Stubbs") Rennae Stubbs (born 26 March 1971) is an Australian retired tennis player. She was an Australian Institute of Sport scholarship holder. She has won four Grand Slam doubles titles and two Grand Slam mixed doubles titles. She was ranked world No.1 in doubles for three weeks in 2000. She represented Australia at four successive Summer Olympic Games: Atlanta 1996, Sydney 2000, Athens 2004, and Beijing 2008.
+Doc 2(Title: "Judy Tegart-Dalton") Judy Tegart Dalton (née Tegart; born 12 December 1937) is a retired professional tennis player from Australia who won nine Grand Slam doubles titles. She won at least one women's doubles title at each Grand Slam tournament, a "career Grand Slam". Five of her doubles titles were with Margaret Court. Tegart was the runner-up in 10 Grand Slam doubles tournaments.
+Doc 3(Title: "Martina Hingis") Martina Hingis (born 30 September 1980) is a Swiss professional tennis player, a former world No. 1 singles player and currently ranked world No. 2 in doubles by the WTA. She has spent a total of 209 weeks as the singles No. 1 and has won five Grand Slam singles titles, thirteen Grand Slam women's doubles titles, winning a calendar-year doubles Grand Slam in 1998, and seven Grand Slam mixed doubles titles; for a combined total of twenty-five major titles. In addition, she has won the season-ending WTA Championships two times in singles and three times in doubles, and an Olympic silver medal.</information>
+
+
+--- MODEL ---
+<answer>Rennae Stubbs</answer>
+
+================================================================================
+
+### question: Who has won more Grand Slam titles, Rennae Stubbs or Alicia Molik?
+### gold: ['Rennae Stubbs'] | predicted: 'Rennae Stubbs' | reward: 0.5 | searches: 1 | type: comparison | stop: answer
+--- MODEL ---
+<think>
+</think>
+
+<search> Rennae Stubbs Grand Slam titles </search>
+
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Rennae Stubbs") Rennae Stubbs (born 26 March 1971) is an Australian retired tennis player. She was an Australian Institute of Sport scholarship holder. She has won four Grand Slam doubles titles and two Grand Slam mixed doubles titles. She was ranked world No.1 in doubles for three weeks in 2000. She represented Australia at four successive Summer Olympic Games: Atlanta 1996, Sydney 2000, Athens 2004, and Beijing 2008.
+Doc 2(Title: "2007 Porsche Tennis Grand Prix – Doubles") The Doubles Tournament at the 2007 Porsche Tennis Grand Prix took place between 1 and 7 October on the indoor hard courts of the Porsche-Arena in Stuttgart, Germany. Květa Peschke and Rennae Stubbs won the title, defeating Chan Yung-jan and Dinara Safina in the final.
+Doc 3(Title: "2004 Toray Pan Pacific Open – Doubles") Elena Bovina and Rennae Stubbs were the defending champions, but had different outcomes. While Bovina did not compete this year, Stubbs pertnered with Cara Black and successfully defended her title, defeating Elena Likhovtseva and Magdalena Maleeva 6–0, 6–1 in the final. It was the 2nd title in the year for the pair, and the 14th title for Black and 44th title for Stubbs, in their respective careers.</information>
+
+
+--- MODEL ---
+<answer> Rennae Stubbs </answer>
+
+================================================================================
+
+### question: Who has won more Grand Slam titles, Rennae Stubbs or Alicia Molik?
+### gold: ['Rennae Stubbs'] | predicted: 'Rennae Stubbs' | reward: 0.5 | searches: 1 | type: comparison | stop: answer
+--- MODEL ---
+<think>
+</think>
+
+<search> who has won more Grand Slam titles between Rennae Stubbs and Alicia Molik? </search>
+
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Rennae Stubbs") Rennae Stubbs (born 26 March 1971) is an Australian retired tennis player. She was an Australian Institute of Sport scholarship holder. She has won four Grand Slam doubles titles and two Grand Slam mixed doubles titles. She was ranked world No.1 in doubles for three weeks in 2000. She represented Australia at four successive Summer Olympic Games: Atlanta 1996, Sydney 2000, Athens 2004, and Beijing 2008.
+Doc 2(Title: "2007 Porsche Tennis Grand Prix – Doubles") The Doubles Tournament at the 2007 Porsche Tennis Grand Prix took place between 1 and 7 October on the indoor hard courts of the Porsche-Arena in Stuttgart, Germany. Květa Peschke and Rennae Stubbs won the title, defeating Chan Yung-jan and Dinara Safina in the final.
+Doc 3(Title: "Alicia Molik") Alicia Molik (born 27 January 1981) is an Australian former professional tennis player. She reached a career-high singles ranking of world No. 8 and won a bronze medal for Australia at the 2004 Athens Olympics by upsetting then world No. 3 and reigning French Open champion Anastasia Myskina. Molik peaked in the doubles rankings at No. 6 and won two Grand Slam women's doubles titles, the 2005 Australian Open and the 2007 French Open, alongside Svetlana Kuznetsova and Mara Santangelo, respectively. In addition, she won the 2004 Zurich Open, defeating Maria Sharapova in the final, and reached the finals of the 2004 Wimbledon, 2004 US Open, and 2007 Wimbledon mixed doubles events, as well as the quarterfinals of the 2005 Australian Open singles tournament.</information>
+
+
+--- MODEL ---
+<answer>Rennae Stubbs</answer>
+
+================================================================================
+
+### question: Who has won more Grand Slam titles, Rennae Stubbs or Alicia Molik?
+### gold: ['Rennae Stubbs'] | predicted: 'Rennae Stubbs' | reward: 0.5 | searches: 1 | type: comparison | stop: answer
+--- MODEL ---
+<think>
+</think>
+<search>Grand Slam titles won by Rennae Stubbs and Alicia Molik</search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Rennae Stubbs") Rennae Stubbs (born 26 March 1971) is an Australian retired tennis player. She was an Australian Institute of Sport scholarship holder. She has won four Grand Slam doubles titles and two Grand Slam mixed doubles titles. She was ranked world No.1 in doubles for three weeks in 2000. She represented Australia at four successive Summer Olympic Games: Atlanta 1996, Sydney 2000, Athens 2004, and Beijing 2008.
+Doc 2(Title: "Alicia Molik") Alicia Molik (born 27 January 1981) is an Australian former professional tennis player. She reached a career-high singles ranking of world No. 8 and won a bronze medal for Australia at the 2004 Athens Olympics by upsetting then world No. 3 and reigning French Open champion Anastasia Myskina. Molik peaked in the doubles rankings at No. 6 and won two Grand Slam women's doubles titles, the 2005 Australian Open and the 2007 French Open, alongside Svetlana Kuznetsova and Mara Santangelo, respectively. In addition, she won the 2004 Zurich Open, defeating Maria Sharapova in the final, and reached the finals of the 2004 Wimbledon, 2004 US Open, and 2007 Wimbledon mixed doubles events, as well as the quarterfinals of the 2005 Australian Open singles tournament.
+Doc 3(Title: "2007 Porsche Tennis Grand Prix – Doubles") The Doubles Tournament at the 2007 Porsche Tennis Grand Prix took place between 1 and 7 October on the indoor hard courts of the Porsche-Arena in Stuttgart, Germany. Květa Peschke and Rennae Stubbs won the title, defeating Chan Yung-jan and Dinara Safina in the final.</information>
+
+
+--- MODEL ---
+<answer> Rennae Stubbs </answer>
+
+================================================================================
+
+### question: Who has won more Grand Slam titles, Rennae Stubbs or Alicia Molik?
+### gold: ['Rennae Stubbs'] | predicted: 'Rennae Stubbs' | reward: 0.5 | searches: 1 | type: comparison | stop: answer
+--- MODEL ---
+<think>
+</think>
+<search> who won more grand slam titles between Rennae Stubbs and Alicia Molik </search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Rennae Stubbs") Rennae Stubbs (born 26 March 1971) is an Australian retired tennis player. She was an Australian Institute of Sport scholarship holder. She has won four Grand Slam doubles titles and two Grand Slam mixed doubles titles. She was ranked world No.1 in doubles for three weeks in 2000. She represented Australia at four successive Summer Olympic Games: Atlanta 1996, Sydney 2000, Athens 2004, and Beijing 2008.
+Doc 2(Title: "2007 Porsche Tennis Grand Prix – Doubles") The Doubles Tournament at the 2007 Porsche Tennis Grand Prix took place between 1 and 7 October on the indoor hard courts of the Porsche-Arena in Stuttgart, Germany. Květa Peschke and Rennae Stubbs won the title, defeating Chan Yung-jan and Dinara Safina in the final.
+Doc 3(Title: "Alicia Molik") Alicia Molik (born 27 January 1981) is an Australian former professional tennis player. She reached a career-high singles ranking of world No. 8 and won a bronze medal for Australia at the 2004 Athens Olympics by upsetting then world No. 3 and reigning French Open champion Anastasia Myskina. Molik peaked in the doubles rankings at No. 6 and won two Grand Slam women's doubles titles, the 2005 Australian Open and the 2007 French Open, alongside Svetlana Kuznetsova and Mara Santangelo, respectively. In addition, she won the 2004 Zurich Open, defeating Maria Sharapova in the final, and reached the finals of the 2004 Wimbledon, 2004 US Open, and 2007 Wimbledon mixed doubles events, as well as the quarterfinals of the 2005 Australian Open singles tournament.</information>
+
+
+--- MODEL ---
+<answer> Rennae Stubbs </answer>
+
+================================================================================
+

@@ -1,0 +1,90 @@
+### question: Have tennis players Amélie Mauresmo and Vitas Gerulaitis both won titles at Wimbledon?
+### gold: ['yes'] | predicted: 'yes' | reward: 1.0 | searches: 1 | type: comparison | stop: answer
+--- MODEL ---
+<search> Amélie Mauresmo and Vitas Gerulaitis Wimbledon titles </search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Amélie Mauresmo") Amélie Simone Mauresmo ] (born 5 July 1979) is a French former professional tennis player, and a former world No. 1. Mauresmo won two Grand Slam singles titles at the Australian Open and at Wimbledon, and also won a Silver Medal at the 2004 Summer Olympics.
+Doc 2(Title: "2006 Wimbledon Championships – Women's Singles") Amélie Mauresmo won her first Wimbledon title, defeating Justine Henin-Hardenne in the final, 2–6, 6–3, 6–4. It was her second and last Grand Slam title, having won the Australian Open earlier in the year. Mauresmo also became the first French woman to win Wimbledon since Suzanne Lenglen in 1925. With her loss, Henin-Hardenne missed the chance of completing a career Grand Slam.
+Doc 3(Title: "Vitas Gerulaitis") Vytautas Kevin Gerulaitis (July 26, 1954 – September 17, 1994) was an American professional tennis player. In 1975, Gerulaitis won the men's doubles title at Wimbledon, partnering with Sandy Mayer. He won the men's singles title at one of the two Australian Open tournaments held in 1977 (Gerulaitis won the tournament that was held in December, while Roscoe Tanner won the earlier January tournament). Gerulaitis also won two Italian Open titles, in 1977 and 1979, and the WCT Finals in Dallas, in 1978.</information>
+
+
+--- MODEL ---
+<answer> yes </answer>
+
+================================================================================
+
+### question: Have tennis players Amélie Mauresmo and Vitas Gerulaitis both won titles at Wimbledon?
+### gold: ['yes'] | predicted: 'yes' | reward: 1.0 | searches: 1 | type: comparison | stop: answer
+--- MODEL ---
+<search> Amélie Mauresmo and Vitas Gerulaitis Wimbledon titles </search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Amélie Mauresmo") Amélie Simone Mauresmo ] (born 5 July 1979) is a French former professional tennis player, and a former world No. 1. Mauresmo won two Grand Slam singles titles at the Australian Open and at Wimbledon, and also won a Silver Medal at the 2004 Summer Olympics.
+Doc 2(Title: "2006 Wimbledon Championships – Women's Singles") Amélie Mauresmo won her first Wimbledon title, defeating Justine Henin-Hardenne in the final, 2–6, 6–3, 6–4. It was her second and last Grand Slam title, having won the Australian Open earlier in the year. Mauresmo also became the first French woman to win Wimbledon since Suzanne Lenglen in 1925. With her loss, Henin-Hardenne missed the chance of completing a career Grand Slam.
+Doc 3(Title: "Vitas Gerulaitis") Vytautas Kevin Gerulaitis (July 26, 1954 – September 17, 1994) was an American professional tennis player. In 1975, Gerulaitis won the men's doubles title at Wimbledon, partnering with Sandy Mayer. He won the men's singles title at one of the two Australian Open tournaments held in 1977 (Gerulaitis won the tournament that was held in December, while Roscoe Tanner won the earlier January tournament). Gerulaitis also won two Italian Open titles, in 1977 and 1979, and the WCT Finals in Dallas, in 1978.</information>
+
+
+--- MODEL ---
+<answer> yes </answer>
+
+================================================================================
+
+### question: Have tennis players Amélie Mauresmo and Vitas Gerulaitis both won titles at Wimbledon?
+### gold: ['yes'] | predicted: 'yes' | reward: 1.0 | searches: 1 | type: comparison | stop: answer
+--- MODEL ---
+<search> Amélie Mauresmo and Vitas Gerulaitis Wimbledon titles </search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Amélie Mauresmo") Amélie Simone Mauresmo ] (born 5 July 1979) is a French former professional tennis player, and a former world No. 1. Mauresmo won two Grand Slam singles titles at the Australian Open and at Wimbledon, and also won a Silver Medal at the 2004 Summer Olympics.
+Doc 2(Title: "2006 Wimbledon Championships – Women's Singles") Amélie Mauresmo won her first Wimbledon title, defeating Justine Henin-Hardenne in the final, 2–6, 6–3, 6–4. It was her second and last Grand Slam title, having won the Australian Open earlier in the year. Mauresmo also became the first French woman to win Wimbledon since Suzanne Lenglen in 1925. With her loss, Henin-Hardenne missed the chance of completing a career Grand Slam.
+Doc 3(Title: "Vitas Gerulaitis") Vytautas Kevin Gerulaitis (July 26, 1954 – September 17, 1994) was an American professional tennis player. In 1975, Gerulaitis won the men's doubles title at Wimbledon, partnering with Sandy Mayer. He won the men's singles title at one of the two Australian Open tournaments held in 1977 (Gerulaitis won the tournament that was held in December, while Roscoe Tanner won the earlier January tournament). Gerulaitis also won two Italian Open titles, in 1977 and 1979, and the WCT Finals in Dallas, in 1978.</information>
+
+
+--- MODEL ---
+<answer> yes </answer>
+
+================================================================================
+
+### question: Have tennis players Amélie Mauresmo and Vitas Gerulaitis both won titles at Wimbledon?
+### gold: ['yes'] | predicted: 'yes' | reward: 1.0 | searches: 1 | type: comparison | stop: answer
+--- MODEL ---
+<search> Amélie Mauresmo and Vitas Gerulaitis Wimbledon titles </search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Amélie Mauresmo") Amélie Simone Mauresmo ] (born 5 July 1979) is a French former professional tennis player, and a former world No. 1. Mauresmo won two Grand Slam singles titles at the Australian Open and at Wimbledon, and also won a Silver Medal at the 2004 Summer Olympics.
+Doc 2(Title: "2006 Wimbledon Championships – Women's Singles") Amélie Mauresmo won her first Wimbledon title, defeating Justine Henin-Hardenne in the final, 2–6, 6–3, 6–4. It was her second and last Grand Slam title, having won the Australian Open earlier in the year. Mauresmo also became the first French woman to win Wimbledon since Suzanne Lenglen in 1925. With her loss, Henin-Hardenne missed the chance of completing a career Grand Slam.
+Doc 3(Title: "Vitas Gerulaitis") Vytautas Kevin Gerulaitis (July 26, 1954 – September 17, 1994) was an American professional tennis player. In 1975, Gerulaitis won the men's doubles title at Wimbledon, partnering with Sandy Mayer. He won the men's singles title at one of the two Australian Open tournaments held in 1977 (Gerulaitis won the tournament that was held in December, while Roscoe Tanner won the earlier January tournament). Gerulaitis also won two Italian Open titles, in 1977 and 1979, and the WCT Finals in Dallas, in 1978.</information>
+
+
+--- MODEL ---
+<answer> yes </answer>
+
+================================================================================
+
+### question: Have tennis players Amélie Mauresmo and Vitas Gerulaitis both won titles at Wimbledon?
+### gold: ['yes'] | predicted: 'yes' | reward: 1.0 | searches: 1 | type: comparison | stop: answer
+--- MODEL ---
+<search> Amélie Mauresmo and Vitas Gerulaitis Wimbledon titles </search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Amélie Mauresmo") Amélie Simone Mauresmo ] (born 5 July 1979) is a French former professional tennis player, and a former world No. 1. Mauresmo won two Grand Slam singles titles at the Australian Open and at Wimbledon, and also won a Silver Medal at the 2004 Summer Olympics.
+Doc 2(Title: "2006 Wimbledon Championships – Women's Singles") Amélie Mauresmo won her first Wimbledon title, defeating Justine Henin-Hardenne in the final, 2–6, 6–3, 6–4. It was her second and last Grand Slam title, having won the Australian Open earlier in the year. Mauresmo also became the first French woman to win Wimbledon since Suzanne Lenglen in 1925. With her loss, Henin-Hardenne missed the chance of completing a career Grand Slam.
+Doc 3(Title: "Vitas Gerulaitis") Vytautas Kevin Gerulaitis (July 26, 1954 – September 17, 1994) was an American professional tennis player. In 1975, Gerulaitis won the men's doubles title at Wimbledon, partnering with Sandy Mayer. He won the men's singles title at one of the two Australian Open tournaments held in 1977 (Gerulaitis won the tournament that was held in December, while Roscoe Tanner won the earlier January tournament). Gerulaitis also won two Italian Open titles, in 1977 and 1979, and the WCT Finals in Dallas, in 1978.</information>
+
+
+--- MODEL ---
+<answer> yes </answer>
+
+================================================================================
+

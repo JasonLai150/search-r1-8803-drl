@@ -1,0 +1,90 @@
+### question: What is the name of the group that owns the record label which released Jordan Fisher's self-titled EP?
+### gold: ['Disney Music Group'] | predicted: 'Hollywood Records' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<search> What is the name of the group that owns the record label which released Jordan Fisher's self-titled EP? </search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Jordan Fisher") Jordan William Fisher (born April 24, 1994) is an American singer, dancer and actor. His self-titled EP was released by Hollywood Records on August 19, 2016. He has had recurring roles on the television series, "The Secret Life of the American Teenager" and "Liv and Maddie", and supporting roles in the television films, "Teen Beach Movie", "Teen Beach 2" and "", and is featured on the "Moana" soundtrack. He assumed the role of John Laurens/Philip Hamilton in the Broadway production of "Hamilton" on November 22, 2016. He played Noah Patrick in the TV series "Teen Wolf".
+Doc 2(Title: "Gossip discography") The discography of Gossip, an American indie rock band, consists of five studio albums, four live albums, two compilation albums, seven extended plays, eleven singles, and ten music videos. The group was founded in 1999 by vocalist Beth Ditto, guitarist Brace Paine and drummer Kathy Mendonca while attending Evergreen State College in Olympia, Washington. The following year they released a self-titled EP on the independent record label K Records. Gossip released their debut studio album, "That's Not What I Heard", in January 2001. Their second EP, "Arkansas Heat", was issued the next year. "Movement", the band's second studio album, and a live album titled "Undead in NYC" followed in 2003.
+Doc 3(Title: "Blue Jordan Records") Blue Jordan Records is an independent record label in the Northside neighborhood of Cincinnati, Ohio. It was spawned by the Blue Jordan Coffeehouse, which closed in 1996, the same year that Janet Pressley founded the label. The label is self-described as "a collective of artists based in the Cincinnati area who have pledged to share their resources and talents with one another and with the listening public." "The Cincinnati Post" said, "Blue Jordan is as much a state of mind as a record label." and described its origins, "When the coffeehouse folded the musicians who played and sang there simply stuck together and have been releasing CDs and making music ever since." In addition to releasing records the label has organized numerous acclaimed concert showcases and music festivals. Their 2008 series of house concerts is "Living Room Shows".</information>
+
+
+--- MODEL ---
+<answer> Hollywood Records </answer>
+
+================================================================================
+
+### question: What is the name of the group that owns the record label which released Jordan Fisher's self-titled EP?
+### gold: ['Disney Music Group'] | predicted: 'Hollywood Records' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<search> What is the name of the group that owns the record label which released Jordan Fisher's self-titled EP </search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Jordan Fisher") Jordan William Fisher (born April 24, 1994) is an American singer, dancer and actor. His self-titled EP was released by Hollywood Records on August 19, 2016. He has had recurring roles on the television series, "The Secret Life of the American Teenager" and "Liv and Maddie", and supporting roles in the television films, "Teen Beach Movie", "Teen Beach 2" and "", and is featured on the "Moana" soundtrack. He assumed the role of John Laurens/Philip Hamilton in the Broadway production of "Hamilton" on November 22, 2016. He played Noah Patrick in the TV series "Teen Wolf".
+Doc 2(Title: "Gossip discography") The discography of Gossip, an American indie rock band, consists of five studio albums, four live albums, two compilation albums, seven extended plays, eleven singles, and ten music videos. The group was founded in 1999 by vocalist Beth Ditto, guitarist Brace Paine and drummer Kathy Mendonca while attending Evergreen State College in Olympia, Washington. The following year they released a self-titled EP on the independent record label K Records. Gossip released their debut studio album, "That's Not What I Heard", in January 2001. Their second EP, "Arkansas Heat", was issued the next year. "Movement", the band's second studio album, and a live album titled "Undead in NYC" followed in 2003.
+Doc 3(Title: "Blue Jordan Records") Blue Jordan Records is an independent record label in the Northside neighborhood of Cincinnati, Ohio. It was spawned by the Blue Jordan Coffeehouse, which closed in 1996, the same year that Janet Pressley founded the label. The label is self-described as "a collective of artists based in the Cincinnati area who have pledged to share their resources and talents with one another and with the listening public." "The Cincinnati Post" said, "Blue Jordan is as much a state of mind as a record label." and described its origins, "When the coffeehouse folded the musicians who played and sang there simply stuck together and have been releasing CDs and making music ever since." In addition to releasing records the label has organized numerous acclaimed concert showcases and music festivals. Their 2008 series of house concerts is "Living Room Shows".</information>
+
+
+--- MODEL ---
+<answer> Hollywood Records </answer>
+
+================================================================================
+
+### question: What is the name of the group that owns the record label which released Jordan Fisher's self-titled EP?
+### gold: ['Disney Music Group'] | predicted: 'Hollywood Records' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<search> What is the name of the group that owns the record label which released Jordan Fisher's self-titled EP </search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Jordan Fisher") Jordan William Fisher (born April 24, 1994) is an American singer, dancer and actor. His self-titled EP was released by Hollywood Records on August 19, 2016. He has had recurring roles on the television series, "The Secret Life of the American Teenager" and "Liv and Maddie", and supporting roles in the television films, "Teen Beach Movie", "Teen Beach 2" and "", and is featured on the "Moana" soundtrack. He assumed the role of John Laurens/Philip Hamilton in the Broadway production of "Hamilton" on November 22, 2016. He played Noah Patrick in the TV series "Teen Wolf".
+Doc 2(Title: "Gossip discography") The discography of Gossip, an American indie rock band, consists of five studio albums, four live albums, two compilation albums, seven extended plays, eleven singles, and ten music videos. The group was founded in 1999 by vocalist Beth Ditto, guitarist Brace Paine and drummer Kathy Mendonca while attending Evergreen State College in Olympia, Washington. The following year they released a self-titled EP on the independent record label K Records. Gossip released their debut studio album, "That's Not What I Heard", in January 2001. Their second EP, "Arkansas Heat", was issued the next year. "Movement", the band's second studio album, and a live album titled "Undead in NYC" followed in 2003.
+Doc 3(Title: "Blue Jordan Records") Blue Jordan Records is an independent record label in the Northside neighborhood of Cincinnati, Ohio. It was spawned by the Blue Jordan Coffeehouse, which closed in 1996, the same year that Janet Pressley founded the label. The label is self-described as "a collective of artists based in the Cincinnati area who have pledged to share their resources and talents with one another and with the listening public." "The Cincinnati Post" said, "Blue Jordan is as much a state of mind as a record label." and described its origins, "When the coffeehouse folded the musicians who played and sang there simply stuck together and have been releasing CDs and making music ever since." In addition to releasing records the label has organized numerous acclaimed concert showcases and music festivals. Their 2008 series of house concerts is "Living Room Shows".</information>
+
+
+--- MODEL ---
+<answer> Hollywood Records </answer>
+
+================================================================================
+
+### question: What is the name of the group that owns the record label which released Jordan Fisher's self-titled EP?
+### gold: ['Disney Music Group'] | predicted: 'Hollywood Records' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<search> What is the name of the group that owns the record label which released Jordan Fisher's self-titled EP </search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Jordan Fisher") Jordan William Fisher (born April 24, 1994) is an American singer, dancer and actor. His self-titled EP was released by Hollywood Records on August 19, 2016. He has had recurring roles on the television series, "The Secret Life of the American Teenager" and "Liv and Maddie", and supporting roles in the television films, "Teen Beach Movie", "Teen Beach 2" and "", and is featured on the "Moana" soundtrack. He assumed the role of John Laurens/Philip Hamilton in the Broadway production of "Hamilton" on November 22, 2016. He played Noah Patrick in the TV series "Teen Wolf".
+Doc 2(Title: "Gossip discography") The discography of Gossip, an American indie rock band, consists of five studio albums, four live albums, two compilation albums, seven extended plays, eleven singles, and ten music videos. The group was founded in 1999 by vocalist Beth Ditto, guitarist Brace Paine and drummer Kathy Mendonca while attending Evergreen State College in Olympia, Washington. The following year they released a self-titled EP on the independent record label K Records. Gossip released their debut studio album, "That's Not What I Heard", in January 2001. Their second EP, "Arkansas Heat", was issued the next year. "Movement", the band's second studio album, and a live album titled "Undead in NYC" followed in 2003.
+Doc 3(Title: "Blue Jordan Records") Blue Jordan Records is an independent record label in the Northside neighborhood of Cincinnati, Ohio. It was spawned by the Blue Jordan Coffeehouse, which closed in 1996, the same year that Janet Pressley founded the label. The label is self-described as "a collective of artists based in the Cincinnati area who have pledged to share their resources and talents with one another and with the listening public." "The Cincinnati Post" said, "Blue Jordan is as much a state of mind as a record label." and described its origins, "When the coffeehouse folded the musicians who played and sang there simply stuck together and have been releasing CDs and making music ever since." In addition to releasing records the label has organized numerous acclaimed concert showcases and music festivals. Their 2008 series of house concerts is "Living Room Shows".</information>
+
+
+--- MODEL ---
+<answer> Hollywood Records </answer>
+
+================================================================================
+
+### question: What is the name of the group that owns the record label which released Jordan Fisher's self-titled EP?
+### gold: ['Disney Music Group'] | predicted: 'Hollywood Records' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<search> What is the name of the group that owns the record label which released Jordan Fisher's self-titled EP </search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Jordan Fisher") Jordan William Fisher (born April 24, 1994) is an American singer, dancer and actor. His self-titled EP was released by Hollywood Records on August 19, 2016. He has had recurring roles on the television series, "The Secret Life of the American Teenager" and "Liv and Maddie", and supporting roles in the television films, "Teen Beach Movie", "Teen Beach 2" and "", and is featured on the "Moana" soundtrack. He assumed the role of John Laurens/Philip Hamilton in the Broadway production of "Hamilton" on November 22, 2016. He played Noah Patrick in the TV series "Teen Wolf".
+Doc 2(Title: "Gossip discography") The discography of Gossip, an American indie rock band, consists of five studio albums, four live albums, two compilation albums, seven extended plays, eleven singles, and ten music videos. The group was founded in 1999 by vocalist Beth Ditto, guitarist Brace Paine and drummer Kathy Mendonca while attending Evergreen State College in Olympia, Washington. The following year they released a self-titled EP on the independent record label K Records. Gossip released their debut studio album, "That's Not What I Heard", in January 2001. Their second EP, "Arkansas Heat", was issued the next year. "Movement", the band's second studio album, and a live album titled "Undead in NYC" followed in 2003.
+Doc 3(Title: "Blue Jordan Records") Blue Jordan Records is an independent record label in the Northside neighborhood of Cincinnati, Ohio. It was spawned by the Blue Jordan Coffeehouse, which closed in 1996, the same year that Janet Pressley founded the label. The label is self-described as "a collective of artists based in the Cincinnati area who have pledged to share their resources and talents with one another and with the listening public." "The Cincinnati Post" said, "Blue Jordan is as much a state of mind as a record label." and described its origins, "When the coffeehouse folded the musicians who played and sang there simply stuck together and have been releasing CDs and making music ever since." In addition to releasing records the label has organized numerous acclaimed concert showcases and music festivals. Their 2008 series of house concerts is "Living Room Shows".</information>
+
+
+--- MODEL ---
+<answer> Hollywood Records </answer>
+
+================================================================================
+

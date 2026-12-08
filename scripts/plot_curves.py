@@ -1,6 +1,9 @@
 """Training curves from one or more log.jsonl files.
 
     python scripts/plot_curves.py runs/baseline_s0/log.jsonl runs/baseline_s1/log.jsonl --out curves.png
+    python scripts/plot_curves.py "Baseline=runs/baseline_s0/log.jsonl" "Cost=runs/cost_s0/log.jsonl"
+
+A run is labelled by its directory name unless given as LABEL=PATH.
 """
 import argparse
 import json
@@ -11,7 +14,8 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 
-PANELS = [("reward", "Train reward (EM)"), ("searches", "Searches per rollout"),
+# EM, not reward: the reward differs between reward functions, EM does not.
+PANELS = [("em", "Train EM"), ("searches", "Searches per rollout"),
           ("model_tokens", "Model tokens per rollout")]
 
 
@@ -33,13 +37,14 @@ def main():
     args = ap.parse_args()
 
     fig, axes = plt.subplots(1, len(PANELS), figsize=(5 * len(PANELS), 3.6))
-    for path in args.logs:
+    for spec in args.logs:
+        label, _, path = spec.rpartition("=")
         with open(path) as f:
             rows = [json.loads(line) for line in f if line.strip()]
         if not rows:
             print(f"{path}: empty, skipped")
             continue
-        label = os.path.basename(os.path.dirname(os.path.abspath(path)))
+        label = label or os.path.basename(os.path.dirname(os.path.abspath(path)))
         steps = [r["step"] for r in rows]
         for ax, (key, _) in zip(axes, PANELS):
             ax.plot(steps, smooth([r[key] for r in rows], args.smooth), label=label, linewidth=1.5)

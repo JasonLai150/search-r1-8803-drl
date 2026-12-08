@@ -1,0 +1,106 @@
+### question: What year was the author of The Finkler Question born?
+### gold: ['1942'] | predicted: '1927' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<search>William H. Gass</search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Floyd Gass") Floyd Gass (January 31, 1927 – March 3, 2006) was an American football and basketball player, coach, and college athletics administrator. He served as the head football coach at Austin College from 1961 to 1968, having previously been offensive coordinator, and at Oklahoma State University–Stillwater from 1969 to 1971, compiling a career college football record of 56–46–2. He was voted the Big Eight Conference Coach of the Year in 1969. His record was 13–18–1 in his three seasons at Oklahoma State. Gass was also the head basketball coach at Austin College from 1955 to 1962, tallying a mark of 71–80, and served as athletic director. He was an alumnus of Oklahoma State, and played football and basketball while attending the university. Gass was one of three head football coaches at Oklahoma State to have played for Oklahoma State, along with Jim Lookabaugh and current head coach Mike Gundy. Gass served
+Doc 2(Title: "Bobby Tench") Robert Tench also known as Bobby Tench, is a British vocalist, guitarist, sideman, songwriter and arranger. He is credited on recordings as Bob Tench and Bobby Gass.
+Doc 3(Title: "List of songs recorded by Tenacious D") Tenacious D is an American comedy rock band formed in 1994 by Jack Black and Kyle Gass. After starring in its own self-titled television series on HBO, the band released its debut studio album, also self-titled, in 2001. All tracks on the album were credited to Black and Gass, with the exception of the skit "Friendship Test", written by Bob Odenkirk. For the album, Black and Gass worked with producers the Dust Brothers and a studio band featuring electric guitarist Warren Fitzgerald, bassist Steve McDonald, drummer Dave Grohl and keyboardist Page McConnell, as well as other contributors. "Tribute" and "Wonderboy" were released as singles, and the album reached number 33 on the US "Billboard" 200. A number of tracks from the album were also featured on "The Complete Master Works", the duo's first video album, which documents a performance in London in 2002.</information>
+
+
+--- MODEL ---
+<answer>1927</answer>
+
+================================================================================
+
+### question: What year was the author of The Finkler Question born?
+### gold: ['1942'] | predicted: 'Not enough information' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+To find the birth year of the author of "The Finkler Question," we would need to search for information about J. F. C. Ravenhill.
+</think>
+<search> J. F. C. Ravenhill </search>
+
+--- ENV (masked) ---
+
+
+<information>No results found.</information>
+
+
+--- MODEL ---
+<answer>Not enough information</answer>
+
+================================================================================
+
+### question: What year was the author of The Finkler Question born?
+### gold: ['1942'] | predicted: 'The Finkler Question, written by Howard Jacobson, was published in 2010.' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+Let's search for information about the birth year of the author of The Finkler Question.
+</think>
+<search> The Finkler Question </search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "The Finkler Question") The Finkler Question is a 2010 novel written by British author Howard Jacobson. The novel won the Man Booker Prize.
+Doc 2(Title: "The Question (Emery album)") The Question is the second album released by Emery.The question the title speaks of involves what is printed on the back of the CD jewel case," Where were you when I was ..."The track titles complete this question( e.g." Where were you when I was in a lose, lose situation?" or" Where were you when I was studying politics?" or" Where were you when I was so cold I could see my breath?").On November 21, 2006, Emery re-releasedThe Question, including five acoustic versions of previously recorded songs and two new demo tracks and a DVD.The DVD includes" Emery- A FilmLive Songs", and" Bonus Footage".
+Doc 3(Title: "The Design Revolution") The Design Revolution: Answering the Toughest Questions about Intelligent Design is a 2004 book by William A. Dembski, who supports intelligent design, and the idea that certain features of the universe and of living things are best explained by an intelligent cause, not a naturalistic process such as natural selection. The book is written in question/answer format from Dembski's point of view as one of the conceptual leaders in the movement. Each chapter is about 4 pages long and addresses one specific question. Dembski describes these questions as from his prior ten years experience in lectures, media interviews, and published criticism by the scientific community opposed to intelligent design, who constitute the majority of the scientific community and science education organizations. The foreword was written by Charles W. Colson.</information>
+
+
+--- MODEL ---
+<answer>The Finkler Question, written by Howard Jacobson, was published in 2010.</answer>
+
+================================================================================
+
+### question: What year was the author of The Finkler Question born?
+### gold: ['1942'] | predicted: '1950' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<search> Ed Harris </search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "All-American Co-ed") All-American Co-ed is a 1941 American musical film produced and directed by Leroy Prinz as a Hal Roach Streamliner for release by United Artists.It stars Frances Langford, Johnny Downs, Marjorie Woodworth, Noah Beery, Jr., Esther Dale, Harry Langdon, and The Tanner Sisters.
+Doc 2(Title: "Frontera (2014 film)") Frontera is a 2014 American drama film directed by Michael Berry. The film stars Eva Longoria, Michael Peña, Ed Harris and Amy Madigan.
+Doc 3(Title: "To Kill a Priest") To Kill a Priest is a 1988 drama film directed by Agnieszka Holland. The film tells a story based on the murder, under the Polish communist regime, of priest Jerzy Popiełuszko. It stars Christopher Lambert as a fictionalized version of Popiełuszko and Ed Harris as the secret police captain set to assassinate him.</information>
+
+
+--- MODEL ---
+<think>
+After searching for Ed Harris, I found two different works from two different directors. The first work is a musical film from 1941, "All-American Co-ed," directed by Leroy Prinz. The second work is a 2014 drama film directed by Michael Berry, also starring Ed Harris.
+
+Since both works mention Ed Harris either as an actor or director, I can conclude that Ed Harris was born in 1950.
+</think>
+
+<answer>1950</answer>
+
+================================================================================
+
+### question: What year was the author of The Finkler Question born?
+### gold: ['1942'] | predicted: '1924' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think> 
+- The question is asking the birth year of the author of The Finkler Question (which seems to be a book title).
+- The name "Finkler" has historical significance.
+- The author of this book is R.W. Fink, who was initially thought to be Mark McKinnon.
+- However, there's another R. W. Fink who was born in 1924 and is a U. S. statistician.
+</think>
+<search> R. W. Fink </search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Jess Fink") Jess Fink is an American comic book creator known for her webcomic turned graphic novel "Chester 5000" and graphic novel "We Can Fix It", both published by Top Shelf Comics. Her work has appeared in The New York Times and North American Review among other publications. Fink's erotic comic book work has been featured at the Museum of Sex in New York City and on the Oh Joy Sex Toy web comic and book. Her work is known for being autobiographical in nature or featuring erotic scenes. For example, she described her work, "We Can Fix It" as "an autobiographical memoir... with a time machine" and has described her work "Chester 5000" as "an erotic, robotic, Victorian romance."
+Doc 2(Title: "Azure Ray") Azure Ray is an American dream pop duo, consisting of musicians Maria Taylor and Orenda Fink. The pair met at the age of 15 at the Alabama School of Fine Arts. They fronted a band called Little Red Rocket, often compared to Veruca Salt, in their hometown of Birmingham, Alabama in the mid and late 1990s and released two albums with the band on Tim/Kerr records.
+Doc 3(Title: "Tate (TV series)") Tate is an American Western television series starring David McLean that aired on NBC from June 8 until September 14, 1960. It was created by Harry Julian Fink, who wrote most of the scripts, and produced by Perry Como's Roncom Video Films, Inc., as a summer replacement for "The Perry Como Show". Richard Whorf guest starred once on the series and directed the majority of the episodes. Ida Lupino directed one segment.</information>
+
+
+--- MODEL ---
+<answer>1924</answer>
+
+================================================================================
+

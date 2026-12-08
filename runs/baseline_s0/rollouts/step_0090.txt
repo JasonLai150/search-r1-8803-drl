@@ -1,0 +1,90 @@
+### question: Uri Singer, an American national originally from Israel, is a businessman and film producer, Singer has produced multiple award-winning films, among them are actors like Winona Ryder is an American actress, born on what date?
+### gold: ['October 29, 1971'] | predicted: 'October 29, 1971' | reward: 1.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<search> Uri Singer - American national born Israel - film producer - award-winning films - Winona Ryder - actress - born date - </search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Uri Singer") Uri Singer, an American national originally from Israel, is a businessman and film producer. He is the owner of Passage Pictures (formally known as BB Film Productions). Singer has produced multiple award-winning films, among them are "Open Road" (Andy García, Juliette Lewis and Camilla Belle), "Like Sunday, Like Rain" (written and directed by Frank Whaley) with Leighton Meester, Debra Messing and Billie Joe Armstrong; "Experimenter" (written and directed by Michael Almereyda) with Peter Sarsgaard and Winona Ryder.
+Doc 2(Title: "Winona Ryder") Winona Ryder (born Winona Laura Horowitz; October 29, 1971) is an American actress. One of the most successful and iconic actresses of the 1990s, she made her film debut in the film "Lucas" (1986). As Lydia Deetz, a goth teenager in Tim Burton's "Beetlejuice" (1988), she won critical acclaim and widespread recognition. After appearances in film and on television, Ryder continued her acting career with the cult film "Heathers" (1988), a controversial satire of teenage suicide and high school life that has since become a landmark teen film. She later appeared in the coming of age drama "Mermaids" (1990), earning a Golden Globe Award nomination, and in the same year appeared alongside Johnny Depp in Burton's dark fairy-tale "Edward Scissorhands" (1990), and shortly thereafter with Keanu Reeves in Francis Ford Coppola's gothic romance "Bram Stoker's Dracula" (1992).
+Doc 3(Title: "Winona Riders (Tsuki no Uragawa)") Winona Riders (Tsuki no Uragawa) (Winona Riders ～月の裏側～ , "Winona Riders (Other Side of the Moon)") is an album by Tsukiko Amano, named after the famous American actress Winona Ryder. It is a collection of all the B-side tracks from the single 箱庭 (Hakoniwa) to 鮫 (Same). It was released on March 3, 2004, labeled under Otokura Records and distributed by Pony Canyon.</information>
+
+
+--- MODEL ---
+<answer> October 29, 1971 </answer>
+
+================================================================================
+
+### question: Uri Singer, an American national originally from Israel, is a businessman and film producer, Singer has produced multiple award-winning films, among them are actors like Winona Ryder is an American actress, born on what date?
+### gold: ['October 29, 1971'] | predicted: 'October 29, 1971' | reward: 1.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<search> Uri Singer - American actress born on what date - Winona Ryder </search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Uri Singer") Uri Singer, an American national originally from Israel, is a businessman and film producer. He is the owner of Passage Pictures (formally known as BB Film Productions). Singer has produced multiple award-winning films, among them are "Open Road" (Andy García, Juliette Lewis and Camilla Belle), "Like Sunday, Like Rain" (written and directed by Frank Whaley) with Leighton Meester, Debra Messing and Billie Joe Armstrong; "Experimenter" (written and directed by Michael Almereyda) with Peter Sarsgaard and Winona Ryder.
+Doc 2(Title: "Winona Riders (Tsuki no Uragawa)") Winona Riders (Tsuki no Uragawa) (Winona Riders ～月の裏側～ , "Winona Riders (Other Side of the Moon)") is an album by Tsukiko Amano, named after the famous American actress Winona Ryder. It is a collection of all the B-side tracks from the single 箱庭 (Hakoniwa) to 鮫 (Same). It was released on March 3, 2004, labeled under Otokura Records and distributed by Pony Canyon.
+Doc 3(Title: "Winona Ryder") Winona Ryder (born Winona Laura Horowitz; October 29, 1971) is an American actress. One of the most successful and iconic actresses of the 1990s, she made her film debut in the film "Lucas" (1986). As Lydia Deetz, a goth teenager in Tim Burton's "Beetlejuice" (1988), she won critical acclaim and widespread recognition. After appearances in film and on television, Ryder continued her acting career with the cult film "Heathers" (1988), a controversial satire of teenage suicide and high school life that has since become a landmark teen film. She later appeared in the coming of age drama "Mermaids" (1990), earning a Golden Globe Award nomination, and in the same year appeared alongside Johnny Depp in Burton's dark fairy-tale "Edward Scissorhands" (1990), and shortly thereafter with Keanu Reeves in Francis Ford Coppola's gothic romance "Bram Stoker's Dracula" (1992).</information>
+
+
+--- MODEL ---
+<answer> October 29, 1971 </answer>
+
+================================================================================
+
+### question: Uri Singer, an American national originally from Israel, is a businessman and film producer, Singer has produced multiple award-winning films, among them are actors like Winona Ryder is an American actress, born on what date?
+### gold: ['October 29, 1971'] | predicted: 'October 29, 1971' | reward: 1.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<search> Uri Singer, an American national originally from Israel, is a businessman and film producer, and among his award-winning films is actor Winona Ryder - what date was Winona Ryder born? </search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Uri Singer") Uri Singer, an American national originally from Israel, is a businessman and film producer. He is the owner of Passage Pictures (formally known as BB Film Productions). Singer has produced multiple award-winning films, among them are "Open Road" (Andy García, Juliette Lewis and Camilla Belle), "Like Sunday, Like Rain" (written and directed by Frank Whaley) with Leighton Meester, Debra Messing and Billie Joe Armstrong; "Experimenter" (written and directed by Michael Almereyda) with Peter Sarsgaard and Winona Ryder.
+Doc 2(Title: "Winona Ryder") Winona Ryder (born Winona Laura Horowitz; October 29, 1971) is an American actress. One of the most successful and iconic actresses of the 1990s, she made her film debut in the film "Lucas" (1986). As Lydia Deetz, a goth teenager in Tim Burton's "Beetlejuice" (1988), she won critical acclaim and widespread recognition. After appearances in film and on television, Ryder continued her acting career with the cult film "Heathers" (1988), a controversial satire of teenage suicide and high school life that has since become a landmark teen film. She later appeared in the coming of age drama "Mermaids" (1990), earning a Golden Globe Award nomination, and in the same year appeared alongside Johnny Depp in Burton's dark fairy-tale "Edward Scissorhands" (1990), and shortly thereafter with Keanu Reeves in Francis Ford Coppola's gothic romance "Bram Stoker's Dracula" (1992).
+Doc 3(Title: "Welcome Home, Roxy Carmichael") Welcome Home, Roxy Carmichael is a 1990 American comedy-drama film starring Winona Ryder and Jeff Daniels.</information>
+
+
+--- MODEL ---
+<answer> October 29, 1971 </answer>
+
+================================================================================
+
+### question: Uri Singer, an American national originally from Israel, is a businessman and film producer, Singer has produced multiple award-winning films, among them are actors like Winona Ryder is an American actress, born on what date?
+### gold: ['October 29, 1971'] | predicted: 'October 29, 1971' | reward: 1.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<search> Uri Singer - award-winning films - actors born - Winona Ryder - date of birth </search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Uri Singer") Uri Singer, an American national originally from Israel, is a businessman and film producer. He is the owner of Passage Pictures (formally known as BB Film Productions). Singer has produced multiple award-winning films, among them are "Open Road" (Andy García, Juliette Lewis and Camilla Belle), "Like Sunday, Like Rain" (written and directed by Frank Whaley) with Leighton Meester, Debra Messing and Billie Joe Armstrong; "Experimenter" (written and directed by Michael Almereyda) with Peter Sarsgaard and Winona Ryder.
+Doc 2(Title: "Winona Ryder") Winona Ryder (born Winona Laura Horowitz; October 29, 1971) is an American actress. One of the most successful and iconic actresses of the 1990s, she made her film debut in the film "Lucas" (1986). As Lydia Deetz, a goth teenager in Tim Burton's "Beetlejuice" (1988), she won critical acclaim and widespread recognition. After appearances in film and on television, Ryder continued her acting career with the cult film "Heathers" (1988), a controversial satire of teenage suicide and high school life that has since become a landmark teen film. She later appeared in the coming of age drama "Mermaids" (1990), earning a Golden Globe Award nomination, and in the same year appeared alongside Johnny Depp in Burton's dark fairy-tale "Edward Scissorhands" (1990), and shortly thereafter with Keanu Reeves in Francis Ford Coppola's gothic romance "Bram Stoker's Dracula" (1992).
+Doc 3(Title: "How to Make an American Quilt") How to Make an American Quilt is a 1995 American drama film based on the 1991 novel of the same name by Whitney Otto. Directed by Jocelyn Moorhouse, the film stars Winona Ryder, Anne Bancroft, Ellen Burstyn, Kate Nelligan and Alfre Woodard. The film received a nomination for the Screen Actors Guild Award for Outstanding Performance by a Cast in a Motion Picture.</information>
+
+
+--- MODEL ---
+<answer> October 29, 1971 </answer>
+
+================================================================================
+
+### question: Uri Singer, an American national originally from Israel, is a businessman and film producer, Singer has produced multiple award-winning films, among them are actors like Winona Ryder is an American actress, born on what date?
+### gold: ['October 29, 1971'] | predicted: '16th March' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<search> Uri Singer - USA - film producer - birth date of actors - Winona Ryder - born date </search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Uri Singer") Uri Singer, an American national originally from Israel, is a businessman and film producer. He is the owner of Passage Pictures (formally known as BB Film Productions). Singer has produced multiple award-winning films, among them are "Open Road" (Andy García, Juliette Lewis and Camilla Belle), "Like Sunday, Like Rain" (written and directed by Frank Whaley) with Leighton Meester, Debra Messing and Billie Joe Armstrong; "Experimenter" (written and directed by Michael Almereyda) with Peter Sarsgaard and Winona Ryder.
+Doc 2(Title: "Mark Kenneth Woods") Mark Kenneth Woods( date of birth unknown) is a Canadian comedy writer, actor, producer, director and TV host.
+Doc 3(Title: "Pamela Jain") Pamela Jain is an Indian playback singer.Date of Birth:16th March.</information>
+
+
+--- MODEL ---
+<answer>16th March</answer>
+
+================================================================================
+

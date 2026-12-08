@@ -7,6 +7,8 @@ outcome-only RL when and what to search while it reasons.
 This repo is the baseline: GRPO, exact-match reward, retrieved-token loss
 masking. It does not use verl, vLLM or the authors' code.
 
+**Results so far, and what is left to run: [RESULTS.md](RESULTS.md).**
+
 | | Paper | Here |
 | --- | --- | --- |
 | Policy | Qwen2.5-3B / 7B | Qwen2.5-1.5B-Instruct, full fine-tuning |
@@ -23,15 +25,18 @@ masking. It does not use verl, vLLM or the authors' code.
 searchr1/
   rollout.py    multi-turn generation with search; Trajectory.loss_mask is the paper's mask
   grpo.py       group advantages, clipped policy loss + KL on masked tokens, the update
-  rewards.py    reward(em, n_search); add reward variants here
+  rewards.py    rewards: em (baseline), cost = EM·(1 − λ·n_search), flat = EM − λ·n_search
   retriever.py  BM25 search and passage formatting
   em.py         answer extraction and exact match (shared by training and evaluation)
   prompts.py    the paper's prompt template and the two baseline templates
   data.py       fixed question subsets and the shared corpus
   train.py      training CLI
   eval.py       evaluation CLI: no_search | rag | search_r1
+  summary.py    seed aggregation and paired bootstrap over result files
 configs/        baseline.yaml (A100), smoke.yaml (laptop)
-scripts/        prefetch.py, build_corpus.py, plot_curves.py, pace_*.sbatch
+scripts/        prefetch.py, build_corpus.py, plot_curves.py, summarize_results.py, pace_*.sbatch
+runs/           per run: config.json, log.jsonl, sample rollouts (checkpoints are not committed)
+results/        per-question evaluation results, training_curves.png
 tests/          unit tests; no model download needed
 docs/           design and implementation plan
 ```
@@ -161,9 +166,11 @@ model with the search prompt. An answer only counts if it is inside
 `<answer>` tags, in every mode; check `answered_rate` before reading a low
 EM as a wrong-answer problem.
 
-## Plot
+## Summarize and plot
 
 ```bash
+# tables: mean ± std over seeds, by question type, paired bootstrap against the baseline
+python scripts/summarize_results.py
 python scripts/plot_curves.py runs/baseline_s0/log.jsonl runs/baseline_s1/log.jsonl --out curves.png
 ```
 

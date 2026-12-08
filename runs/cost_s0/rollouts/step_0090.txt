@@ -1,0 +1,90 @@
+### question: Uri Singer, an American national originally from Israel, is a businessman and film producer, Singer has produced multiple award-winning films, among them are actors like Winona Ryder is an American actress, born on what date?
+### gold: ['October 29, 1971'] | predicted: 'October 29, 1971' | reward: 0.9 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<search>Uri Singer, an American national originally from Israel, is a businessman and film producer, Singer has produced multiple award-winning films, among them are actors like Winona Ryder is an American actress, born on what date?</search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Uri Singer") Uri Singer, an American national originally from Israel, is a businessman and film producer. He is the owner of Passage Pictures (formally known as BB Film Productions). Singer has produced multiple award-winning films, among them are "Open Road" (Andy García, Juliette Lewis and Camilla Belle), "Like Sunday, Like Rain" (written and directed by Frank Whaley) with Leighton Meester, Debra Messing and Billie Joe Armstrong; "Experimenter" (written and directed by Michael Almereyda) with Peter Sarsgaard and Winona Ryder.
+Doc 2(Title: "Winona Ryder") Winona Ryder (born Winona Laura Horowitz; October 29, 1971) is an American actress. One of the most successful and iconic actresses of the 1990s, she made her film debut in the film "Lucas" (1986). As Lydia Deetz, a goth teenager in Tim Burton's "Beetlejuice" (1988), she won critical acclaim and widespread recognition. After appearances in film and on television, Ryder continued her acting career with the cult film "Heathers" (1988), a controversial satire of teenage suicide and high school life that has since become a landmark teen film. She later appeared in the coming of age drama "Mermaids" (1990), earning a Golden Globe Award nomination, and in the same year appeared alongside Johnny Depp in Burton's dark fairy-tale "Edward Scissorhands" (1990), and shortly thereafter with Keanu Reeves in Francis Ford Coppola's gothic romance "Bram Stoker's Dracula" (1992).
+Doc 3(Title: "How to Make an American Quilt") How to Make an American Quilt is a 1995 American drama film based on the 1991 novel of the same name by Whitney Otto. Directed by Jocelyn Moorhouse, the film stars Winona Ryder, Anne Bancroft, Ellen Burstyn, Kate Nelligan and Alfre Woodard. The film received a nomination for the Screen Actors Guild Award for Outstanding Performance by a Cast in a Motion Picture.</information>
+
+
+--- MODEL ---
+<answer> October 29, 1971 </answer>
+
+================================================================================
+
+### question: Uri Singer, an American national originally from Israel, is a businessman and film producer, Singer has produced multiple award-winning films, among them are actors like Winona Ryder is an American actress, born on what date?
+### gold: ['October 29, 1971'] | predicted: 'October 29, 1971' | reward: 0.9 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<search>Uri Singer, an American national originally from Israel, is a businessman and film producer, Singer has produced multiple award-winning films, among them are actors like Winona Ryder is an American actress, born on what date?</search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Uri Singer") Uri Singer, an American national originally from Israel, is a businessman and film producer. He is the owner of Passage Pictures (formally known as BB Film Productions). Singer has produced multiple award-winning films, among them are "Open Road" (Andy García, Juliette Lewis and Camilla Belle), "Like Sunday, Like Rain" (written and directed by Frank Whaley) with Leighton Meester, Debra Messing and Billie Joe Armstrong; "Experimenter" (written and directed by Michael Almereyda) with Peter Sarsgaard and Winona Ryder.
+Doc 2(Title: "Winona Ryder") Winona Ryder (born Winona Laura Horowitz; October 29, 1971) is an American actress. One of the most successful and iconic actresses of the 1990s, she made her film debut in the film "Lucas" (1986). As Lydia Deetz, a goth teenager in Tim Burton's "Beetlejuice" (1988), she won critical acclaim and widespread recognition. After appearances in film and on television, Ryder continued her acting career with the cult film "Heathers" (1988), a controversial satire of teenage suicide and high school life that has since become a landmark teen film. She later appeared in the coming of age drama "Mermaids" (1990), earning a Golden Globe Award nomination, and in the same year appeared alongside Johnny Depp in Burton's dark fairy-tale "Edward Scissorhands" (1990), and shortly thereafter with Keanu Reeves in Francis Ford Coppola's gothic romance "Bram Stoker's Dracula" (1992).
+Doc 3(Title: "How to Make an American Quilt") How to Make an American Quilt is a 1995 American drama film based on the 1991 novel of the same name by Whitney Otto. Directed by Jocelyn Moorhouse, the film stars Winona Ryder, Anne Bancroft, Ellen Burstyn, Kate Nelligan and Alfre Woodard. The film received a nomination for the Screen Actors Guild Award for Outstanding Performance by a Cast in a Motion Picture.</information>
+
+
+--- MODEL ---
+<answer> October 29, 1971 </answer>
+
+================================================================================
+
+### question: Uri Singer, an American national originally from Israel, is a businessman and film producer, Singer has produced multiple award-winning films, among them are actors like Winona Ryder is an American actress, born on what date?
+### gold: ['October 29, 1971'] | predicted: 'October 29, 1971' | reward: 0.9 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<search>Uri Singer, an American national originally from Israel, is a businessman and film producer, Singer has produced multiple award-winning films, among them are actors like Winona Ryder is an American actress, born on what date?</search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Uri Singer") Uri Singer, an American national originally from Israel, is a businessman and film producer. He is the owner of Passage Pictures (formally known as BB Film Productions). Singer has produced multiple award-winning films, among them are "Open Road" (Andy García, Juliette Lewis and Camilla Belle), "Like Sunday, Like Rain" (written and directed by Frank Whaley) with Leighton Meester, Debra Messing and Billie Joe Armstrong; "Experimenter" (written and directed by Michael Almereyda) with Peter Sarsgaard and Winona Ryder.
+Doc 2(Title: "Winona Ryder") Winona Ryder (born Winona Laura Horowitz; October 29, 1971) is an American actress. One of the most successful and iconic actresses of the 1990s, she made her film debut in the film "Lucas" (1986). As Lydia Deetz, a goth teenager in Tim Burton's "Beetlejuice" (1988), she won critical acclaim and widespread recognition. After appearances in film and on television, Ryder continued her acting career with the cult film "Heathers" (1988), a controversial satire of teenage suicide and high school life that has since become a landmark teen film. She later appeared in the coming of age drama "Mermaids" (1990), earning a Golden Globe Award nomination, and in the same year appeared alongside Johnny Depp in Burton's dark fairy-tale "Edward Scissorhands" (1990), and shortly thereafter with Keanu Reeves in Francis Ford Coppola's gothic romance "Bram Stoker's Dracula" (1992).
+Doc 3(Title: "How to Make an American Quilt") How to Make an American Quilt is a 1995 American drama film based on the 1991 novel of the same name by Whitney Otto. Directed by Jocelyn Moorhouse, the film stars Winona Ryder, Anne Bancroft, Ellen Burstyn, Kate Nelligan and Alfre Woodard. The film received a nomination for the Screen Actors Guild Award for Outstanding Performance by a Cast in a Motion Picture.</information>
+
+
+--- MODEL ---
+<answer> October 29, 1971 </answer>
+
+================================================================================
+
+### question: Uri Singer, an American national originally from Israel, is a businessman and film producer, Singer has produced multiple award-winning films, among them are actors like Winona Ryder is an American actress, born on what date?
+### gold: ['October 29, 1971'] | predicted: 'October 29, 1971' | reward: 0.9 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<search>Uri Singer, an American national originally from Israel, is a businessman and film producer, Singer has produced multiple award-winning films, among them are actors like Winona Ryder is an American actress, born on what date</search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Uri Singer") Uri Singer, an American national originally from Israel, is a businessman and film producer. He is the owner of Passage Pictures (formally known as BB Film Productions). Singer has produced multiple award-winning films, among them are "Open Road" (Andy García, Juliette Lewis and Camilla Belle), "Like Sunday, Like Rain" (written and directed by Frank Whaley) with Leighton Meester, Debra Messing and Billie Joe Armstrong; "Experimenter" (written and directed by Michael Almereyda) with Peter Sarsgaard and Winona Ryder.
+Doc 2(Title: "Winona Ryder") Winona Ryder (born Winona Laura Horowitz; October 29, 1971) is an American actress. One of the most successful and iconic actresses of the 1990s, she made her film debut in the film "Lucas" (1986). As Lydia Deetz, a goth teenager in Tim Burton's "Beetlejuice" (1988), she won critical acclaim and widespread recognition. After appearances in film and on television, Ryder continued her acting career with the cult film "Heathers" (1988), a controversial satire of teenage suicide and high school life that has since become a landmark teen film. She later appeared in the coming of age drama "Mermaids" (1990), earning a Golden Globe Award nomination, and in the same year appeared alongside Johnny Depp in Burton's dark fairy-tale "Edward Scissorhands" (1990), and shortly thereafter with Keanu Reeves in Francis Ford Coppola's gothic romance "Bram Stoker's Dracula" (1992).
+Doc 3(Title: "How to Make an American Quilt") How to Make an American Quilt is a 1995 American drama film based on the 1991 novel of the same name by Whitney Otto. Directed by Jocelyn Moorhouse, the film stars Winona Ryder, Anne Bancroft, Ellen Burstyn, Kate Nelligan and Alfre Woodard. The film received a nomination for the Screen Actors Guild Award for Outstanding Performance by a Cast in a Motion Picture.</information>
+
+
+--- MODEL ---
+<answer> October 29, 1971 </answer>
+
+================================================================================
+
+### question: Uri Singer, an American national originally from Israel, is a businessman and film producer, Singer has produced multiple award-winning films, among them are actors like Winona Ryder is an American actress, born on what date?
+### gold: ['October 29, 1971'] | predicted: 'October 29, 1971' | reward: 0.9 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<search> Uri Singer, an American national originally from Israel, is a businessman and film producer, Singer has produced multiple award-winning films, among them are actors like Winona Ryder is an American actress, born on what date? </search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Uri Singer") Uri Singer, an American national originally from Israel, is a businessman and film producer. He is the owner of Passage Pictures (formally known as BB Film Productions). Singer has produced multiple award-winning films, among them are "Open Road" (Andy García, Juliette Lewis and Camilla Belle), "Like Sunday, Like Rain" (written and directed by Frank Whaley) with Leighton Meester, Debra Messing and Billie Joe Armstrong; "Experimenter" (written and directed by Michael Almereyda) with Peter Sarsgaard and Winona Ryder.
+Doc 2(Title: "Winona Ryder") Winona Ryder (born Winona Laura Horowitz; October 29, 1971) is an American actress. One of the most successful and iconic actresses of the 1990s, she made her film debut in the film "Lucas" (1986). As Lydia Deetz, a goth teenager in Tim Burton's "Beetlejuice" (1988), she won critical acclaim and widespread recognition. After appearances in film and on television, Ryder continued her acting career with the cult film "Heathers" (1988), a controversial satire of teenage suicide and high school life that has since become a landmark teen film. She later appeared in the coming of age drama "Mermaids" (1990), earning a Golden Globe Award nomination, and in the same year appeared alongside Johnny Depp in Burton's dark fairy-tale "Edward Scissorhands" (1990), and shortly thereafter with Keanu Reeves in Francis Ford Coppola's gothic romance "Bram Stoker's Dracula" (1992).
+Doc 3(Title: "How to Make an American Quilt") How to Make an American Quilt is a 1995 American drama film based on the 1991 novel of the same name by Whitney Otto. Directed by Jocelyn Moorhouse, the film stars Winona Ryder, Anne Bancroft, Ellen Burstyn, Kate Nelligan and Alfre Woodard. The film received a nomination for the Screen Actors Guild Award for Outstanding Performance by a Cast in a Motion Picture.</information>
+
+
+--- MODEL ---
+<answer> October 29, 1971 </answer>
+
+================================================================================
+

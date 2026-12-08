@@ -1,0 +1,90 @@
+### question: Happily was co-written by the One Direction band member who got is debut as a singer for what band?
+### gold: ['White Eskimo'] | predicted: 'Harry Styles' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<search> Happily co-written by One Direction band member who got debut as a singer for what band? </search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Happily (song)") "Happily" is a song by English-Irish boy band One Direction from their third studio album, "Midnight Memories" (2013). It was co-written by band member Harry Styles.
+Doc 2(Title: "Mike Needle") Needle’s songwriting debut 'What A Feeling' from One Direction’s album 'Made in the A.M.' was co-written with Jamie Scott, Dan Bryer and 1D band members Louis Tomlinson and Liam Payne. This track topped Rolling Stone's 'Readers' Poll' as the best track One Direction have ever released. He has recently worked with Niall Horan co-writing Horan’s debut solo single ‘This Town’.
+Doc 3(Title: "Harry Styles") Harry Edward Styles (born 1 February 1994) is an English singer, songwriter, and actor. He made his debut as a singer with his band White Eskimo, who performed locally in Holmes Chapel, Cheshire. Styles rose to stardom as a member of the boy band One Direction, formed in 2010 through the British music competition series "The X Factor". One Direction has released five albums, performed four worldwide tours, and won several awards.</information>
+
+
+--- MODEL ---
+<answer> Harry Styles </answer>
+
+================================================================================
+
+### question: Happily was co-written by the One Direction band member who got is debut as a singer for what band?
+### gold: ['White Eskimo'] | predicted: 'Harry Styles' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<search> Happily co-written by the One Direction band member who got his debut as a singer for what band? </search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Happily (song)") "Happily" is a song by English-Irish boy band One Direction from their third studio album, "Midnight Memories" (2013). It was co-written by band member Harry Styles.
+Doc 2(Title: "Mike Needle") Needle’s songwriting debut 'What A Feeling' from One Direction’s album 'Made in the A.M.' was co-written with Jamie Scott, Dan Bryer and 1D band members Louis Tomlinson and Liam Payne. This track topped Rolling Stone's 'Readers' Poll' as the best track One Direction have ever released. He has recently worked with Niall Horan co-writing Horan’s debut solo single ‘This Town’.
+Doc 3(Title: "Harry Styles") Harry Edward Styles (born 1 February 1994) is an English singer, songwriter, and actor. He made his debut as a singer with his band White Eskimo, who performed locally in Holmes Chapel, Cheshire. Styles rose to stardom as a member of the boy band One Direction, formed in 2010 through the British music competition series "The X Factor". One Direction has released five albums, performed four worldwide tours, and won several awards.</information>
+
+
+--- MODEL ---
+<answer> Harry Styles </answer>
+
+================================================================================
+
+### question: Happily was co-written by the One Direction band member who got is debut as a singer for what band?
+### gold: ['White Eskimo'] | predicted: 'White Eskimo' | reward: 1.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<search> Happily by One Direction band member who got debut as singer for what band? </search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Happily (song)") "Happily" is a song by English-Irish boy band One Direction from their third studio album, "Midnight Memories" (2013). It was co-written by band member Harry Styles.
+Doc 2(Title: "Harry Styles") Harry Edward Styles (born 1 February 1994) is an English singer, songwriter, and actor. He made his debut as a singer with his band White Eskimo, who performed locally in Holmes Chapel, Cheshire. Styles rose to stardom as a member of the boy band One Direction, formed in 2010 through the British music competition series "The X Factor". One Direction has released five albums, performed four worldwide tours, and won several awards.
+Doc 3(Title: "Mike Needle") Needle’s songwriting debut 'What A Feeling' from One Direction’s album 'Made in the A.M.' was co-written with Jamie Scott, Dan Bryer and 1D band members Louis Tomlinson and Liam Payne. This track topped Rolling Stone's 'Readers' Poll' as the best track One Direction have ever released. He has recently worked with Niall Horan co-writing Horan’s debut solo single ‘This Town’.</information>
+
+
+--- MODEL ---
+<answer> White Eskimo </answer>
+
+================================================================================
+
+### question: Happily was co-written by the One Direction band member who got is debut as a singer for what band?
+### gold: ['White Eskimo'] | predicted: 'Harry Styles' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<search> Happily co-written by the One Direction band member who got his debut as a singer for what band? </search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Happily (song)") "Happily" is a song by English-Irish boy band One Direction from their third studio album, "Midnight Memories" (2013). It was co-written by band member Harry Styles.
+Doc 2(Title: "Mike Needle") Needle’s songwriting debut 'What A Feeling' from One Direction’s album 'Made in the A.M.' was co-written with Jamie Scott, Dan Bryer and 1D band members Louis Tomlinson and Liam Payne. This track topped Rolling Stone's 'Readers' Poll' as the best track One Direction have ever released. He has recently worked with Niall Horan co-writing Horan’s debut solo single ‘This Town’.
+Doc 3(Title: "Harry Styles") Harry Edward Styles (born 1 February 1994) is an English singer, songwriter, and actor. He made his debut as a singer with his band White Eskimo, who performed locally in Holmes Chapel, Cheshire. Styles rose to stardom as a member of the boy band One Direction, formed in 2010 through the British music competition series "The X Factor". One Direction has released five albums, performed four worldwide tours, and won several awards.</information>
+
+
+--- MODEL ---
+<answer> Harry Styles </answer>
+
+================================================================================
+
+### question: Happily was co-written by the One Direction band member who got is debut as a singer for what band?
+### gold: ['White Eskimo'] | predicted: 'White Eskimo' | reward: 1.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<search> Happily by One Direction band member who got debut as a singer for what band? </search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Happily (song)") "Happily" is a song by English-Irish boy band One Direction from their third studio album, "Midnight Memories" (2013). It was co-written by band member Harry Styles.
+Doc 2(Title: "Harry Styles") Harry Edward Styles (born 1 February 1994) is an English singer, songwriter, and actor. He made his debut as a singer with his band White Eskimo, who performed locally in Holmes Chapel, Cheshire. Styles rose to stardom as a member of the boy band One Direction, formed in 2010 through the British music competition series "The X Factor". One Direction has released five albums, performed four worldwide tours, and won several awards.
+Doc 3(Title: "Mike Needle") Needle’s songwriting debut 'What A Feeling' from One Direction’s album 'Made in the A.M.' was co-written with Jamie Scott, Dan Bryer and 1D band members Louis Tomlinson and Liam Payne. This track topped Rolling Stone's 'Readers' Poll' as the best track One Direction have ever released. He has recently worked with Niall Horan co-writing Horan’s debut solo single ‘This Town’.</information>
+
+
+--- MODEL ---
+<answer> White Eskimo </answer>
+
+================================================================================
+

@@ -1,0 +1,100 @@
+### question: What is the name of the group that owns the record label which released Jordan Fisher's self-titled EP?
+### gold: ['Disney Music Group'] | predicted: 'Hollywood Records' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+</think>
+<search> record label that released Jordan Fisher's self-titled EP </search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Jordan Fisher") Jordan William Fisher (born April 24, 1994) is an American singer, dancer and actor. His self-titled EP was released by Hollywood Records on August 19, 2016. He has had recurring roles on the television series, "The Secret Life of the American Teenager" and "Liv and Maddie", and supporting roles in the television films, "Teen Beach Movie", "Teen Beach 2" and "", and is featured on the "Moana" soundtrack. He assumed the role of John Laurens/Philip Hamilton in the Broadway production of "Hamilton" on November 22, 2016. He played Noah Patrick in the TV series "Teen Wolf".
+Doc 2(Title: "Blue Jordan Records") Blue Jordan Records is an independent record label in the Northside neighborhood of Cincinnati, Ohio. It was spawned by the Blue Jordan Coffeehouse, which closed in 1996, the same year that Janet Pressley founded the label. The label is self-described as "a collective of artists based in the Cincinnati area who have pledged to share their resources and talents with one another and with the listening public." "The Cincinnati Post" said, "Blue Jordan is as much a state of mind as a record label." and described its origins, "When the coffeehouse folded the musicians who played and sang there simply stuck together and have been releasing CDs and making music ever since." In addition to releasing records the label has organized numerous acclaimed concert showcases and music festivals. Their 2008 series of house concerts is "Living Room Shows".
+Doc 3(Title: "Danko Jones (EP)") Danko Jones is the self-titled 1998 debut EP by Canadian rock band Danko Jones. It was released on Sonic Unyon Records.</information>
+
+
+--- MODEL ---
+<answer> Hollywood Records </answer>
+
+================================================================================
+
+### question: What is the name of the group that owns the record label which released Jordan Fisher's self-titled EP?
+### gold: ['Disney Music Group'] | predicted: 'Hollywood Records' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+</think>
+<search> record label that released Jordan Fisher's self-titled EP </search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Jordan Fisher") Jordan William Fisher (born April 24, 1994) is an American singer, dancer and actor. His self-titled EP was released by Hollywood Records on August 19, 2016. He has had recurring roles on the television series, "The Secret Life of the American Teenager" and "Liv and Maddie", and supporting roles in the television films, "Teen Beach Movie", "Teen Beach 2" and "", and is featured on the "Moana" soundtrack. He assumed the role of John Laurens/Philip Hamilton in the Broadway production of "Hamilton" on November 22, 2016. He played Noah Patrick in the TV series "Teen Wolf".
+Doc 2(Title: "Blue Jordan Records") Blue Jordan Records is an independent record label in the Northside neighborhood of Cincinnati, Ohio. It was spawned by the Blue Jordan Coffeehouse, which closed in 1996, the same year that Janet Pressley founded the label. The label is self-described as "a collective of artists based in the Cincinnati area who have pledged to share their resources and talents with one another and with the listening public." "The Cincinnati Post" said, "Blue Jordan is as much a state of mind as a record label." and described its origins, "When the coffeehouse folded the musicians who played and sang there simply stuck together and have been releasing CDs and making music ever since." In addition to releasing records the label has organized numerous acclaimed concert showcases and music festivals. Their 2008 series of house concerts is "Living Room Shows".
+Doc 3(Title: "Danko Jones (EP)") Danko Jones is the self-titled 1998 debut EP by Canadian rock band Danko Jones. It was released on Sonic Unyon Records.</information>
+
+
+--- MODEL ---
+<answer> Hollywood Records </answer>
+
+================================================================================
+
+### question: What is the name of the group that owns the record label which released Jordan Fisher's self-titled EP?
+### gold: ['Disney Music Group'] | predicted: 'Hollywood Records' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+</think>
+<search> record label that released Jordan Fisher's self-titled EP </search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Jordan Fisher") Jordan William Fisher (born April 24, 1994) is an American singer, dancer and actor. His self-titled EP was released by Hollywood Records on August 19, 2016. He has had recurring roles on the television series, "The Secret Life of the American Teenager" and "Liv and Maddie", and supporting roles in the television films, "Teen Beach Movie", "Teen Beach 2" and "", and is featured on the "Moana" soundtrack. He assumed the role of John Laurens/Philip Hamilton in the Broadway production of "Hamilton" on November 22, 2016. He played Noah Patrick in the TV series "Teen Wolf".
+Doc 2(Title: "Blue Jordan Records") Blue Jordan Records is an independent record label in the Northside neighborhood of Cincinnati, Ohio. It was spawned by the Blue Jordan Coffeehouse, which closed in 1996, the same year that Janet Pressley founded the label. The label is self-described as "a collective of artists based in the Cincinnati area who have pledged to share their resources and talents with one another and with the listening public." "The Cincinnati Post" said, "Blue Jordan is as much a state of mind as a record label." and described its origins, "When the coffeehouse folded the musicians who played and sang there simply stuck together and have been releasing CDs and making music ever since." In addition to releasing records the label has organized numerous acclaimed concert showcases and music festivals. Their 2008 series of house concerts is "Living Room Shows".
+Doc 3(Title: "Danko Jones (EP)") Danko Jones is the self-titled 1998 debut EP by Canadian rock band Danko Jones. It was released on Sonic Unyon Records.</information>
+
+
+--- MODEL ---
+<answer> Hollywood Records </answer>
+
+================================================================================
+
+### question: What is the name of the group that owns the record label which released Jordan Fisher's self-titled EP?
+### gold: ['Disney Music Group'] | predicted: 'Hollywood Records' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+</think>
+<search> record label that released Jordan Fisher's self-titled EP </search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Jordan Fisher") Jordan William Fisher (born April 24, 1994) is an American singer, dancer and actor. His self-titled EP was released by Hollywood Records on August 19, 2016. He has had recurring roles on the television series, "The Secret Life of the American Teenager" and "Liv and Maddie", and supporting roles in the television films, "Teen Beach Movie", "Teen Beach 2" and "", and is featured on the "Moana" soundtrack. He assumed the role of John Laurens/Philip Hamilton in the Broadway production of "Hamilton" on November 22, 2016. He played Noah Patrick in the TV series "Teen Wolf".
+Doc 2(Title: "Blue Jordan Records") Blue Jordan Records is an independent record label in the Northside neighborhood of Cincinnati, Ohio. It was spawned by the Blue Jordan Coffeehouse, which closed in 1996, the same year that Janet Pressley founded the label. The label is self-described as "a collective of artists based in the Cincinnati area who have pledged to share their resources and talents with one another and with the listening public." "The Cincinnati Post" said, "Blue Jordan is as much a state of mind as a record label." and described its origins, "When the coffeehouse folded the musicians who played and sang there simply stuck together and have been releasing CDs and making music ever since." In addition to releasing records the label has organized numerous acclaimed concert showcases and music festivals. Their 2008 series of house concerts is "Living Room Shows".
+Doc 3(Title: "Danko Jones (EP)") Danko Jones is the self-titled 1998 debut EP by Canadian rock band Danko Jones. It was released on Sonic Unyon Records.</information>
+
+
+--- MODEL ---
+<answer> Hollywood Records </answer>
+
+================================================================================
+
+### question: What is the name of the group that owns the record label which released Jordan Fisher's self-titled EP?
+### gold: ['Disney Music Group'] | predicted: 'Hollywood Records' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+</think>
+<search> record label that released Jordan Fisher's self-titled EP </search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Jordan Fisher") Jordan William Fisher (born April 24, 1994) is an American singer, dancer and actor. His self-titled EP was released by Hollywood Records on August 19, 2016. He has had recurring roles on the television series, "The Secret Life of the American Teenager" and "Liv and Maddie", and supporting roles in the television films, "Teen Beach Movie", "Teen Beach 2" and "", and is featured on the "Moana" soundtrack. He assumed the role of John Laurens/Philip Hamilton in the Broadway production of "Hamilton" on November 22, 2016. He played Noah Patrick in the TV series "Teen Wolf".
+Doc 2(Title: "Blue Jordan Records") Blue Jordan Records is an independent record label in the Northside neighborhood of Cincinnati, Ohio. It was spawned by the Blue Jordan Coffeehouse, which closed in 1996, the same year that Janet Pressley founded the label. The label is self-described as "a collective of artists based in the Cincinnati area who have pledged to share their resources and talents with one another and with the listening public." "The Cincinnati Post" said, "Blue Jordan is as much a state of mind as a record label." and described its origins, "When the coffeehouse folded the musicians who played and sang there simply stuck together and have been releasing CDs and making music ever since." In addition to releasing records the label has organized numerous acclaimed concert showcases and music festivals. Their 2008 series of house concerts is "Living Room Shows".
+Doc 3(Title: "Danko Jones (EP)") Danko Jones is the self-titled 1998 debut EP by Canadian rock band Danko Jones. It was released on Sonic Unyon Records.</information>
+
+
+--- MODEL ---
+<answer> Hollywood Records </answer>
+
+================================================================================
+

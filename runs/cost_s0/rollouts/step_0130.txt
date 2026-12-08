@@ -1,0 +1,90 @@
+### question: Who is the retired professional footballer who played as a defender who was named man of the match at the 2001 Intercontinental Cup?
+### gold: ['Samuel Osei Kuffour'] | predicted: 'Samuel Kuffour' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<search>retired professional footballer who played as a defender who was named man of the match at the 2001 Intercontinental Cup</search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "2001 Intercontinental Cup") The 2001 Intercontinental Cup was a football match played on 27 November 2001 between Bayern Munich, winners of the 2000–01 UEFA Champions League, and defending champions Boca Juniors, winners of the 2001 Copa Libertadores. The match was played at the neutral venue of the National Stadium in Tokyo in front of 51,360 fans. Samuel Kuffour was named as man of the match.
+Doc 2(Title: "2003 Intercontinental Cup") The 2003 Intercontinental Cup was the 42nd Intercontinental Cup, an annual football match contested by the winners of the previous season's UEFA Champions League and Copa Libertadores competitions. The match was played on 14 December 2003 between Boca Juniors of Argentina, winners of the 2003 Copa Libertadores and Milan of Italy, winners of the 2002–03 UEFA Champions League. The match was played at the neutral venue of the International Stadium Yokohama in front of 70,000 fans. Matías Donnet was named as man of the match.
+Doc 3(Title: "1981 Intercontinental Cup") The 1981 Intercontinental Cup was an association football match between Liverpool of England and Flamengo of Brazil on 13 December 1981 at the National Stadium in Tokyo, Japan, the annual Intercontinental Cup contested between the winners of the European Cup and Copa Libertadores. Flamengo went on to play the Intercontinental Cup after having won the first ever Libertadores Cup they played. Liverpool were also appearing in their first Intercontinental Cup, having declined to take part in 1977 and 1978 after they won the European Cup.</information>
+
+
+--- MODEL ---
+<answer> Samuel Kuffour </answer>
+
+================================================================================
+
+### question: Who is the retired professional footballer who played as a defender who was named man of the match at the 2001 Intercontinental Cup?
+### gold: ['Samuel Osei Kuffour'] | predicted: 'Samuel Kuffour' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<search>retired professional footballer who played as a defender who was named man of the match at the 2001 Intercontinental Cup</search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "2001 Intercontinental Cup") The 2001 Intercontinental Cup was a football match played on 27 November 2001 between Bayern Munich, winners of the 2000–01 UEFA Champions League, and defending champions Boca Juniors, winners of the 2001 Copa Libertadores. The match was played at the neutral venue of the National Stadium in Tokyo in front of 51,360 fans. Samuel Kuffour was named as man of the match.
+Doc 2(Title: "2003 Intercontinental Cup") The 2003 Intercontinental Cup was the 42nd Intercontinental Cup, an annual football match contested by the winners of the previous season's UEFA Champions League and Copa Libertadores competitions. The match was played on 14 December 2003 between Boca Juniors of Argentina, winners of the 2003 Copa Libertadores and Milan of Italy, winners of the 2002–03 UEFA Champions League. The match was played at the neutral venue of the International Stadium Yokohama in front of 70,000 fans. Matías Donnet was named as man of the match.
+Doc 3(Title: "1981 Intercontinental Cup") The 1981 Intercontinental Cup was an association football match between Liverpool of England and Flamengo of Brazil on 13 December 1981 at the National Stadium in Tokyo, Japan, the annual Intercontinental Cup contested between the winners of the European Cup and Copa Libertadores. Flamengo went on to play the Intercontinental Cup after having won the first ever Libertadores Cup they played. Liverpool were also appearing in their first Intercontinental Cup, having declined to take part in 1977 and 1978 after they won the European Cup.</information>
+
+
+--- MODEL ---
+<answer> Samuel Kuffour </answer>
+
+================================================================================
+
+### question: Who is the retired professional footballer who played as a defender who was named man of the match at the 2001 Intercontinental Cup?
+### gold: ['Samuel Osei Kuffour'] | predicted: 'Samuel Kuffour' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<search>retired professional footballer who played as a defender who was named man of the match at the 2001 Intercontinental Cup</search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "2001 Intercontinental Cup") The 2001 Intercontinental Cup was a football match played on 27 November 2001 between Bayern Munich, winners of the 2000–01 UEFA Champions League, and defending champions Boca Juniors, winners of the 2001 Copa Libertadores. The match was played at the neutral venue of the National Stadium in Tokyo in front of 51,360 fans. Samuel Kuffour was named as man of the match.
+Doc 2(Title: "2003 Intercontinental Cup") The 2003 Intercontinental Cup was the 42nd Intercontinental Cup, an annual football match contested by the winners of the previous season's UEFA Champions League and Copa Libertadores competitions. The match was played on 14 December 2003 between Boca Juniors of Argentina, winners of the 2003 Copa Libertadores and Milan of Italy, winners of the 2002–03 UEFA Champions League. The match was played at the neutral venue of the International Stadium Yokohama in front of 70,000 fans. Matías Donnet was named as man of the match.
+Doc 3(Title: "1981 Intercontinental Cup") The 1981 Intercontinental Cup was an association football match between Liverpool of England and Flamengo of Brazil on 13 December 1981 at the National Stadium in Tokyo, Japan, the annual Intercontinental Cup contested between the winners of the European Cup and Copa Libertadores. Flamengo went on to play the Intercontinental Cup after having won the first ever Libertadores Cup they played. Liverpool were also appearing in their first Intercontinental Cup, having declined to take part in 1977 and 1978 after they won the European Cup.</information>
+
+
+--- MODEL ---
+<answer> Samuel Kuffour </answer>
+
+================================================================================
+
+### question: Who is the retired professional footballer who played as a defender who was named man of the match at the 2001 Intercontinental Cup?
+### gold: ['Samuel Osei Kuffour'] | predicted: 'Samuel Kuffour' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<search>retired professional footballer who played as a defender who was named man of the match at the 2001 Intercontinental Cup</search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "2001 Intercontinental Cup") The 2001 Intercontinental Cup was a football match played on 27 November 2001 between Bayern Munich, winners of the 2000–01 UEFA Champions League, and defending champions Boca Juniors, winners of the 2001 Copa Libertadores. The match was played at the neutral venue of the National Stadium in Tokyo in front of 51,360 fans. Samuel Kuffour was named as man of the match.
+Doc 2(Title: "2003 Intercontinental Cup") The 2003 Intercontinental Cup was the 42nd Intercontinental Cup, an annual football match contested by the winners of the previous season's UEFA Champions League and Copa Libertadores competitions. The match was played on 14 December 2003 between Boca Juniors of Argentina, winners of the 2003 Copa Libertadores and Milan of Italy, winners of the 2002–03 UEFA Champions League. The match was played at the neutral venue of the International Stadium Yokohama in front of 70,000 fans. Matías Donnet was named as man of the match.
+Doc 3(Title: "1981 Intercontinental Cup") The 1981 Intercontinental Cup was an association football match between Liverpool of England and Flamengo of Brazil on 13 December 1981 at the National Stadium in Tokyo, Japan, the annual Intercontinental Cup contested between the winners of the European Cup and Copa Libertadores. Flamengo went on to play the Intercontinental Cup after having won the first ever Libertadores Cup they played. Liverpool were also appearing in their first Intercontinental Cup, having declined to take part in 1977 and 1978 after they won the European Cup.</information>
+
+
+--- MODEL ---
+<answer> Samuel Kuffour </answer>
+
+================================================================================
+
+### question: Who is the retired professional footballer who played as a defender who was named man of the match at the 2001 Intercontinental Cup?
+### gold: ['Samuel Osei Kuffour'] | predicted: 'Samuel Kuffour' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<search>retired professional footballer who played as a defender who was named man of the match at the 2001 Intercontinental Cup</search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "2001 Intercontinental Cup") The 2001 Intercontinental Cup was a football match played on 27 November 2001 between Bayern Munich, winners of the 2000–01 UEFA Champions League, and defending champions Boca Juniors, winners of the 2001 Copa Libertadores. The match was played at the neutral venue of the National Stadium in Tokyo in front of 51,360 fans. Samuel Kuffour was named as man of the match.
+Doc 2(Title: "2003 Intercontinental Cup") The 2003 Intercontinental Cup was the 42nd Intercontinental Cup, an annual football match contested by the winners of the previous season's UEFA Champions League and Copa Libertadores competitions. The match was played on 14 December 2003 between Boca Juniors of Argentina, winners of the 2003 Copa Libertadores and Milan of Italy, winners of the 2002–03 UEFA Champions League. The match was played at the neutral venue of the International Stadium Yokohama in front of 70,000 fans. Matías Donnet was named as man of the match.
+Doc 3(Title: "1981 Intercontinental Cup") The 1981 Intercontinental Cup was an association football match between Liverpool of England and Flamengo of Brazil on 13 December 1981 at the National Stadium in Tokyo, Japan, the annual Intercontinental Cup contested between the winners of the European Cup and Copa Libertadores. Flamengo went on to play the Intercontinental Cup after having won the first ever Libertadores Cup they played. Liverpool were also appearing in their first Intercontinental Cup, having declined to take part in 1977 and 1978 after they won the European Cup.</information>
+
+
+--- MODEL ---
+<answer> Samuel Kuffour </answer>
+
+================================================================================
+

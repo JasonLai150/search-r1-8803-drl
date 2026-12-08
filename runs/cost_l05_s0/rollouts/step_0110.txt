@@ -1,0 +1,50 @@
+### question: Have tennis players Amélie Mauresmo and Vitas Gerulaitis both won titles at Wimbledon?
+### gold: ['yes'] | predicted: 'yes' | reward: 1.0 | searches: 0 | type: comparison | stop: answer
+--- MODEL ---
+<think>
+</think>
+<answer> yes </answer>
+
+
+================================================================================
+
+### question: Have tennis players Amélie Mauresmo and Vitas Gerulaitis both won titles at Wimbledon?
+### gold: ['yes'] | predicted: 'yes' | reward: 1.0 | searches: 0 | type: comparison | stop: answer
+--- MODEL ---
+<think>
+</think>
+<answer> yes </answer>
+
+
+================================================================================
+
+### question: Have tennis players Amélie Mauresmo and Vitas Gerulaitis both won titles at Wimbledon?
+### gold: ['yes'] | predicted: 'yes' | reward: 1.0 | searches: 0 | type: comparison | stop: answer
+--- MODEL ---
+<think>
+</think>
+<answer> yes </answer>
+
+
+================================================================================
+
+### question: Have tennis players Amélie Mauresmo and Vitas Gerulaitis both won titles at Wimbledon?
+### gold: ['yes'] | predicted: 'Yes' | reward: 1.0 | searches: 0 | type: comparison | stop: answer
+--- MODEL ---
+<think>
+</think>
+<answer> Yes </answer>
+
+
+================================================================================
+
+### question: Have tennis players Amélie Mauresmo and Vitas Gerulaitis both won titles at Wimbledon?
+### gold: ['yes'] | predicted: 'yes' | reward: 1.0 | searches: 0 | type: comparison | stop: answer
+--- MODEL ---
+<think>
+</think>
+<answer> yes </answer>
+
+
+================================================================================
+

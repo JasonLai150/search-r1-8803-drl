@@ -1,0 +1,90 @@
+### question: Which documentary was written by Gregorio Smith, Reagan or Staten Island Catapult?
+### gold: ['Staten Island Catapult'] | predicted: 'Staten Island Catapult' | reward: 1.0 | searches: 1 | type: comparison | stop: answer
+--- MODEL ---
+<search> Which documentary was written by Gregorio Smith, Reagan or Staten Island Catapult? </search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Staten Island Catapult") The Staten Island Catapult is a 2005 documentary about a disgruntled commuter and his proposal to build a catapult that launches individuals from Staten Island to Downtown Manhattan in 5 minutes. The film was written and directed by independent filmmaker Gregorio Smith.
+Doc 2(Title: "Brian C. Bialiy") Brian C. Bialiy worked on and appeared in the award-winning documentary The Staten Island Catapult. Starring as the Angry White Man, Brian poignantly portrays a disgruntled and confounded commuter confronted by the 'latest' in cross-borough transportation.
+Doc 3(Title: "Reagan (film)") Reagan is a 2011 American documentary film, written and directed by Eugene Jarecki, covering the presidency of Ronald Reagan.</information>
+
+
+--- MODEL ---
+<answer> Staten Island Catapult </answer>
+
+================================================================================
+
+### question: Which documentary was written by Gregorio Smith, Reagan or Staten Island Catapult?
+### gold: ['Staten Island Catapult'] | predicted: 'Staten Island Catapult' | reward: 1.0 | searches: 1 | type: comparison | stop: answer
+--- MODEL ---
+<search> Which documentary was written by Gregorio Smith, Reagan or Staten Island Catapult? </search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Staten Island Catapult") The Staten Island Catapult is a 2005 documentary about a disgruntled commuter and his proposal to build a catapult that launches individuals from Staten Island to Downtown Manhattan in 5 minutes. The film was written and directed by independent filmmaker Gregorio Smith.
+Doc 2(Title: "Brian C. Bialiy") Brian C. Bialiy worked on and appeared in the award-winning documentary The Staten Island Catapult. Starring as the Angry White Man, Brian poignantly portrays a disgruntled and confounded commuter confronted by the 'latest' in cross-borough transportation.
+Doc 3(Title: "Reagan (film)") Reagan is a 2011 American documentary film, written and directed by Eugene Jarecki, covering the presidency of Ronald Reagan.</information>
+
+
+--- MODEL ---
+<answer> Staten Island Catapult </answer>
+
+================================================================================
+
+### question: Which documentary was written by Gregorio Smith, Reagan or Staten Island Catapult?
+### gold: ['Staten Island Catapult'] | predicted: 'Staten Island Catapult' | reward: 1.0 | searches: 1 | type: comparison | stop: answer
+--- MODEL ---
+<search> Which documentary was written by Gregorio Smith, Reagan or Staten Island Catapult? </search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Staten Island Catapult") The Staten Island Catapult is a 2005 documentary about a disgruntled commuter and his proposal to build a catapult that launches individuals from Staten Island to Downtown Manhattan in 5 minutes. The film was written and directed by independent filmmaker Gregorio Smith.
+Doc 2(Title: "Brian C. Bialiy") Brian C. Bialiy worked on and appeared in the award-winning documentary The Staten Island Catapult. Starring as the Angry White Man, Brian poignantly portrays a disgruntled and confounded commuter confronted by the 'latest' in cross-borough transportation.
+Doc 3(Title: "Reagan (film)") Reagan is a 2011 American documentary film, written and directed by Eugene Jarecki, covering the presidency of Ronald Reagan.</information>
+
+
+--- MODEL ---
+<answer> Staten Island Catapult </answer>
+
+================================================================================
+
+### question: Which documentary was written by Gregorio Smith, Reagan or Staten Island Catapult?
+### gold: ['Staten Island Catapult'] | predicted: 'Staten Island Catapult' | reward: 1.0 | searches: 1 | type: comparison | stop: answer
+--- MODEL ---
+<search> Which documentary was written by Gregorio Smith, Reagan or Staten Island Catapult? </search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Staten Island Catapult") The Staten Island Catapult is a 2005 documentary about a disgruntled commuter and his proposal to build a catapult that launches individuals from Staten Island to Downtown Manhattan in 5 minutes. The film was written and directed by independent filmmaker Gregorio Smith.
+Doc 2(Title: "Brian C. Bialiy") Brian C. Bialiy worked on and appeared in the award-winning documentary The Staten Island Catapult. Starring as the Angry White Man, Brian poignantly portrays a disgruntled and confounded commuter confronted by the 'latest' in cross-borough transportation.
+Doc 3(Title: "Reagan (film)") Reagan is a 2011 American documentary film, written and directed by Eugene Jarecki, covering the presidency of Ronald Reagan.</information>
+
+
+--- MODEL ---
+<answer> Staten Island Catapult </answer>
+
+================================================================================
+
+### question: Which documentary was written by Gregorio Smith, Reagan or Staten Island Catapult?
+### gold: ['Staten Island Catapult'] | predicted: 'Staten Island Catapult' | reward: 1.0 | searches: 1 | type: comparison | stop: answer
+--- MODEL ---
+<search> Which documentary was written by Gregorio Smith, Reagan or Staten Island Catapult? </search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Staten Island Catapult") The Staten Island Catapult is a 2005 documentary about a disgruntled commuter and his proposal to build a catapult that launches individuals from Staten Island to Downtown Manhattan in 5 minutes. The film was written and directed by independent filmmaker Gregorio Smith.
+Doc 2(Title: "Brian C. Bialiy") Brian C. Bialiy worked on and appeared in the award-winning documentary The Staten Island Catapult. Starring as the Angry White Man, Brian poignantly portrays a disgruntled and confounded commuter confronted by the 'latest' in cross-borough transportation.
+Doc 3(Title: "Reagan (film)") Reagan is a 2011 American documentary film, written and directed by Eugene Jarecki, covering the presidency of Ronald Reagan.</information>
+
+
+--- MODEL ---
+<answer> Staten Island Catapult </answer>
+
+================================================================================
+

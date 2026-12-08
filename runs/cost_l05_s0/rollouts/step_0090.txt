@@ -1,0 +1,100 @@
+### question: Uri Singer, an American national originally from Israel, is a businessman and film producer, Singer has produced multiple award-winning films, among them are actors like Winona Ryder is an American actress, born on what date?
+### gold: ['October 29, 1971'] | predicted: 'October 29, 1971' | reward: 0.5 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+</think>
+<search>Winona Ryder's birth date</search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Winona Riders (Tsuki no Uragawa)") Winona Riders (Tsuki no Uragawa) (Winona Riders ～月の裏側～ , "Winona Riders (Other Side of the Moon)") is an album by Tsukiko Amano, named after the famous American actress Winona Ryder. It is a collection of all the B-side tracks from the single 箱庭 (Hakoniwa) to 鮫 (Same). It was released on March 3, 2004, labeled under Otokura Records and distributed by Pony Canyon.
+Doc 2(Title: "Welcome Home, Roxy Carmichael") Welcome Home, Roxy Carmichael is a 1990 American comedy-drama film starring Winona Ryder and Jeff Daniels.
+Doc 3(Title: "Winona Ryder") Winona Ryder (born Winona Laura Horowitz; October 29, 1971) is an American actress. One of the most successful and iconic actresses of the 1990s, she made her film debut in the film "Lucas" (1986). As Lydia Deetz, a goth teenager in Tim Burton's "Beetlejuice" (1988), she won critical acclaim and widespread recognition. After appearances in film and on television, Ryder continued her acting career with the cult film "Heathers" (1988), a controversial satire of teenage suicide and high school life that has since become a landmark teen film. She later appeared in the coming of age drama "Mermaids" (1990), earning a Golden Globe Award nomination, and in the same year appeared alongside Johnny Depp in Burton's dark fairy-tale "Edward Scissorhands" (1990), and shortly thereafter with Keanu Reeves in Francis Ford Coppola's gothic romance "Bram Stoker's Dracula" (1992).</information>
+
+
+--- MODEL ---
+<answer> October 29, 1971 </answer>
+
+================================================================================
+
+### question: Uri Singer, an American national originally from Israel, is a businessman and film producer, Singer has produced multiple award-winning films, among them are actors like Winona Ryder is an American actress, born on what date?
+### gold: ['October 29, 1971'] | predicted: 'October 29, 1971' | reward: 0.5 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+</think>
+<search>Winona Ryder's date of birth</search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Winona Riders (Tsuki no Uragawa)") Winona Riders (Tsuki no Uragawa) (Winona Riders ～月の裏側～ , "Winona Riders (Other Side of the Moon)") is an album by Tsukiko Amano, named after the famous American actress Winona Ryder. It is a collection of all the B-side tracks from the single 箱庭 (Hakoniwa) to 鮫 (Same). It was released on March 3, 2004, labeled under Otokura Records and distributed by Pony Canyon.
+Doc 2(Title: "Welcome Home, Roxy Carmichael") Welcome Home, Roxy Carmichael is a 1990 American comedy-drama film starring Winona Ryder and Jeff Daniels.
+Doc 3(Title: "Winona Ryder") Winona Ryder (born Winona Laura Horowitz; October 29, 1971) is an American actress. One of the most successful and iconic actresses of the 1990s, she made her film debut in the film "Lucas" (1986). As Lydia Deetz, a goth teenager in Tim Burton's "Beetlejuice" (1988), she won critical acclaim and widespread recognition. After appearances in film and on television, Ryder continued her acting career with the cult film "Heathers" (1988), a controversial satire of teenage suicide and high school life that has since become a landmark teen film. She later appeared in the coming of age drama "Mermaids" (1990), earning a Golden Globe Award nomination, and in the same year appeared alongside Johnny Depp in Burton's dark fairy-tale "Edward Scissorhands" (1990), and shortly thereafter with Keanu Reeves in Francis Ford Coppola's gothic romance "Bram Stoker's Dracula" (1992).</information>
+
+
+--- MODEL ---
+<answer> October 29, 1971 </answer>
+
+================================================================================
+
+### question: Uri Singer, an American national originally from Israel, is a businessman and film producer, Singer has produced multiple award-winning films, among them are actors like Winona Ryder is an American actress, born on what date?
+### gold: ['October 29, 1971'] | predicted: 'October 29, 1971' | reward: 0.5 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+</think>
+<search> when was winona ryder born </search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Winona Riders (Tsuki no Uragawa)") Winona Riders (Tsuki no Uragawa) (Winona Riders ～月の裏側～ , "Winona Riders (Other Side of the Moon)") is an album by Tsukiko Amano, named after the famous American actress Winona Ryder. It is a collection of all the B-side tracks from the single 箱庭 (Hakoniwa) to 鮫 (Same). It was released on March 3, 2004, labeled under Otokura Records and distributed by Pony Canyon.
+Doc 2(Title: "Winona Ryder") Winona Ryder (born Winona Laura Horowitz; October 29, 1971) is an American actress. One of the most successful and iconic actresses of the 1990s, she made her film debut in the film "Lucas" (1986). As Lydia Deetz, a goth teenager in Tim Burton's "Beetlejuice" (1988), she won critical acclaim and widespread recognition. After appearances in film and on television, Ryder continued her acting career with the cult film "Heathers" (1988), a controversial satire of teenage suicide and high school life that has since become a landmark teen film. She later appeared in the coming of age drama "Mermaids" (1990), earning a Golden Globe Award nomination, and in the same year appeared alongside Johnny Depp in Burton's dark fairy-tale "Edward Scissorhands" (1990), and shortly thereafter with Keanu Reeves in Francis Ford Coppola's gothic romance "Bram Stoker's Dracula" (1992).
+Doc 3(Title: "Welcome Home, Roxy Carmichael") Welcome Home, Roxy Carmichael is a 1990 American comedy-drama film starring Winona Ryder and Jeff Daniels.</information>
+
+
+--- MODEL ---
+<answer> October 29, 1971 </answer>
+
+================================================================================
+
+### question: Uri Singer, an American national originally from Israel, is a businessman and film producer, Singer has produced multiple award-winning films, among them are actors like Winona Ryder is an American actress, born on what date?
+### gold: ['October 29, 1971'] | predicted: 'October 29, 1971' | reward: 0.5 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+</think>
+<search>when was winona ryder born</search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Winona Riders (Tsuki no Uragawa)") Winona Riders (Tsuki no Uragawa) (Winona Riders ～月の裏側～ , "Winona Riders (Other Side of the Moon)") is an album by Tsukiko Amano, named after the famous American actress Winona Ryder. It is a collection of all the B-side tracks from the single 箱庭 (Hakoniwa) to 鮫 (Same). It was released on March 3, 2004, labeled under Otokura Records and distributed by Pony Canyon.
+Doc 2(Title: "Winona Ryder") Winona Ryder (born Winona Laura Horowitz; October 29, 1971) is an American actress. One of the most successful and iconic actresses of the 1990s, she made her film debut in the film "Lucas" (1986). As Lydia Deetz, a goth teenager in Tim Burton's "Beetlejuice" (1988), she won critical acclaim and widespread recognition. After appearances in film and on television, Ryder continued her acting career with the cult film "Heathers" (1988), a controversial satire of teenage suicide and high school life that has since become a landmark teen film. She later appeared in the coming of age drama "Mermaids" (1990), earning a Golden Globe Award nomination, and in the same year appeared alongside Johnny Depp in Burton's dark fairy-tale "Edward Scissorhands" (1990), and shortly thereafter with Keanu Reeves in Francis Ford Coppola's gothic romance "Bram Stoker's Dracula" (1992).
+Doc 3(Title: "Welcome Home, Roxy Carmichael") Welcome Home, Roxy Carmichael is a 1990 American comedy-drama film starring Winona Ryder and Jeff Daniels.</information>
+
+
+--- MODEL ---
+<answer> October 29, 1971 </answer>
+
+================================================================================
+
+### question: Uri Singer, an American national originally from Israel, is a businessman and film producer, Singer has produced multiple award-winning films, among them are actors like Winona Ryder is an American actress, born on what date?
+### gold: ['October 29, 1971'] | predicted: 'July 31, 1963' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+</think>
+<search>when was w inated w ondo Wolverine</search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "List of X-Men films cast members") The following is a list of cast members who have portrayed characters appearing in the "X-Men" film series, based upon the comic books of the same name. Hugh Jackman appeared in the first seven films: he played James "Logan" Howlett / Wolverine in the original trilogy ("X-Men", "X2 - X-Men United", and "") and reprised his role in the prequel films "" and "", the latter in a cameo appearance. He again starred in "The Wolverine" and "". He appeared in photographic form in "Deadpool" and reprised his role as Wolverine in "" and one last stand-alone "Wolverine" film. Patrick Stewart, Ian McKellen, Famke Janssen, Halle Berry, Anna Paquin, James Marsden and Shawn Ashmore have also appeared in the original trilogy and "Days of Future Past", with Stewart also making a cameo appearance in "Origins: Wolverine" and "The Wolverine", and Janssen and McKellen in "The Wolverine". Rebecca Romijn also appeared
+Doc 2(Title: "Wolverine World Wide") Wolverine World Wide, Inc. or Wolverine Worldwide is an American footwear manufacturer based in Rockford, Michigan, known for its own brand, Wolverine Boots and Shoes, as well as its subsidiaries such as Hush Puppies and Merrell. The company also manufactures footwear for other companies, such as Caterpillar and Harley-Davidson, as well as shoes and boots for the military. In 2012, Wolverine World Wide added Saucony, Keds, Stride Rite and Sperry Top-Sider to its list of subsidiaries after a joint agreement with Blum Capital Partners and Golden Gate Capital acquired the Performance Lifestyle Group of Collective Brands for US$1.23 billion.
+Doc 3(Title: "Fredrick Obateru Akinruntan") Fredrick Obateru Akinruntan (born 1950) is a Nigerian monarch, the traditional ruler of Ugbo Kingdom, a town in Ilaje Local Government, Ondo State, southwestern Nigeria. He is an oil magnate and founder of Obat Oil, one of Nigeria's largest and leading privately held oil companies.</information>
+
+
+--- MODEL ---
+<answer> July 31, 1963 </answer>
+
+================================================================================
+

@@ -1,0 +1,90 @@
+### question: "Letting In the Jungle" is a short story by Rudyard Kipling which continues Mowgli's adventures from which short story by Rudyard Kipling, and the title is derived from a William Blake's poem?
+### gold: ['Tiger! Tiger!'] | predicted: "Mowgli's Brothers" | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<search> "Letting In the Jungle" by Rudyard Kipling short story from Mowgli's adventures, derived title from William Blake's poem - full text </search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Tiger! Tiger! (Kipling short story)") "Tiger! Tiger!" is a short story by Rudyard Kipling. A direct sequel to "Mowgli's Brothers", it was published in magazines in 1893–94 before appearing as the third story in "The Jungle Book" (1894), following "Kaa's Hunting". The title is derived from William Blake's poem "The Tyger".
+Doc 2(Title: "Letting in the Jungle") "Letting In the Jungle" is a short story by Rudyard Kipling which continues Mowgli's adventures from "Mowgli's Brothers" and "Tiger! Tiger!". The story was written at Kipling's parents' home in Tisbury, Wiltshire, and is therefore the only Mowgli story not written in Vermont.
+Doc 3(Title: "All the Mowgli Stories") All the Mowgli Stories is a collection of short stories by Rudyard Kipling. As the title suggests, the book is a chronological compilation of the stories about Mowgli from "The Jungle Book" and "The Second Jungle Book", together with "In the Rukh" (the first Mowgli story written although the last in chronological order). The book also includes the epigrammatic poems added to the stories for their original book publication. All of the stories and poems had originally been published between 1893 and 1895.</information>
+
+
+--- MODEL ---
+<answer> Mowgli's Brothers </answer>
+
+================================================================================
+
+### question: "Letting In the Jungle" is a short story by Rudyard Kipling which continues Mowgli's adventures from which short story by Rudyard Kipling, and the title is derived from a William Blake's poem?
+### gold: ['Tiger! Tiger!'] | predicted: "Mowgli's Brothers" | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<search> "Letting In the Jungle" Rudyard Kipling poem William Blake title derived from" </search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Tiger! Tiger! (Kipling short story)") "Tiger! Tiger!" is a short story by Rudyard Kipling. A direct sequel to "Mowgli's Brothers", it was published in magazines in 1893–94 before appearing as the third story in "The Jungle Book" (1894), following "Kaa's Hunting". The title is derived from William Blake's poem "The Tyger".
+Doc 2(Title: "Letting in the Jungle") "Letting In the Jungle" is a short story by Rudyard Kipling which continues Mowgli's adventures from "Mowgli's Brothers" and "Tiger! Tiger!". The story was written at Kipling's parents' home in Tisbury, Wiltshire, and is therefore the only Mowgli story not written in Vermont.
+Doc 3(Title: "The Jungle Book (1994 film)") Rudyard Kipling's The Jungle Book is a 1994 live-action American adventure film co-written and directed by Stephen Sommers, produced by Edward S. Feldman and Raju Patel, from a story by Ronald Yanover and Mark Geldman. It is the second film adaptation by The Walt Disney Company of the Mowgli stories from "The Jungle Book" and "The Second Jungle Book" by Rudyard Kipling.</information>
+
+
+--- MODEL ---
+<answer> Mowgli's Brothers </answer>
+
+================================================================================
+
+### question: "Letting In the Jungle" is a short story by Rudyard Kipling which continues Mowgli's adventures from which short story by Rudyard Kipling, and the title is derived from a William Blake's poem?
+### gold: ['Tiger! Tiger!'] | predicted: "Mowgli's Brothers" | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<search>letting in the jungle short story Rudyard Kipling Mowgli adventures, William Blake poem title, Rudyard Kipling short story title</search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Tiger! Tiger! (Kipling short story)") "Tiger! Tiger!" is a short story by Rudyard Kipling. A direct sequel to "Mowgli's Brothers", it was published in magazines in 1893–94 before appearing as the third story in "The Jungle Book" (1894), following "Kaa's Hunting". The title is derived from William Blake's poem "The Tyger".
+Doc 2(Title: "Letting in the Jungle") "Letting In the Jungle" is a short story by Rudyard Kipling which continues Mowgli's adventures from "Mowgli's Brothers" and "Tiger! Tiger!". The story was written at Kipling's parents' home in Tisbury, Wiltshire, and is therefore the only Mowgli story not written in Vermont.
+Doc 3(Title: "All the Mowgli Stories") All the Mowgli Stories is a collection of short stories by Rudyard Kipling. As the title suggests, the book is a chronological compilation of the stories about Mowgli from "The Jungle Book" and "The Second Jungle Book", together with "In the Rukh" (the first Mowgli story written although the last in chronological order). The book also includes the epigrammatic poems added to the stories for their original book publication. All of the stories and poems had originally been published between 1893 and 1895.</information>
+
+
+--- MODEL ---
+<answer> Mowgli's Brothers </answer>
+
+================================================================================
+
+### question: "Letting In the Jungle" is a short story by Rudyard Kipling which continues Mowgli's adventures from which short story by Rudyard Kipling, and the title is derived from a William Blake's poem?
+### gold: ['Tiger! Tiger!'] | predicted: '"Mowgli\'s Brothers"' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<search> "Letting In the Jungle" Rudyard Kipling mowgli adventures title William Blake poem" </search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Letting in the Jungle") "Letting In the Jungle" is a short story by Rudyard Kipling which continues Mowgli's adventures from "Mowgli's Brothers" and "Tiger! Tiger!". The story was written at Kipling's parents' home in Tisbury, Wiltshire, and is therefore the only Mowgli story not written in Vermont.
+Doc 2(Title: "Tiger! Tiger! (Kipling short story)") "Tiger! Tiger!" is a short story by Rudyard Kipling. A direct sequel to "Mowgli's Brothers", it was published in magazines in 1893–94 before appearing as the third story in "The Jungle Book" (1894), following "Kaa's Hunting". The title is derived from William Blake's poem "The Tyger".
+Doc 3(Title: "The Second Jungle Book: Mowgli &amp; Baloo") The Second Jungle Book: Mowgli & Baloo is a 1997 American adventure film starring Jamie Williams as Mowgli, with Roddy McDowall and Billy Campbell in supporting roles. It is a live action adaptation of Rudyard Kipling's "The Jungle Book" (not based on "The Second Jungle Book", as its title would suggest). The film was adapted for the screen by Bayard Johnson and Matthew Horton.</information>
+
+
+--- MODEL ---
+<answer> "Mowgli's Brothers" </answer>
+
+================================================================================
+
+### question: "Letting In the Jungle" is a short story by Rudyard Kipling which continues Mowgli's adventures from which short story by Rudyard Kipling, and the title is derived from a William Blake's poem?
+### gold: ['Tiger! Tiger!'] | predicted: '"Mowgli\'s Brothers"' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<search> "Letting In the Jungle" Rudyard Kipling short story continuing Mowgli's adventures derived poem William Blake "Letting In the Jungle" " </search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Letting in the Jungle") "Letting In the Jungle" is a short story by Rudyard Kipling which continues Mowgli's adventures from "Mowgli's Brothers" and "Tiger! Tiger!". The story was written at Kipling's parents' home in Tisbury, Wiltshire, and is therefore the only Mowgli story not written in Vermont.
+Doc 2(Title: "Tiger! Tiger! (Kipling short story)") "Tiger! Tiger!" is a short story by Rudyard Kipling. A direct sequel to "Mowgli's Brothers", it was published in magazines in 1893–94 before appearing as the third story in "The Jungle Book" (1894), following "Kaa's Hunting". The title is derived from William Blake's poem "The Tyger".
+Doc 3(Title: "All the Mowgli Stories") All the Mowgli Stories is a collection of short stories by Rudyard Kipling. As the title suggests, the book is a chronological compilation of the stories about Mowgli from "The Jungle Book" and "The Second Jungle Book", together with "In the Rukh" (the first Mowgli story written although the last in chronological order). The book also includes the epigrammatic poems added to the stories for their original book publication. All of the stories and poems had originally been published between 1893 and 1895.</information>
+
+
+--- MODEL ---
+<answer> "Mowgli's Brothers" </answer>
+
+================================================================================
+

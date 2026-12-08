@@ -4,10 +4,16 @@ __pycache__/
 .pytest_cache/
 .DS_Store
 
-# Generated: datasets, corpus, model cache, run outputs
+# Generated: datasets, corpus, model cache, job logs
 data/
 hf_cache/
-runs/
-results/
-*.png
 logs/
+
+# Run outputs are kept (configs, training logs, sample rollouts, evaluation
+# results), except checkpoints, shakedowns and smoke tests
+runs/*/ckpt/
+runs/*_shakedown/
+runs/smoke/
+results/smoke_*.json
+*.png
+!results/training_curves.png
