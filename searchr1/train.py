@@ -35,6 +35,37 @@ def make_scheduler(optimizer, cfg: Config):
     )
 
 
+# A group is uniform when every rollout received the same reward. EM is 0 or
+# 1 and the search-cost rewards are multiples of lambda, so this only has to
+# ignore floating-point noise.
+_UNIFORM_REWARD = 1e-6
+
+
+def select_mixed_groups(rewards: list[float], group_size: int, limit: int) -> list[int]:
+    """Indices of the rollouts in the first `limit` groups whose rewards differ.
+
+    Groups are consecutive blocks of `group_size`, in the order the questions
+    were sampled. A group where every reward is equal has GRPO advantage 0
+    (all right, all wrong, or the same search cost), so it is left out.
+    `limit` counts groups, not rollouts. DAPO calls this dynamic sampling.
+    """
+    if group_size < 1:
+        raise ValueError(f"group_size must be positive, got {group_size}")
+    if len(rewards) % group_size:
+        raise ValueError(f"{len(rewards)} rewards do not form groups of {group_size}")
+    chosen: list[int] = []
+    kept = 0
+    for start in range(0, len(rewards), group_size):
+        group = rewards[start : start + group_size]
+        if max(group) - min(group) <= _UNIFORM_REWARD:
+            continue
+        chosen.extend(range(start, start + group_size))
+        kept += 1
+        if kept >= limit:
+            break
+    return chosen
+
+
 def rollout_stats(trajs: list[Trajectory], ems: list[float], rewards: list[float]) -> dict:
     n = len(trajs)
     return {
