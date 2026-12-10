@@ -19,6 +19,10 @@ class Config:
     # Training budget
     steps: int = 150
     questions_per_step: int = 32
+    # 0 updates on every group. A larger number (48) rolls out that many
+    # questions and keeps the first questions_per_step groups whose rewards
+    # are not all equal. DAPO calls this dynamic sampling.
+    sample_questions: int = 0
     group_size: int = 5  # G: rollouts per question
     minibatches_per_step: int = 2  # optimizer steps per rollout batch
 

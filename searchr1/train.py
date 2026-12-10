@@ -66,6 +66,23 @@ def select_mixed_groups(rewards: list[float], group_size: int, limit: int) -> li
     return chosen
 
 
+def _no_signal_update() -> dict:
+    """Log line for a step that kept no group. Same keys as grpo_step."""
+    return {
+        "loss": 0.0,
+        "pg_loss": 0.0,
+        "kl": 0.0,
+        "clip_frac": 0.0,
+        "grad_norm": 0.0,
+        "ratio_dev_first": 0.0,
+        "ratio_dev_last": 0.0,
+        "loss_tokens": 0,
+        "microbatches": 0,
+        "skipped_updates": 0,
+        "adv_nonzero_groups": 0,
+    }
+
+
 def rollout_stats(trajs: list[Trajectory], ems: list[float], rewards: list[float]) -> dict:
     n = len(trajs)
     return {
@@ -120,8 +137,9 @@ def main(argv=None) -> None:
     with open(os.path.join(cfg.out_dir, "config.json"), "w") as f:
         json.dump({**dataclasses.asdict(cfg), "resolved_device": str(device), "n_steps": n_steps,
                    "torch": torch.__version__}, f, indent=2)
+    sampled = f" sample={cfg.sample_questions}" if cfg.sample_questions else ""
     print(f"device={device} out_dir={cfg.out_dir} steps={n_steps} "
-          f"batch={cfg.questions_per_step}x{cfg.group_size}", flush=True)
+          f"batch={cfg.questions_per_step}x{cfg.group_size}{sampled}", flush=True)
 
     tokenizer = load_tokenizer(cfg.model_name)
     model = load_policy(cfg.model_name, device)
@@ -140,9 +158,11 @@ def main(argv=None) -> None:
 
     log_path = os.path.join(cfg.out_dir, "log.jsonl")
     open(log_path, "w").close()
+    # sample_questions=0 is the paper's batch: one group per training slot.
+    n_sample = cfg.sample_questions or cfg.questions_per_step
     for step in range(1, n_steps + 1):
-        start = (step - 1) * cfg.questions_per_step
-        questions = [examples[order[(start + i) % len(order)]] for i in range(cfg.questions_per_step)]
+        start = (step - 1) * n_sample
+        questions = [examples[order[(start + i) % len(order)]] for i in range(n_sample)]
         batch = [q for q in questions for _ in range(cfg.group_size)]  # G rollouts per question
 
         t0 = time.time()
@@ -152,16 +172,38 @@ def main(argv=None) -> None:
         ems = [exact_match(t.answer, t.example.answers) for t in trajs]
         rewards = [compute_reward(cfg.reward, em, t.n_search, cfg.reward_lambda) for em, t in zip(ems, trajs)]
         t1 = time.time()
+
+        # Drop groups whose rewards all match. Their GRPO advantage is 0, so
+        # they would not move the weights. Keep the first questions_per_step
+        # groups that disagree. em and searches below stay on every sampled
+        # rollout, so they compare with an unfiltered run at the same step.
+        n_groups = len(rewards) // cfg.group_size
+        mixed = select_mixed_groups(rewards, cfg.group_size, n_groups)
+        if cfg.sample_questions:
+            keep = mixed[: cfg.questions_per_step * cfg.group_size]
+            train_trajs = [trajs[i] for i in keep]
+            train_rewards = [rewards[i] for i in keep]
+        else:
+            train_trajs, train_rewards = trajs, rewards
+
         free_memory(device)
         if device.type == "cuda":
             rollout_mem = torch.cuda.max_memory_allocated()
             torch.cuda.reset_peak_memory_stats()
         lr = scheduler.get_last_lr()[0]
-        update = grpo_step(model, ref_model, optimizer, scheduler, trajs, rewards, cfg, rng, pad_id)
+        if train_trajs:
+            update = grpo_step(model, ref_model, optimizer, scheduler, train_trajs, train_rewards, cfg, rng, pad_id)
+        else:
+            for _ in range(cfg.minibatches_per_step):
+                scheduler.step()
+            update = _no_signal_update()
         free_memory(device)
         t2 = time.time()
 
         record = {"step": step, **rollout_stats(trajs, ems, rewards), **update, "lr": lr,
+                  "sampled_questions": n_sample,
+                  "mixed_groups": len(mixed) // cfg.group_size,
+                  "trained_groups": len(train_trajs) // cfg.group_size,
                   "rollout_s": round(t1 - t0, 1), "update_s": round(t2 - t1, 1)}
         if device.type == "cuda":
             update_mem = torch.cuda.max_memory_allocated()
@@ -173,6 +215,8 @@ def main(argv=None) -> None:
             f.write(json.dumps(record) + "\n")
         print(f"step {step:4d} reward {record['reward']:.3f} searches {record['searches']:.2f} "
               f"answered {record['answered_rate']:.2f} tokens {record['model_tokens']:.0f} "
+              f"mixed {record['mixed_groups']}/{record['sampled_questions']} "
+              f"trained {record['trained_groups']} "
               f"loss {record['loss']:+.4f} kl {record['kl']:.2e} "
               f"rollout {record['rollout_s']}s update {record['update_s']}s", flush=True)
 

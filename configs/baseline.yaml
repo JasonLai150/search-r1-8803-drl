@@ -8,6 +8,7 @@ seed: 0
 
 steps: 150
 questions_per_step: 32
+sample_questions: 0  # 48: roll out 48 questions, train on the first 32 mixed groups
 group_size: 5
 minibatches_per_step: 2
 

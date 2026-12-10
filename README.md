@@ -120,13 +120,27 @@ spare copies are cancelled silently).
 Any config value can be overridden as `key=value` after the options, for
 example `lr=5e-6 token_budget=16384`.
 
+Dynamic sampling trains only on questions where the rollouts disagree.
+`sample_questions: 0` (the baseline) updates on every group. Set it to 48
+to roll out 48 questions and keep the first 32 groups whose rewards are not
+all equal. In `log.jsonl`, `em` and `searches` still cover every sampled
+rollout, so they compare with a normal run at the same step; add `rollout_s`
+and `update_s` to compare at the same wall time. `mixed_groups` is how many
+sampled groups disagreed, and `trained_groups` is how many entered the update.
+
+```bash
+scripts/pace_submit.sh pipeline RUN=dynamic SEED=0 BASELINES=0 "EXTRA=sample_questions=48 ckpt_every=150"
+```
+
 Each run directory holds:
 
 - `config.json`: the resolved configuration.
 - `log.jsonl`: one line per step. `reward`, `searches`, `answered_rate`,
-  `model_tokens` describe the rollouts; `loss`, `kl`, `clip_frac`,
-  `grad_norm` the update; `ratio_dev_first` should stay near 0 (the
-  policy-gradient ratio before the first update of a step).
+  `model_tokens` describe every sampled rollout; `mixed_groups` and
+  `trained_groups` say how many of those groups disagreed and how many
+  entered the update; `loss`, `kl`, `clip_frac`, `grad_norm` describe the
+  update; `ratio_dev_first` should stay near 0 (the policy-gradient ratio
+  before the first update of a step).
 - `rollouts/step_XXXX.txt`: a few full rollouts with model and environment
   segments labelled.
 - `ckpt/step_XXXX/`: weights only, bf16 (about 3 GB for 1.5B). There is no
