@@ -172,7 +172,14 @@ EM as a wrong-answer problem.
 # tables: mean ± std over seeds, by question type, paired bootstrap against the baseline
 python scripts/summarize_results.py
 python scripts/plot_curves.py runs/baseline_s0/log.jsonl runs/baseline_s1/log.jsonl --out curves.png
+# analysis for the report: answer format, break-even λ per question type, run
+# agreement, training dynamics, search behaviour in the sample rollouts
+python scripts/analyze.py --out results/analysis.md
 ```
+
+`scripts/analyze.py` needs only the standard library and the files already in
+`results/` and `runs/`; its output for the committed runs is in
+[results/analysis.md](results/analysis.md).
 
 ## Laptop smoke test
 
