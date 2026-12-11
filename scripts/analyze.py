@@ -110,19 +110,22 @@ def section_break_even(results, configs, train_dataset, datasets, baseline, cost
              "the break-even values are rough and were computed after the runs. Read this as a consistency "
              f"check, not a prediction. Only {NAMES.get(train_dataset, train_dataset)} is shown because "
              "training used only its questions; the cost reward never saw the other datasets.", ""]
-    base = results[(baseline, train_dataset)]
-    no_search = results[("untrained_no_search", train_dataset)]
-    rows = []
-    for qtype in sorted({r["qtype"] for r in base}):
-        em_search = answer_stats(base, qtype)["em"]
-        em_skip = answer_stats(no_search, qtype)["em_answered"]
-        row = [qtype, str(answer_stats(base, qtype)["n"]), num(em_search), num(em_skip),
-               num(break_even_lambda(em_search, em_skip), 2)]
-        for run in cost_runs:
-            row.append(num(answer_stats(results[(run, train_dataset)], qtype)["searches"], 2))
-        rows.append(row)
-    lines += table(["Type", "n", "EM_search (baseline)", "EM_skip (no search, answered)", "Break-even λ"]
-                   + [f"{name(r, configs)} searches / q" for r in cost_runs], rows)
+    base = results.get((baseline, train_dataset))
+    no_search = results.get(("untrained_no_search", train_dataset))
+    if base is None or no_search is None:
+        lines += [f"*Skipped: no {baseline} or untrained no-search results for this seed.*"]
+    else:
+        rows = []
+        for qtype in sorted({r["qtype"] for r in base}):
+            em_search = answer_stats(base, qtype)["em"]
+            em_skip = answer_stats(no_search, qtype)["em_answered"]
+            row = [qtype, str(answer_stats(base, qtype)["n"]), num(em_search), num(em_skip),
+                   num(break_even_lambda(em_search, em_skip), 2)]
+            for run in cost_runs:
+                row.append(num(answer_stats(results[(run, train_dataset)], qtype)["searches"], 2))
+            rows.append(row)
+        lines += table(["Type", "n", "EM_search (baseline)", "EM_skip (no search, answered)", "Break-even λ"]
+                       + [f"{name(r, configs)} searches / q" for r in cost_runs], rows)
 
     for run in cost_runs:
         lines += ["", f"**{name(run, configs)}: EM on the questions it searched on and on those it skipped.** "

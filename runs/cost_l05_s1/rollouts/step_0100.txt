@@ -1,0 +1,115 @@
+### question: What occupation was shared by Perry Henzell and Sam Taylor?
+### gold: ['director'] | predicted: 'film director' | reward: 0.0 | searches: 1 | type: comparison | stop: answer
+--- MODEL ---
+<think>
+We need to identify the occupation shared by Perry Henzell and Sam Taylor from the given facts.
+</think>
+
+<search>occupation shared by Perry Henzell and Sam Taylor</search>
+
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Perry Henzell") Perry Henzell (7 March 1936 – 30 November 2006) was most famous for being the director of the first Jamaican feature film, "The Harder They Come" (1972) co-written by Trevor D. Rhone, starring Jimmy Cliff.
+Doc 2(Title: "Trevor Rhone") Trevor Dave Rhone (24 March 1940 – 15 September 2009) was a Jamaican writer, playwright and film maker. He co-wrote, with director Perry Henzell, the internationally successful film "The Harder They Come" (1972).
+Doc 3(Title: "The Harder They Come") The Harder They Come is a 1972 Jamaican crime film directed by Perry Henzell and co-written by Trevor D. Rhone, and starring Jimmy Cliff. The film is most famous for its reggae soundtrack that is said to have "brought reggae to the world".</information>
+
+
+--- MODEL ---
+<answer> film director </answer>
+
+================================================================================
+
+### question: What occupation was shared by Perry Henzell and Sam Taylor?
+### gold: ['director'] | predicted: 'director' | reward: 0.5 | searches: 1 | type: comparison | stop: answer
+--- MODEL ---
+<think>
+To answer this question, we need to find information about the occupations of both Perry Henzell and Sam Taylor.
+</think>
+
+<search>occupation shared by Perry Henzell and Sam Taylor</search>
+
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Perry Henzell") Perry Henzell (7 March 1936 – 30 November 2006) was most famous for being the director of the first Jamaican feature film, "The Harder They Come" (1972) co-written by Trevor D. Rhone, starring Jimmy Cliff.
+Doc 2(Title: "Trevor Rhone") Trevor Dave Rhone (24 March 1940 – 15 September 2009) was a Jamaican writer, playwright and film maker. He co-wrote, with director Perry Henzell, the internationally successful film "The Harder They Come" (1972).
+Doc 3(Title: "The Harder They Come") The Harder They Come is a 1972 Jamaican crime film directed by Perry Henzell and co-written by Trevor D. Rhone, and starring Jimmy Cliff. The film is most famous for its reggae soundtrack that is said to have "brought reggae to the world".</information>
+
+
+--- MODEL ---
+<answer> director </answer>
+
+================================================================================
+
+### question: What occupation was shared by Perry Henzell and Sam Taylor?
+### gold: ['director'] | predicted: 'film director' | reward: 0.0 | searches: 1 | type: comparison | stop: answer
+--- MODEL ---
+<think>
+To answer this question, we need to identify the occupations of Perry Henzell and Sam Taylor.
+</think>
+
+<search>occupation of Perry Henzell and Sam Taylor shared</search>
+
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Perry Henzell") Perry Henzell (7 March 1936 – 30 November 2006) was most famous for being the director of the first Jamaican feature film, "The Harder They Come" (1972) co-written by Trevor D. Rhone, starring Jimmy Cliff.
+Doc 2(Title: "Trevor Rhone") Trevor Dave Rhone (24 March 1940 – 15 September 2009) was a Jamaican writer, playwright and film maker. He co-wrote, with director Perry Henzell, the internationally successful film "The Harder They Come" (1972).
+Doc 3(Title: "The Harder They Come") The Harder They Come is a 1972 Jamaican crime film directed by Perry Henzell and co-written by Trevor D. Rhone, and starring Jimmy Cliff. The film is most famous for its reggae soundtrack that is said to have "brought reggae to the world".</information>
+
+
+--- MODEL ---
+<answer> film director </answer>
+
+================================================================================
+
+### question: What occupation was shared by Perry Henzell and Sam Taylor?
+### gold: ['director'] | predicted: 'film director' | reward: 0.0 | searches: 1 | type: comparison | stop: answer
+--- MODEL ---
+<think>
+We need to find the occupations of both Perry Henzell and Sam Taylor.
+</think>
+
+<search>occupation of Perry Henzell and Sam Taylor shared</search>
+
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Perry Henzell") Perry Henzell (7 March 1936 – 30 November 2006) was most famous for being the director of the first Jamaican feature film, "The Harder They Come" (1972) co-written by Trevor D. Rhone, starring Jimmy Cliff.
+Doc 2(Title: "Trevor Rhone") Trevor Dave Rhone (24 March 1940 – 15 September 2009) was a Jamaican writer, playwright and film maker. He co-wrote, with director Perry Henzell, the internationally successful film "The Harder They Come" (1972).
+Doc 3(Title: "The Harder They Come") The Harder They Come is a 1972 Jamaican crime film directed by Perry Henzell and co-written by Trevor D. Rhone, and starring Jimmy Cliff. The film is most famous for its reggae soundtrack that is said to have "brought reggae to the world".</information>
+
+
+--- MODEL ---
+<answer> film director </answer>
+
+================================================================================
+
+### question: What occupation was shared by Perry Henzell and Sam Taylor?
+### gold: ['director'] | predicted: 'film director' | reward: 0.0 | searches: 1 | type: comparison | stop: answer
+--- MODEL ---
+<think>
+We need to find the occupations of Perry Henzell and Sam Taylor.
+</think>
+
+<search>occupation shared by Perry Henzell and Sam Taylor</search>
+
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Perry Henzell") Perry Henzell (7 March 1936 – 30 November 2006) was most famous for being the director of the first Jamaican feature film, "The Harder They Come" (1972) co-written by Trevor D. Rhone, starring Jimmy Cliff.
+Doc 2(Title: "Trevor Rhone") Trevor Dave Rhone (24 March 1940 – 15 September 2009) was a Jamaican writer, playwright and film maker. He co-wrote, with director Perry Henzell, the internationally successful film "The Harder They Come" (1972).
+Doc 3(Title: "The Harder They Come") The Harder They Come is a 1972 Jamaican crime film directed by Perry Henzell and co-written by Trevor D. Rhone, and starring Jimmy Cliff. The film is most famous for its reggae soundtrack that is said to have "brought reggae to the world".</information>
+
+
+--- MODEL ---
+<answer> film director </answer>
+
+================================================================================
+

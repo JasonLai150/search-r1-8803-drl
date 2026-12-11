@@ -1,0 +1,57 @@
+### question: The organization that was trying to make Ireland socialist lost members who disagreed with them to form what movement?
+### gold: ['Republican Sinn Féin'] | predicted: 'The Irish Republican Left' | reward: 0.0 | searches: 0 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+A search engine query could be made to find information about Irish socialist parties that were created as a result of losing members to other organizations.
+</think>
+
+<information> Irish socialist movements </information>
+
+<answer> The Irish Republican Left </answer>
+
+================================================================================
+
+### question: The organization that was trying to make Ireland socialist lost members who disagreed with them to form what movement?
+### gold: ['Republican Sinn Féin'] | predicted: 'Irish Volunteers' | reward: 0.0 | searches: 0 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+The question is referring to the Irish Republican Brotherhood (IRB), a revolutionary socialist organization in early 20th century Ireland. It was established by Irish members of Sinn Féin and was formed against the pro-British Irish Volunteers movement.
+</think>
+
+<answer>Irish Volunteers</answer>
+
+================================================================================
+
+### question: The organization that was trying to make Ireland socialist lost members who disagreed with them to form what movement?
+### gold: ['Republican Sinn Féin'] | predicted: 'self-help' | reward: 0.0 | searches: 0 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+The question is referring to the Catholic Church's attempt to bring about socialist change in Ireland. The Catholic hierarchy had organized a movement called "self-help", which sought to create socialist communities in Ireland. However, this movement lost many members who disagreed with its socialist principles.
+</think>
+
+<answer> self-help </answer>
+
+================================================================================
+
+### question: The organization that was trying to make Ireland socialist lost members who disagreed with them to form what movement?
+### gold: ['Republican Sinn Féin'] | predicted: 'Defence of the Realm' | reward: 0.0 | searches: 0 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+The information given is about an early socialist movement in Ireland. An organization that was trying to make Ireland socialist lost members to form a different type of movement, likely due to disagreements within the socialist group.
+</think>
+
+<answer>Defence of the Realm</answer>
+
+================================================================================
+
+### question: The organization that was trying to make Ireland socialist lost members who disagreed with them to form what movement?
+### gold: ['Republican Sinn Féin'] | predicted: 'Irish Republican Socialist Party' | reward: 0.0 | searches: 0 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+The organization that was trying to make Ireland socialist was the Irish Socialist Federation. This organization lost members who disagreed with them and formed the Irish Republican Socialist Party.
+</think>
+
+<answer>Irish Republican Socialist Party</answer>
+
+================================================================================
+

@@ -1,0 +1,115 @@
+### question: Adolph Louis Camilli, was an American first baseman in Major League Baseball who spent most of his career with the Philadelphia Phillies and Brooklyn Dodgers, his brother, who boxed under which name, was an Italian-American boxer who fought professionally as a heavyweight, died of cerebral hemorrhaging following a 1930 match with Max Baer?
+### gold: ['Frankie Campbell'] | predicted: 'Frankie Campbell' | reward: 0.5 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+To answer this question, we need to find out the name of Adolph Louis Camilli's brother who boxed.
+</think>
+
+<search>Adolph Louis Camilli, was an American first baseman in Major League Baseball who spent most of his career with the Philadelphia Phillies and Brooklyn Dodgers, his brother, who boxed under which name, was an Italian-American boxer who fought professionally as a heavyweight, died of cerebral hemorrhaging following a 1930 match with Max Baer</search>
+
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Dolph Camilli") Adolph Louis Camilli (April 23, 1907 – October 21, 1997) was an American first baseman in Major League Baseball who spent most of his career with the Philadelphia Phillies and Brooklyn Dodgers. He was named the National League's Most Valuable Player in 1941 after leading the league in home runs and runs batted in as the Dodgers won the pennant for the first time since 1920. He was the ninth NL player to hit 200 career home runs, and held the Dodgers franchise record for career home runs from 1942 to 1953. His son Doug was a major leaguer catcher in the 1960s. His brother, who boxed under the name Frankie Campbell, died of cerebral hemorrhaging following a 1930 match with Max Baer.
+Doc 2(Title: "Frankie Campbell") Frankie Campbell (born "Francesco Camilli"; 1904 – August 25, 1930) was an Italian-American boxer who fought professionally as a heavyweight. He won 33 of his 40 career fights, losing four, drawing twice, and fighting to a no-contest in another. Campbell was killed in the ring by future heavyweight champion Max Baer on August 25, 1930, in San Francisco, California.
+Doc 3(Title: "Monk Sherlock") John Clinton "Monk" Sherlock (October 26, 1904 – November 26, 1985) was a professional baseball player. He played one season in Major League Baseball for the 1930 Philadelphia Phillies, primarily as a first baseman. He was also the older brother of Vince Sherlock who appeared in nine games for the 1935 Brooklyn Dodgers. Sherlock was born in Buffalo, New York and died there in 1985.</information>
+
+
+--- MODEL ---
+<answer> Frankie Campbell </answer>
+
+================================================================================
+
+### question: Adolph Louis Camilli, was an American first baseman in Major League Baseball who spent most of his career with the Philadelphia Phillies and Brooklyn Dodgers, his brother, who boxed under which name, was an Italian-American boxer who fought professionally as a heavyweight, died of cerebral hemorrhaging following a 1930 match with Max Baer?
+### gold: ['Frankie Campbell'] | predicted: 'Frankie Campbell' | reward: 0.5 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+We need to find Adolph Louis Camilli's brother's name as a boxer and who he died after boxing with Max Baer.
+</think>
+
+<search>Adolph Louis Camilli, was an American first baseman in Major League Baseball who spent most of his career with the Philadelphia Phillies and Brooklyn Dodgers, his brother, who boxed under which name, was an Italian-American boxer who fought professionally as a heavyweight, died of cerebral hemorrhaging following a 1930 match with Max Baer</search>
+
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Dolph Camilli") Adolph Louis Camilli (April 23, 1907 – October 21, 1997) was an American first baseman in Major League Baseball who spent most of his career with the Philadelphia Phillies and Brooklyn Dodgers. He was named the National League's Most Valuable Player in 1941 after leading the league in home runs and runs batted in as the Dodgers won the pennant for the first time since 1920. He was the ninth NL player to hit 200 career home runs, and held the Dodgers franchise record for career home runs from 1942 to 1953. His son Doug was a major leaguer catcher in the 1960s. His brother, who boxed under the name Frankie Campbell, died of cerebral hemorrhaging following a 1930 match with Max Baer.
+Doc 2(Title: "Frankie Campbell") Frankie Campbell (born "Francesco Camilli"; 1904 – August 25, 1930) was an Italian-American boxer who fought professionally as a heavyweight. He won 33 of his 40 career fights, losing four, drawing twice, and fighting to a no-contest in another. Campbell was killed in the ring by future heavyweight champion Max Baer on August 25, 1930, in San Francisco, California.
+Doc 3(Title: "Monk Sherlock") John Clinton "Monk" Sherlock (October 26, 1904 – November 26, 1985) was a professional baseball player. He played one season in Major League Baseball for the 1930 Philadelphia Phillies, primarily as a first baseman. He was also the older brother of Vince Sherlock who appeared in nine games for the 1935 Brooklyn Dodgers. Sherlock was born in Buffalo, New York and died there in 1985.</information>
+
+
+--- MODEL ---
+<answer> Frankie Campbell </answer>
+
+================================================================================
+
+### question: Adolph Louis Camilli, was an American first baseman in Major League Baseball who spent most of his career with the Philadelphia Phillies and Brooklyn Dodgers, his brother, who boxed under which name, was an Italian-American boxer who fought professionally as a heavyweight, died of cerebral hemorrhaging following a 1930 match with Max Baer?
+### gold: ['Frankie Campbell'] | predicted: 'Frankie Campbell' | reward: 0.5 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+We need to find out the name of Adolph Louis Camilli's brother who boxed professionally as a heavyweight.
+</think>
+
+<search>Adolph Louis Camilli, was an American first baseman in Major League Baseball who spent most of his career with the Philadelphia Phillies and Brooklyn Dodgers, his brother, who boxed under which name, was an Italian-American boxer who fought professionally as a heavyweight, died of cerebral hemorrhaging following a 1930 match with Max Baer</search>
+
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Dolph Camilli") Adolph Louis Camilli (April 23, 1907 – October 21, 1997) was an American first baseman in Major League Baseball who spent most of his career with the Philadelphia Phillies and Brooklyn Dodgers. He was named the National League's Most Valuable Player in 1941 after leading the league in home runs and runs batted in as the Dodgers won the pennant for the first time since 1920. He was the ninth NL player to hit 200 career home runs, and held the Dodgers franchise record for career home runs from 1942 to 1953. His son Doug was a major leaguer catcher in the 1960s. His brother, who boxed under the name Frankie Campbell, died of cerebral hemorrhaging following a 1930 match with Max Baer.
+Doc 2(Title: "Frankie Campbell") Frankie Campbell (born "Francesco Camilli"; 1904 – August 25, 1930) was an Italian-American boxer who fought professionally as a heavyweight. He won 33 of his 40 career fights, losing four, drawing twice, and fighting to a no-contest in another. Campbell was killed in the ring by future heavyweight champion Max Baer on August 25, 1930, in San Francisco, California.
+Doc 3(Title: "Monk Sherlock") John Clinton "Monk" Sherlock (October 26, 1904 – November 26, 1985) was a professional baseball player. He played one season in Major League Baseball for the 1930 Philadelphia Phillies, primarily as a first baseman. He was also the older brother of Vince Sherlock who appeared in nine games for the 1935 Brooklyn Dodgers. Sherlock was born in Buffalo, New York and died there in 1985.</information>
+
+
+--- MODEL ---
+<answer> Frankie Campbell </answer>
+
+================================================================================
+
+### question: Adolph Louis Camilli, was an American first baseman in Major League Baseball who spent most of his career with the Philadelphia Phillies and Brooklyn Dodgers, his brother, who boxed under which name, was an Italian-American boxer who fought professionally as a heavyweight, died of cerebral hemorrhaging following a 1930 match with Max Baer?
+### gold: ['Frankie Campbell'] | predicted: 'Frankie Campbell' | reward: 0.5 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+We need to find Adolph Louis Camilli's brother's name and whether he boxed as a heavyweight.
+</think>
+
+<search>Adolph Louis Camilli, was an American first baseman in Major League Baseball who spent most of his career with the Philadelphia Phillies and Brooklyn Dodgers, his brother, who boxed under which name, was an Italian-American boxer who fought professionally as a heavyweight, died of cerebral hemorrhaging following a 1930 match with Max Baer</search>
+
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Dolph Camilli") Adolph Louis Camilli (April 23, 1907 – October 21, 1997) was an American first baseman in Major League Baseball who spent most of his career with the Philadelphia Phillies and Brooklyn Dodgers. He was named the National League's Most Valuable Player in 1941 after leading the league in home runs and runs batted in as the Dodgers won the pennant for the first time since 1920. He was the ninth NL player to hit 200 career home runs, and held the Dodgers franchise record for career home runs from 1942 to 1953. His son Doug was a major leaguer catcher in the 1960s. His brother, who boxed under the name Frankie Campbell, died of cerebral hemorrhaging following a 1930 match with Max Baer.
+Doc 2(Title: "Frankie Campbell") Frankie Campbell (born "Francesco Camilli"; 1904 – August 25, 1930) was an Italian-American boxer who fought professionally as a heavyweight. He won 33 of his 40 career fights, losing four, drawing twice, and fighting to a no-contest in another. Campbell was killed in the ring by future heavyweight champion Max Baer on August 25, 1930, in San Francisco, California.
+Doc 3(Title: "Monk Sherlock") John Clinton "Monk" Sherlock (October 26, 1904 – November 26, 1985) was a professional baseball player. He played one season in Major League Baseball for the 1930 Philadelphia Phillies, primarily as a first baseman. He was also the older brother of Vince Sherlock who appeared in nine games for the 1935 Brooklyn Dodgers. Sherlock was born in Buffalo, New York and died there in 1985.</information>
+
+
+--- MODEL ---
+<answer> Frankie Campbell </answer>
+
+================================================================================
+
+### question: Adolph Louis Camilli, was an American first baseman in Major League Baseball who spent most of his career with the Philadelphia Phillies and Brooklyn Dodgers, his brother, who boxed under which name, was an Italian-American boxer who fought professionally as a heavyweight, died of cerebral hemorrhaging following a 1930 match with Max Baer?
+### gold: ['Frankie Campbell'] | predicted: 'Frankie Campbell' | reward: 0.5 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+We need to find Adolph Louis Camilli's brother's boxing name.
+</think>
+
+<search>Adolph Louis Camilli, was an American first baseman in Major League Baseball who spent most of his career with the Philadelphia Phillies and Brooklyn Dodgers, his brother, who boxed under which name, was an Italian-American boxer who fought professionally as a heavyweight, died of cerebral hemorrhaging following a 1930 match with Max Baer</search>
+
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Dolph Camilli") Adolph Louis Camilli (April 23, 1907 – October 21, 1997) was an American first baseman in Major League Baseball who spent most of his career with the Philadelphia Phillies and Brooklyn Dodgers. He was named the National League's Most Valuable Player in 1941 after leading the league in home runs and runs batted in as the Dodgers won the pennant for the first time since 1920. He was the ninth NL player to hit 200 career home runs, and held the Dodgers franchise record for career home runs from 1942 to 1953. His son Doug was a major leaguer catcher in the 1960s. His brother, who boxed under the name Frankie Campbell, died of cerebral hemorrhaging following a 1930 match with Max Baer.
+Doc 2(Title: "Frankie Campbell") Frankie Campbell (born "Francesco Camilli"; 1904 – August 25, 1930) was an Italian-American boxer who fought professionally as a heavyweight. He won 33 of his 40 career fights, losing four, drawing twice, and fighting to a no-contest in another. Campbell was killed in the ring by future heavyweight champion Max Baer on August 25, 1930, in San Francisco, California.
+Doc 3(Title: "Monk Sherlock") John Clinton "Monk" Sherlock (October 26, 1904 – November 26, 1985) was a professional baseball player. He played one season in Major League Baseball for the 1930 Philadelphia Phillies, primarily as a first baseman. He was also the older brother of Vince Sherlock who appeared in nine games for the 1935 Brooklyn Dodgers. Sherlock was born in Buffalo, New York and died there in 1985.</information>
+
+
+--- MODEL ---
+<answer> Frankie Campbell </answer>
+
+================================================================================
+

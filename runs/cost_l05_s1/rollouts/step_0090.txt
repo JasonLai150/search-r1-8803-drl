@@ -1,0 +1,107 @@
+### question: Which American shoe company that primarily produces skating shoes and lifestyle brand footwear must a player have won honors from to earn the "consensus" status for the 1942 NCAA Men's Basketball All-Americans team?
+### gold: ['Converse'] | predicted: 'Converse' | reward: 0.5 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+To answer this question, we need to identify the American shoe company that primarily produces skating shoes and footwear for lifestyle, and then find out which player must have won honors to earn the "consensus" status for the 1942 NCAA Men's Basketball All-Americans team.
+</think>
+
+<search>the shoe company that primarily produces skating shoes and lifestyle brand footwear</search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Converse (shoe company)") Converse is an American shoe company that primarily produces skating shoes and lifestyle brand footwear and apparel. Founded in 1908, Converse is one of America's most iconic footwear companies, and has been a subsidiary of Nike, Inc. since 2003..
+Doc 2(Title: "Wolverine World Wide") Wolverine World Wide, Inc. or Wolverine Worldwide is an American footwear manufacturer based in Rockford, Michigan, known for its own brand, Wolverine Boots and Shoes, as well as its subsidiaries such as Hush Puppies and Merrell. The company also manufactures footwear for other companies, such as Caterpillar and Harley-Davidson, as well as shoes and boots for the military. In 2012, Wolverine World Wide added Saucony, Keds, Stride Rite and Sperry Top-Sider to its list of subsidiaries after a joint agreement with Blum Capital Partners and Golden Gate Capital acquired the Performance Lifestyle Group of Collective Brands for US$1.23 billion.
+Doc 3(Title: "Sneakers") Sneakers (also known as athletic shoes, tennis shoes, gym shoes, runners, takkies, or trainers) are shoes primarily designed for sports or other forms of physical exercise, but which are now also often used for everyday wear. The term generally describes a type of footwear with a flexible sole made of rubber or synthetic material and an upper part made of leather or synthetic materials. Examples of such shoes include athletic footwear such as: basketball shoes, tennis shoes, cross trainers and other shoes worn for specific sports.</information>
+
+
+--- MODEL ---
+<answer> Converse </answer>
+
+================================================================================
+
+### question: Which American shoe company that primarily produces skating shoes and lifestyle brand footwear must a player have won honors from to earn the "consensus" status for the 1942 NCAA Men's Basketball All-Americans team?
+### gold: ['Converse'] | predicted: 'Converse' | reward: 0.5 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+To answer this question, we need to identify the American shoe company that primarily produces skating shoes and lifestyle brand footwear. Then, we need to find out which players of the 1942 NCAA Men's Basketball All-Americans team must have won honors from to earn the "consensus" status.
+</think>
+
+<search>1942 NCAA Men's Basketball All-Americans, American shoe company</search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "1942 NCAA Men's Basketball All-Americans") The consensus 1942 College Basketball All-American team, as determined by aggregating the results of four major All-American teams. To earn "consensus" status, a player must win honors from a majority of the following teams: the Helms Athletic Foundation, Converse, Madison Square Garden, and Pic Magazine.
+Doc 2(Title: "2012 NCAA Men's Basketball All-Americans") An All-American team is an honorary sports team composed of the best amateur players of a specific season for each team position—who in turn are given the honorific "All-America" and typically referred to as "All-American athletes", or simply "All-Americans". Although the honorees generally do not compete together as a unit, the term is used in U.S. team sports to refer to players who are selected by members of the national media. Walter Camp selected the first All-America team in the early days of American football in 1889. The 2012 NCAA Men's Basketball All-Americans are honorary lists that include All-American selections from the Associated Press (AP), the United States Basketball Writers Association (USBWA), the "Sporting News" (TSN), and the National Association of Basketball Coaches (NABC) for the 2011–12 NCAA Division I men's basketball season. All selectors choose at least a first and second 5-man team. The NABC, TSN and AP choose
+Doc 3(Title: "2011 NCAA Men's Basketball All-Americans") An All-American team is an honorary sports team composed of the best amateur players of a specific season for each team position—who in turn are given the honorific "All-America" and typically referred to as "All-American athletes", or simply "All-Americans". Although the honorees generally do not compete together as a unit, the term is used in U.S. team sports to refer to players who are selected by members of the national media. Walter Camp selected the first All-America team in the early days of American football in 1889. The 2011 NCAA Men's Basketball All-Americans are honorary lists that include All-American selections from the Associated Press (AP), the United States Basketball Writers Association (USBWA), the "Sporting News" (TSN), and the National Association of Basketball Coaches (NABC) for the 2010–11 NCAA Division I men's basketball season. All selectors choose at least a first and second 5-man team. The NABC, TSN and AP choose</information>
+
+
+--- MODEL ---
+<answer> Converse </answer>
+
+================================================================================
+
+### question: Which American shoe company that primarily produces skating shoes and lifestyle brand footwear must a player have won honors from to earn the "consensus" status for the 1942 NCAA Men's Basketball All-Americans team?
+### gold: ['Converse'] | predicted: 'Converse' | reward: 1.0 | searches: 0 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+To answer this question, we need to determine which American shoe company produces skating shoes and lifestyle brand footwear. We also need to know which honor a player must have won to earn the "consensus" status for the 1942 NCAA Men's Basketball All-Americans team.
+</think>
+
+<search>shoe company producing skating shoes and lifestyle brand footwear</><|im_end|>
+--- ENV (masked) ---
+
+<|im_start|>user
+My action is not correct. Let me rethink.<|im_end|>
+<|im_start|>assistant
+
+--- MODEL ---
+<answer> Converse </answer>
+
+================================================================================
+
+### question: Which American shoe company that primarily produces skating shoes and lifestyle brand footwear must a player have won honors from to earn the "consensus" status for the 1942 NCAA Men's Basketball All-Americans team?
+### gold: ['Converse'] | predicted: 'Converse' | reward: 0.5 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+To answer this question, we need to find a company that primarily produces skating shoes and lifestyle brand footwear, and was still an American shoe company when the 1942 NCAA Men's Basketball All-Americans team was decided.
+</think>
+
+<search>1942 NCAA Men's Basketball All-Americans team, skating shoes, lifestyle brand, footwear company</search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Converse (shoe company)") Converse is an American shoe company that primarily produces skating shoes and lifestyle brand footwear and apparel. Founded in 1908, Converse is one of America's most iconic footwear companies, and has been a subsidiary of Nike, Inc. since 2003..
+Doc 2(Title: "1942 NCAA Men's Basketball All-Americans") The consensus 1942 College Basketball All-American team, as determined by aggregating the results of four major All-American teams. To earn "consensus" status, a player must win honors from a majority of the following teams: the Helms Athletic Foundation, Converse, Madison Square Garden, and Pic Magazine.
+Doc 3(Title: "Wolverine World Wide") Wolverine World Wide, Inc. or Wolverine Worldwide is an American footwear manufacturer based in Rockford, Michigan, known for its own brand, Wolverine Boots and Shoes, as well as its subsidiaries such as Hush Puppies and Merrell. The company also manufactures footwear for other companies, such as Caterpillar and Harley-Davidson, as well as shoes and boots for the military. In 2012, Wolverine World Wide added Saucony, Keds, Stride Rite and Sperry Top-Sider to its list of subsidiaries after a joint agreement with Blum Capital Partners and Golden Gate Capital acquired the Performance Lifestyle Group of Collective Brands for US$1.23 billion.</information>
+
+
+--- MODEL ---
+<answer>Converse</answer>
+
+================================================================================
+
+### question: Which American shoe company that primarily produces skating shoes and lifestyle brand footwear must a player have won honors from to earn the "consensus" status for the 1942 NCAA Men's Basketball All-Americans team?
+### gold: ['Converse'] | predicted: 'Converse' | reward: 0.5 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+To answer this question, we need to identify a shoe company that primarily produces skating shoes and lifestyle brand footwear, and a player who had already won honors from the "consensus" status for the 1942 NCAA Men's Basketball All-Americans team.
+</think>
+
+<search>american shoe company, 1942 carmack all stars, skating shoes, lifestyle brand</search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Converse (shoe company)") Converse is an American shoe company that primarily produces skating shoes and lifestyle brand footwear and apparel. Founded in 1908, Converse is one of America's most iconic footwear companies, and has been a subsidiary of Nike, Inc. since 2003..
+Doc 2(Title: "Wolverine World Wide") Wolverine World Wide, Inc. or Wolverine Worldwide is an American footwear manufacturer based in Rockford, Michigan, known for its own brand, Wolverine Boots and Shoes, as well as its subsidiaries such as Hush Puppies and Merrell. The company also manufactures footwear for other companies, such as Caterpillar and Harley-Davidson, as well as shoes and boots for the military. In 2012, Wolverine World Wide added Saucony, Keds, Stride Rite and Sperry Top-Sider to its list of subsidiaries after a joint agreement with Blum Capital Partners and Golden Gate Capital acquired the Performance Lifestyle Group of Collective Brands for US$1.23 billion.
+Doc 3(Title: "Carona Shoes") Incorporated in 1953, Carona Shoes, managed by the Sahu family till 1984, was earlier called as Carona Sahu Shoe company. In 1984, the company headquarters in D N Road (near Fort) was engulfed fire and in one sense the slide began from there. In 1984, the company was acquired by the Khataus after which it got the present name. The company used to manufacture canvas and rubber footwear of all kinds. It had its manufacturing facilities in Mumbai (Jogeshwari), Aurangabad and Ahmedabad. In 1989, the company entered into a technical agreement with Puma AG Rudolf Dassler Sport, Germany, to manufacture sports and special application shoes. It came out with a public issue in June 89 to set up a unit in Aurangabad to manufacture the sports shoes. In 1995, there was a reshuffle in the management because of a split in the Khatau family. In addition to the labour problem,</information>
+
+
+--- MODEL ---
+<answer> Converse </answer>
+
+================================================================================
+

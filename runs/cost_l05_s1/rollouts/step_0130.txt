@@ -1,0 +1,115 @@
+### question: In what city is the university whose Department of Computer Sciences had James L. Fastook located?
+### gold: ['Orono, Maine'] | predicted: 'Portland' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+To answer this question, I need information about the university where the Department of Computer Sciences had James L. Fastook located.
+</think>
+
+<search> university with Department of Computer Sciences, James L. Fastook, city </search>
+
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Fastook Glacier") Fastook Glacier ( ) is a southern tributary to Mulock Glacier about 20 nmi long and 5 nmi wide. It heads on the north side of Longhurst Plateau in the Cook Mountains and flows north between Butcher Ridge and the Finger Ridges. It was named after James L. Fastook of the Department of Computer Sciences and the Institute for Quaternary Studies at the University of Maine, a United States Antarctic Program investigator of ice streams, ice shelves, and ice sheets over a 20-year period beginning about 1978.
+Doc 2(Title: "Daniel A. Keim") Daniel A. Keim is a German computer scientist and full professor (Chair of Information Processing) in the Computer Science department at the University of Konstanz, Germany. He received his Ph.D. in Computer Science from the University of Munich in 1994. He has been assistant professor in the Computer Science department at the University of Munich, and associate professor in the Computer Science department of the Martin Luther University of Halle-Wittenberg. Keim has also worked as a senior researcher at AT&T's Shannon Research Labs, Florham Park, NJ, USA.
+Doc 3(Title: "Valerie Taylor (computer scientist)") Valerie E. Taylor (May 24, 1963- ) is an African American computer science professor at Texas A&M University who works in high performance computing. From 2003 until 2011, she was the Head of the Department of Computer Science and Engineering. She most recently served as the senior associate dean of academic affairs in the College of Engineering and a Regents Professor and the Royce E. Wisenbaker Professor in the Department of Computer Science and Engineering at Texas A&M University.</information>
+
+
+--- MODEL ---
+<answer> Portland </answer>
+
+================================================================================
+
+### question: In what city is the university whose Department of Computer Sciences had James L. Fastook located?
+### gold: ['Orono, Maine'] | predicted: 'Augusta' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+To answer this question, I need to find the city of the university where the Department of Computer Sciences had James L. Fastook located.
+</think>
+
+<search>James L. Fastook, university, Department of Computer Sciences</search>
+
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Fastook Glacier") Fastook Glacier ( ) is a southern tributary to Mulock Glacier about 20 nmi long and 5 nmi wide. It heads on the north side of Longhurst Plateau in the Cook Mountains and flows north between Butcher Ridge and the Finger Ridges. It was named after James L. Fastook of the Department of Computer Sciences and the Institute for Quaternary Studies at the University of Maine, a United States Antarctic Program investigator of ice streams, ice shelves, and ice sheets over a 20-year period beginning about 1978.
+Doc 2(Title: "Daniel A. Keim") Daniel A. Keim is a German computer scientist and full professor (Chair of Information Processing) in the Computer Science department at the University of Konstanz, Germany. He received his Ph.D. in Computer Science from the University of Munich in 1994. He has been assistant professor in the Computer Science department at the University of Munich, and associate professor in the Computer Science department of the Martin Luther University of Halle-Wittenberg. Keim has also worked as a senior researcher at AT&T's Shannon Research Labs, Florham Park, NJ, USA.
+Doc 3(Title: "Valerie Taylor (computer scientist)") Valerie E. Taylor (May 24, 1963- ) is an African American computer science professor at Texas A&M University who works in high performance computing. From 2003 until 2011, she was the Head of the Department of Computer Science and Engineering. She most recently served as the senior associate dean of academic affairs in the College of Engineering and a Regents Professor and the Royce E. Wisenbaker Professor in the Department of Computer Science and Engineering at Texas A&M University.</information>
+
+
+--- MODEL ---
+<answer> Augusta </answer>
+
+================================================================================
+
+### question: In what city is the university whose Department of Computer Sciences had James L. Fastook located?
+### gold: ['Orono, Maine'] | predicted: 'University of Maine' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+To answer this question, I need to find the university where the Department of Computer Sciences had James L. Fastook.
+</think>
+
+<search>James L. Fastook, University, Department of Computer Sciences</search>
+
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Fastook Glacier") Fastook Glacier ( ) is a southern tributary to Mulock Glacier about 20 nmi long and 5 nmi wide. It heads on the north side of Longhurst Plateau in the Cook Mountains and flows north between Butcher Ridge and the Finger Ridges. It was named after James L. Fastook of the Department of Computer Sciences and the Institute for Quaternary Studies at the University of Maine, a United States Antarctic Program investigator of ice streams, ice shelves, and ice sheets over a 20-year period beginning about 1978.
+Doc 2(Title: "Daniel A. Keim") Daniel A. Keim is a German computer scientist and full professor (Chair of Information Processing) in the Computer Science department at the University of Konstanz, Germany. He received his Ph.D. in Computer Science from the University of Munich in 1994. He has been assistant professor in the Computer Science department at the University of Munich, and associate professor in the Computer Science department of the Martin Luther University of Halle-Wittenberg. Keim has also worked as a senior researcher at AT&T's Shannon Research Labs, Florham Park, NJ, USA.
+Doc 3(Title: "Valerie Taylor (computer scientist)") Valerie E. Taylor (May 24, 1963- ) is an African American computer science professor at Texas A&M University who works in high performance computing. From 2003 until 2011, she was the Head of the Department of Computer Science and Engineering. She most recently served as the senior associate dean of academic affairs in the College of Engineering and a Regents Professor and the Royce E. Wisenbaker Professor in the Department of Computer Science and Engineering at Texas A&M University.</information>
+
+
+--- MODEL ---
+<answer> University of Maine </answer>
+
+================================================================================
+
+### question: In what city is the university whose Department of Computer Sciences had James L. Fastook located?
+### gold: ['Orono, Maine'] | predicted: 'Augusta' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+To answer this question, I need information about the university where the Department of Computer Sciences had James L. Fastook located.
+</think>
+
+<search>university where Department of Computer Sciences had James L. Fastook located</search>
+
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Fastook Glacier") Fastook Glacier ( ) is a southern tributary to Mulock Glacier about 20 nmi long and 5 nmi wide. It heads on the north side of Longhurst Plateau in the Cook Mountains and flows north between Butcher Ridge and the Finger Ridges. It was named after James L. Fastook of the Department of Computer Sciences and the Institute for Quaternary Studies at the University of Maine, a United States Antarctic Program investigator of ice streams, ice shelves, and ice sheets over a 20-year period beginning about 1978.
+Doc 2(Title: "Daniel A. Keim") Daniel A. Keim is a German computer scientist and full professor (Chair of Information Processing) in the Computer Science department at the University of Konstanz, Germany. He received his Ph.D. in Computer Science from the University of Munich in 1994. He has been assistant professor in the Computer Science department at the University of Munich, and associate professor in the Computer Science department of the Martin Luther University of Halle-Wittenberg. Keim has also worked as a senior researcher at AT&T's Shannon Research Labs, Florham Park, NJ, USA.
+Doc 3(Title: "Carl Chang (computer scientist)") Carl Kochao Chang () is Professor of Computer Science, Professor of Human Computer Interaction and Director of Software Engineering Laboratory in the Department of Computer Science at Iowa State University where he served as its department chair from 2002-2013. He received a PhD in computer science from Northwestern University. He worked for GTE Automatic Electric and Bell Laboratories before joining the University of Illinois at Chicago in 1984, where he directed the International Center for Software Engineering. He served as Professor and Director for the Institute for Mobile, Pervasive, and Agile Computing Technologies (IMPACT) at Auburn University from 2001–2002, before moving to Iowa State University in July 2002. Chang was the 2004 IEEE Computer Society president. Previously he served as the Editor-in-Chief for IEEE Software (1991–1994) and Editor-in-Chief for IEEE Computer (2007–2010). He spearheaded the Computing Curricula 2001 (CC2001) project jointly sponsored by the IEEE Computer Society, the ACM, and</information>
+
+
+--- MODEL ---
+<answer> Augusta </answer>
+
+================================================================================
+
+### question: In what city is the university whose Department of Computer Sciences had James L. Fastook located?
+### gold: ['Orono, Maine'] | predicted: 'Portland' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+To answer this question, I need information about the location of the university where the Department of Computer Sciences had James L. Fastook located.
+</think>
+
+<search> university whose Department of Computer Sciences had James L. Fastook located </search>
+
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Fastook Glacier") Fastook Glacier ( ) is a southern tributary to Mulock Glacier about 20 nmi long and 5 nmi wide. It heads on the north side of Longhurst Plateau in the Cook Mountains and flows north between Butcher Ridge and the Finger Ridges. It was named after James L. Fastook of the Department of Computer Sciences and the Institute for Quaternary Studies at the University of Maine, a United States Antarctic Program investigator of ice streams, ice shelves, and ice sheets over a 20-year period beginning about 1978.
+Doc 2(Title: "Daniel A. Keim") Daniel A. Keim is a German computer scientist and full professor (Chair of Information Processing) in the Computer Science department at the University of Konstanz, Germany. He received his Ph.D. in Computer Science from the University of Munich in 1994. He has been assistant professor in the Computer Science department at the University of Munich, and associate professor in the Computer Science department of the Martin Luther University of Halle-Wittenberg. Keim has also worked as a senior researcher at AT&T's Shannon Research Labs, Florham Park, NJ, USA.
+Doc 3(Title: "Valerie Taylor (computer scientist)") Valerie E. Taylor (May 24, 1963- ) is an African American computer science professor at Texas A&M University who works in high performance computing. From 2003 until 2011, she was the Head of the Department of Computer Science and Engineering. She most recently served as the senior associate dean of academic affairs in the College of Engineering and a Regents Professor and the Royce E. Wisenbaker Professor in the Department of Computer Science and Engineering at Texas A&M University.</information>
+
+
+--- MODEL ---
+<answer> Portland </answer>
+
+================================================================================
+

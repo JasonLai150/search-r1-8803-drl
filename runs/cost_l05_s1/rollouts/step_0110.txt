@@ -1,0 +1,115 @@
+### question: What is the capital of the district of which Kulmanga is a part?
+### gold: ['Sagnarigu'] | predicted: 'Freetown' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+To answer this question, we need to find the capital of the district that Kulmanga is a part of.
+</think>
+
+<search>capital of the district of Kulmanga</search>
+
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Kulmanga") Kulmanga is a community in Sagnarigu District in the Northern Region of Ghana.
+Doc 2(Title: "Kambia District") Kambia District is a district in the Northern Province of Sierra Leone. Its capital and largest city is the town of Kambia. As of the 2015 census, The District had a population of 343,686. Kambia District borders the Republic of Guinea to the north, Port Loko District to the south and Bombali District to the east. The district provides an important Trade route to or from the Sierra Leonean capital Freetown to the Guinean capital Conakry.
+Doc 3(Title: "Andhra Pradesh Capital Region") Andhra Pradesh Capital Region is the conurbation or metropolitan area surrounding Amaravati, the new capital city of Andhra Pradesh. The entire region is under the jurisdiction of Andhra Pradesh Capital Region Development Authority, and covers an area of 8603 sqkm under 58 mandals, of which 29 are in Krishna district and 29 in Guntur district. The capital region covers 18 mandals fully and 11 mandals partially in Guntur district. In Krishna district, it covers 15 mandals fully and 14 mandals partially under the jurisdiction of APCRDA. The capital city is an Urban Notified Area, and will cover 217.23 km2 , within the Andhra Pradesh Capital Region.</information>
+
+
+--- MODEL ---
+<answer> Freetown </answer>
+
+================================================================================
+
+### question: What is the capital of the district of which Kulmanga is a part?
+### gold: ['Sagnarigu'] | predicted: 'Kambia' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+To answer this question, we need to find the district in which Kulmanga is a part and then determine the capital of that district.
+</think>
+
+<search>Kulmanga district, capital</search>
+
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Kulmanga") Kulmanga is a community in Sagnarigu District in the Northern Region of Ghana.
+Doc 2(Title: "Kambia District") Kambia District is a district in the Northern Province of Sierra Leone. Its capital and largest city is the town of Kambia. As of the 2015 census, The District had a population of 343,686. Kambia District borders the Republic of Guinea to the north, Port Loko District to the south and Bombali District to the east. The district provides an important Trade route to or from the Sierra Leonean capital Freetown to the Guinean capital Conakry.
+Doc 3(Title: "Andhra Pradesh Capital Region") Andhra Pradesh Capital Region is the conurbation or metropolitan area surrounding Amaravati, the new capital city of Andhra Pradesh. The entire region is under the jurisdiction of Andhra Pradesh Capital Region Development Authority, and covers an area of 8603 sqkm under 58 mandals, of which 29 are in Krishna district and 29 in Guntur district. The capital region covers 18 mandals fully and 11 mandals partially in Guntur district. In Krishna district, it covers 15 mandals fully and 14 mandals partially under the jurisdiction of APCRDA. The capital city is an Urban Notified Area, and will cover 217.23 km2 , within the Andhra Pradesh Capital Region.</information>
+
+
+--- MODEL ---
+<answer> Kambia </answer>
+
+================================================================================
+
+### question: What is the capital of the district of which Kulmanga is a part?
+### gold: ['Sagnarigu'] | predicted: 'Freetown' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+To answer this question, we need to find the capital of the district that Kulmanga is part of.
+</think>
+
+<search>capital of the district of Kulmanga</search>
+
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Kulmanga") Kulmanga is a community in Sagnarigu District in the Northern Region of Ghana.
+Doc 2(Title: "Kambia District") Kambia District is a district in the Northern Province of Sierra Leone. Its capital and largest city is the town of Kambia. As of the 2015 census, The District had a population of 343,686. Kambia District borders the Republic of Guinea to the north, Port Loko District to the south and Bombali District to the east. The district provides an important Trade route to or from the Sierra Leonean capital Freetown to the Guinean capital Conakry.
+Doc 3(Title: "Andhra Pradesh Capital Region") Andhra Pradesh Capital Region is the conurbation or metropolitan area surrounding Amaravati, the new capital city of Andhra Pradesh. The entire region is under the jurisdiction of Andhra Pradesh Capital Region Development Authority, and covers an area of 8603 sqkm under 58 mandals, of which 29 are in Krishna district and 29 in Guntur district. The capital region covers 18 mandals fully and 11 mandals partially in Guntur district. In Krishna district, it covers 15 mandals fully and 14 mandals partially under the jurisdiction of APCRDA. The capital city is an Urban Notified Area, and will cover 217.23 km2 , within the Andhra Pradesh Capital Region.</information>
+
+
+--- MODEL ---
+<answer> Freetown </answer>
+
+================================================================================
+
+### question: What is the capital of the district of which Kulmanga is a part?
+### gold: ['Sagnarigu'] | predicted: 'Sagnarigu' | reward: 0.5 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+To answer this question, we need to determine the capital of the district where Kulmanga is a part.
+</think>
+
+<search>capital of the district of which Kulmanga is a part</search>
+
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Kulmanga") Kulmanga is a community in Sagnarigu District in the Northern Region of Ghana.
+Doc 2(Title: "Shughnon District") Shughnon District or Nohiya-i Shughnon (Tajik: Ноҳияи Шуғнон ) is a district in east Tajikistan, in the central-western part of Gorno-Badakhshan Autonomous Region (GBAO). It is bordered by the Panj River and Afghanistan on the west, the Rushan Range and Rushon district on the north, Murghab district on the east and the Shughnon Range and Roshtqal'a district on the south. It corresponds to the valley of the Gunt River. The district capital is Khorugh, which is also the capital of Gorno-Badakhshan province.
+Doc 3(Title: "National Capital District (Papua New Guinea)") The National Capital District of Papua New Guinea is the incorporated area around Port Moresby, which is the capital of Papua New Guinea. Although it is surrounded by Central Province, where Port Moresby is also the capital, it is technically not a part of that province. It covers an area of 240 km² and has a population of 364,125 (2011 census). It is represented by three open MPs and an NCD-wide representative in the National Parliament of Papua New Guinea who acts as Governor of the National Capital District; however, these MPs do not have the same powers as elsewhere in the country due to the role of the National Capital District Commission.</information>
+
+
+--- MODEL ---
+<answer> Sagnarigu </answer>
+
+================================================================================
+
+### question: What is the capital of the district of which Kulmanga is a part?
+### gold: ['Sagnarigu'] | predicted: 'Sagnarigu' | reward: 0.5 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+To answer this question, we need to find information about Kulmanga and its location.
+</think>
+
+<search>capital of the district of which Kulmanga is a part</search>
+
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Kulmanga") Kulmanga is a community in Sagnarigu District in the Northern Region of Ghana.
+Doc 2(Title: "Shughnon District") Shughnon District or Nohiya-i Shughnon (Tajik: Ноҳияи Шуғнон ) is a district in east Tajikistan, in the central-western part of Gorno-Badakhshan Autonomous Region (GBAO). It is bordered by the Panj River and Afghanistan on the west, the Rushan Range and Rushon district on the north, Murghab district on the east and the Shughnon Range and Roshtqal'a district on the south. It corresponds to the valley of the Gunt River. The district capital is Khorugh, which is also the capital of Gorno-Badakhshan province.
+Doc 3(Title: "National Capital District (Papua New Guinea)") The National Capital District of Papua New Guinea is the incorporated area around Port Moresby, which is the capital of Papua New Guinea. Although it is surrounded by Central Province, where Port Moresby is also the capital, it is technically not a part of that province. It covers an area of 240 km² and has a population of 364,125 (2011 census). It is represented by three open MPs and an NCD-wide representative in the National Parliament of Papua New Guinea who acts as Governor of the National Capital District; however, these MPs do not have the same powers as elsewhere in the country due to the role of the National Capital District Commission.</information>
+
+
+--- MODEL ---
+<answer> Sagnarigu </answer>
+
+================================================================================
+
