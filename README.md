@@ -7,7 +7,7 @@ outcome-only RL when and what to search while it reasons.
 This repo is the baseline: GRPO, exact-match reward, retrieved-token loss
 masking. It does not use verl, vLLM or the authors' code.
 
-**Results so far, and what is left to run: [RESULTS.md](RESULTS.md).**
+**Results, and what was not run: [RESULTS.md](RESULTS.md).**
 
 | | Paper | Here |
 | --- | --- | --- |

@@ -1,0 +1,115 @@
+### question: Who operates the airport that Regent Airways is based at?
+### gold: ['Civil Aviation Authority, Bangladesh'] | predicted: 'Habib Group' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+To determine who operates the airport Regent Airways is based at, we need to research Regent Airways' operational details.
+</think>
+
+<search> Regent Airways operational airport </search>
+
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Regent Airways") Regent Airways (Bengali: রিজেন্ট এয়ারওয়েজ ) is a Bangladeshi airline owned by HG Aviation Ltd, a fully owned subsidiary of Habib Group. Regent Airways is based at Hazrat Shahjalal International Airport.
+Doc 2(Title: "Iraqi Airways") Iraqi Airways Company, operating as Iraqi Airways (Arabic: الخطوط الجوية العراقية‎ ‎ "Al-Khuṭūṭ al-Jawwiyyah al-`Irāqiyyah"), is the national carrier of Iraq, headquartered on the grounds of Baghdad International Airport in Baghdad. It is the oldest airline in the Middle East. Iraqi Airways operates domestic and regional service. Its main base is Baghdad International Airport.
+Doc 3(Title: "Shahjalal International Airport") Hazrat Shahjalal International Airport (Bengali: হযরত শাহ্‌জালাল আন্তর্জাতিক বিমানবন্দর "Hôzrôt Shahjalal Antôrjatik Bimanbôndôr") (IATA: DAC, ICAO: VGHS (old: VGZR)) , formerly Zia International Airport, is the largest airport in Bangladesh. Operated and maintained by the Civil Aviation Authority, Bangladesh, it is also used by the Bangladesh Air Force as a part of "BAF Bangabandhu Base". Located in Kurmitola in northern Dhaka, it started operations in 1980, taking over as the country's capital international airport from Tejgaon Airport. The airport is the hub of most of the private airlines in Bangladesh, including Biman Bangladesh Airlines, Regent Airways, Novoair and US-Bangla Airlines. The airport's IATA code – "DAC" is derived from "Dacca", the previously used spelling for "Dhaka".</information>
+
+
+--- MODEL ---
+<answer> Habib Group </answer>
+
+================================================================================
+
+### question: Who operates the airport that Regent Airways is based at?
+### gold: ['Civil Aviation Authority, Bangladesh'] | predicted: 'Habib Group' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+To answer this question, we need to determine which airport Regent Airways operates.
+</think>
+
+<search> Regent Airways airport </search>
+
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Regent Airways") Regent Airways (Bengali: রিজেন্ট এয়ারওয়েজ ) is a Bangladeshi airline owned by HG Aviation Ltd, a fully owned subsidiary of Habib Group. Regent Airways is based at Hazrat Shahjalal International Airport.
+Doc 2(Title: "Iraqi Airways") Iraqi Airways Company, operating as Iraqi Airways (Arabic: الخطوط الجوية العراقية‎ ‎ "Al-Khuṭūṭ al-Jawwiyyah al-`Irāqiyyah"), is the national carrier of Iraq, headquartered on the grounds of Baghdad International Airport in Baghdad. It is the oldest airline in the Middle East. Iraqi Airways operates domestic and regional service. Its main base is Baghdad International Airport.
+Doc 3(Title: "Shahjalal International Airport") Hazrat Shahjalal International Airport (Bengali: হযরত শাহ্‌জালাল আন্তর্জাতিক বিমানবন্দর "Hôzrôt Shahjalal Antôrjatik Bimanbôndôr") (IATA: DAC, ICAO: VGHS (old: VGZR)) , formerly Zia International Airport, is the largest airport in Bangladesh. Operated and maintained by the Civil Aviation Authority, Bangladesh, it is also used by the Bangladesh Air Force as a part of "BAF Bangabandhu Base". Located in Kurmitola in northern Dhaka, it started operations in 1980, taking over as the country's capital international airport from Tejgaon Airport. The airport is the hub of most of the private airlines in Bangladesh, including Biman Bangladesh Airlines, Regent Airways, Novoair and US-Bangla Airlines. The airport's IATA code – "DAC" is derived from "Dacca", the previously used spelling for "Dhaka".</information>
+
+
+--- MODEL ---
+<answer> Habib Group </answer>
+
+================================================================================
+
+### question: Who operates the airport that Regent Airways is based at?
+### gold: ['Civil Aviation Authority, Bangladesh'] | predicted: 'Civil Aviation Authority' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+To find out who operates the airport that Regent Airways is based at, we need to look up the information.
+</think>
+
+<search> airport operated by Regent Airways </search>
+
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Regent Airways") Regent Airways (Bengali: রিজেন্ট এয়ারওয়েজ ) is a Bangladeshi airline owned by HG Aviation Ltd, a fully owned subsidiary of Habib Group. Regent Airways is based at Hazrat Shahjalal International Airport.
+Doc 2(Title: "Iraqi Airways") Iraqi Airways Company, operating as Iraqi Airways (Arabic: الخطوط الجوية العراقية‎ ‎ "Al-Khuṭūṭ al-Jawwiyyah al-`Irāqiyyah"), is the national carrier of Iraq, headquartered on the grounds of Baghdad International Airport in Baghdad. It is the oldest airline in the Middle East. Iraqi Airways operates domestic and regional service. Its main base is Baghdad International Airport.
+Doc 3(Title: "Shahjalal International Airport") Hazrat Shahjalal International Airport (Bengali: হযরত শাহ্‌জালাল আন্তর্জাতিক বিমানবন্দর "Hôzrôt Shahjalal Antôrjatik Bimanbôndôr") (IATA: DAC, ICAO: VGHS (old: VGZR)) , formerly Zia International Airport, is the largest airport in Bangladesh. Operated and maintained by the Civil Aviation Authority, Bangladesh, it is also used by the Bangladesh Air Force as a part of "BAF Bangabandhu Base". Located in Kurmitola in northern Dhaka, it started operations in 1980, taking over as the country's capital international airport from Tejgaon Airport. The airport is the hub of most of the private airlines in Bangladesh, including Biman Bangladesh Airlines, Regent Airways, Novoair and US-Bangla Airlines. The airport's IATA code – "DAC" is derived from "Dacca", the previously used spelling for "Dhaka".</information>
+
+
+--- MODEL ---
+<answer> Civil Aviation Authority </answer>
+
+================================================================================
+
+### question: Who operates the airport that Regent Airways is based at?
+### gold: ['Civil Aviation Authority, Bangladesh'] | predicted: 'Civil Aviation Authority, Bangladesh' | reward: 1.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+To answer this question, we need to determine the airport operated by Regent Airways.
+</think>
+
+<search> Regent Airways airport operator </search>
+
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Regent Airways") Regent Airways (Bengali: রিজেন্ট এয়ারওয়েজ ) is a Bangladeshi airline owned by HG Aviation Ltd, a fully owned subsidiary of Habib Group. Regent Airways is based at Hazrat Shahjalal International Airport.
+Doc 2(Title: "Iraqi Airways") Iraqi Airways Company, operating as Iraqi Airways (Arabic: الخطوط الجوية العراقية‎ ‎ "Al-Khuṭūṭ al-Jawwiyyah al-`Irāqiyyah"), is the national carrier of Iraq, headquartered on the grounds of Baghdad International Airport in Baghdad. It is the oldest airline in the Middle East. Iraqi Airways operates domestic and regional service. Its main base is Baghdad International Airport.
+Doc 3(Title: "Shahjalal International Airport") Hazrat Shahjalal International Airport (Bengali: হযরত শাহ্‌জালাল আন্তর্জাতিক বিমানবন্দর "Hôzrôt Shahjalal Antôrjatik Bimanbôndôr") (IATA: DAC, ICAO: VGHS (old: VGZR)) , formerly Zia International Airport, is the largest airport in Bangladesh. Operated and maintained by the Civil Aviation Authority, Bangladesh, it is also used by the Bangladesh Air Force as a part of "BAF Bangabandhu Base". Located in Kurmitola in northern Dhaka, it started operations in 1980, taking over as the country's capital international airport from Tejgaon Airport. The airport is the hub of most of the private airlines in Bangladesh, including Biman Bangladesh Airlines, Regent Airways, Novoair and US-Bangla Airlines. The airport's IATA code – "DAC" is derived from "Dacca", the previously used spelling for "Dhaka".</information>
+
+
+--- MODEL ---
+<answer> Civil Aviation Authority, Bangladesh </answer>
+
+================================================================================
+
+### question: Who operates the airport that Regent Airways is based at?
+### gold: ['Civil Aviation Authority, Bangladesh'] | predicted: 'Civil Aviation Authority, Bangladesh' | reward: 1.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+To find out who operates the airport where Regent Airways is based, we need to determine the airport and understand the operation of airports.
+</think>
+
+<search> Regent Airways airport operator </search>
+
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Regent Airways") Regent Airways (Bengali: রিজেন্ট এয়ারওয়েজ ) is a Bangladeshi airline owned by HG Aviation Ltd, a fully owned subsidiary of Habib Group. Regent Airways is based at Hazrat Shahjalal International Airport.
+Doc 2(Title: "Iraqi Airways") Iraqi Airways Company, operating as Iraqi Airways (Arabic: الخطوط الجوية العراقية‎ ‎ "Al-Khuṭūṭ al-Jawwiyyah al-`Irāqiyyah"), is the national carrier of Iraq, headquartered on the grounds of Baghdad International Airport in Baghdad. It is the oldest airline in the Middle East. Iraqi Airways operates domestic and regional service. Its main base is Baghdad International Airport.
+Doc 3(Title: "Shahjalal International Airport") Hazrat Shahjalal International Airport (Bengali: হযরত শাহ্‌জালাল আন্তর্জাতিক বিমানবন্দর "Hôzrôt Shahjalal Antôrjatik Bimanbôndôr") (IATA: DAC, ICAO: VGHS (old: VGZR)) , formerly Zia International Airport, is the largest airport in Bangladesh. Operated and maintained by the Civil Aviation Authority, Bangladesh, it is also used by the Bangladesh Air Force as a part of "BAF Bangabandhu Base". Located in Kurmitola in northern Dhaka, it started operations in 1980, taking over as the country's capital international airport from Tejgaon Airport. The airport is the hub of most of the private airlines in Bangladesh, including Biman Bangladesh Airlines, Regent Airways, Novoair and US-Bangla Airlines. The airport's IATA code – "DAC" is derived from "Dacca", the previously used spelling for "Dhaka".</information>
+
+
+--- MODEL ---
+<answer> Civil Aviation Authority, Bangladesh </answer>
+
+================================================================================
+

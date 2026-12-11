@@ -1,0 +1,115 @@
+### question: What is the capital of the district of which Kulmanga is a part?
+### gold: ['Sagnarigu'] | predicted: 'Freetown' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+To find the capital of the district in which Kulmanga is a part, we need to search for information about Kulmanga and determine its location within a district.
+</think>
+
+<search> Kulmanga capital of district </search>
+
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Kulmanga") Kulmanga is a community in Sagnarigu District in the Northern Region of Ghana.
+Doc 2(Title: "Kambia District") Kambia District is a district in the Northern Province of Sierra Leone. Its capital and largest city is the town of Kambia. As of the 2015 census, The District had a population of 343,686. Kambia District borders the Republic of Guinea to the north, Port Loko District to the south and Bombali District to the east. The district provides an important Trade route to or from the Sierra Leonean capital Freetown to the Guinean capital Conakry.
+Doc 3(Title: "Andhra Pradesh Capital Region") Andhra Pradesh Capital Region is the conurbation or metropolitan area surrounding Amaravati, the new capital city of Andhra Pradesh. The entire region is under the jurisdiction of Andhra Pradesh Capital Region Development Authority, and covers an area of 8603 sqkm under 58 mandals, of which 29 are in Krishna district and 29 in Guntur district. The capital region covers 18 mandals fully and 11 mandals partially in Guntur district. In Krishna district, it covers 15 mandals fully and 14 mandals partially under the jurisdiction of APCRDA. The capital city is an Urban Notified Area, and will cover 217.23 km2 , within the Andhra Pradesh Capital Region.</information>
+
+
+--- MODEL ---
+<answer> Freetown </answer>
+
+================================================================================
+
+### question: What is the capital of the district of which Kulmanga is a part?
+### gold: ['Sagnarigu'] | predicted: 'Tamale' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+To find the capital of the district in which Kulmanga is a part, we need to search for information about Kulmanga and its administrative division.
+</think>
+
+<search> Kulmanga capital of the district it is part of </search>
+
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Kulmanga") Kulmanga is a community in Sagnarigu District in the Northern Region of Ghana.
+Doc 2(Title: "Dambai") Dambai is a town that is the capital of Krachi East district, a district in the northern part of the Volta Region of Ghana.
+Doc 3(Title: "Bharatpur district") Bharatpur District is a district of Rajasthan state in western India also known as Jat Kingdom. The town of Bharatpur is the district headquarters. Bharatpur District is a part of National Capital Region (NCR).</information>
+
+
+--- MODEL ---
+<answer> Tamale </answer>
+
+================================================================================
+
+### question: What is the capital of the district of which Kulmanga is a part?
+### gold: ['Sagnarigu'] | predicted: 'Freetown' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+To find the capital of the district where Kulmanga is located, we need to determine the district and then find the capital of that district.
+</think>
+
+<search> district of Kulmanga with capital </search>
+
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Kulmanga") Kulmanga is a community in Sagnarigu District in the Northern Region of Ghana.
+Doc 2(Title: "Kambia District") Kambia District is a district in the Northern Province of Sierra Leone. Its capital and largest city is the town of Kambia. As of the 2015 census, The District had a population of 343,686. Kambia District borders the Republic of Guinea to the north, Port Loko District to the south and Bombali District to the east. The district provides an important Trade route to or from the Sierra Leonean capital Freetown to the Guinean capital Conakry.
+Doc 3(Title: "Andhra Pradesh Capital Region") Andhra Pradesh Capital Region is the conurbation or metropolitan area surrounding Amaravati, the new capital city of Andhra Pradesh. The entire region is under the jurisdiction of Andhra Pradesh Capital Region Development Authority, and covers an area of 8603 sqkm under 58 mandals, of which 29 are in Krishna district and 29 in Guntur district. The capital region covers 18 mandals fully and 11 mandals partially in Guntur district. In Krishna district, it covers 15 mandals fully and 14 mandals partially under the jurisdiction of APCRDA. The capital city is an Urban Notified Area, and will cover 217.23 km2 , within the Andhra Pradesh Capital Region.</information>
+
+
+--- MODEL ---
+<answer> Freetown </answer>
+
+================================================================================
+
+### question: What is the capital of the district of which Kulmanga is a part?
+### gold: ['Sagnarigu'] | predicted: 'Freetown' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+To find the capital of the district of Kulmanga, we need to search for information about Kulmanga and its district.
+</think>
+
+<search> district of Kulmanga including capital </search>
+
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Kulmanga") Kulmanga is a community in Sagnarigu District in the Northern Region of Ghana.
+Doc 2(Title: "Kambia District") Kambia District is a district in the Northern Province of Sierra Leone. Its capital and largest city is the town of Kambia. As of the 2015 census, The District had a population of 343,686. Kambia District borders the Republic of Guinea to the north, Port Loko District to the south and Bombali District to the east. The district provides an important Trade route to or from the Sierra Leonean capital Freetown to the Guinean capital Conakry.
+Doc 3(Title: "Andhra Pradesh Capital Region") Andhra Pradesh Capital Region is the conurbation or metropolitan area surrounding Amaravati, the new capital city of Andhra Pradesh. The entire region is under the jurisdiction of Andhra Pradesh Capital Region Development Authority, and covers an area of 8603 sqkm under 58 mandals, of which 29 are in Krishna district and 29 in Guntur district. The capital region covers 18 mandals fully and 11 mandals partially in Guntur district. In Krishna district, it covers 15 mandals fully and 14 mandals partially under the jurisdiction of APCRDA. The capital city is an Urban Notified Area, and will cover 217.23 km2 , within the Andhra Pradesh Capital Region.</information>
+
+
+--- MODEL ---
+<answer> Freetown </answer>
+
+================================================================================
+
+### question: What is the capital of the district of which Kulmanga is a part?
+### gold: ['Sagnarigu'] | predicted: 'Freetown' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+To find the capital of the district in which Kulmanga is a part, we need to determine the administrative division that Kulmanga belongs to.
+</think>
+
+<search> district of Kulmanga capital </search>
+
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Kulmanga") Kulmanga is a community in Sagnarigu District in the Northern Region of Ghana.
+Doc 2(Title: "Kambia District") Kambia District is a district in the Northern Province of Sierra Leone. Its capital and largest city is the town of Kambia. As of the 2015 census, The District had a population of 343,686. Kambia District borders the Republic of Guinea to the north, Port Loko District to the south and Bombali District to the east. The district provides an important Trade route to or from the Sierra Leonean capital Freetown to the Guinean capital Conakry.
+Doc 3(Title: "Andhra Pradesh Capital Region") Andhra Pradesh Capital Region is the conurbation or metropolitan area surrounding Amaravati, the new capital city of Andhra Pradesh. The entire region is under the jurisdiction of Andhra Pradesh Capital Region Development Authority, and covers an area of 8603 sqkm under 58 mandals, of which 29 are in Krishna district and 29 in Guntur district. The capital region covers 18 mandals fully and 11 mandals partially in Guntur district. In Krishna district, it covers 15 mandals fully and 14 mandals partially under the jurisdiction of APCRDA. The capital city is an Urban Notified Area, and will cover 217.23 km2 , within the Andhra Pradesh Capital Region.</information>
+
+
+--- MODEL ---
+<answer> Freetown </answer>
+
+================================================================================
+

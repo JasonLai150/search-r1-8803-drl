@@ -1,0 +1,115 @@
+### question: Which American shoe company that primarily produces skating shoes and lifestyle brand footwear must a player have won honors from to earn the "consensus" status for the 1942 NCAA Men's Basketball All-Americans team?
+### gold: ['Converse'] | predicted: 'Converse' | reward: 1.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+To find the shoe company that the 1942 NCAA Men's Basketball All-Americans team must have won honors from to earn "consensus" status, we need to search for information about the shoe company and the 1942 NCAA Men's Basketball All-Americans team.
+</think>
+
+<search> American shoe company that primarily produces skating shoes and lifestyle brand footwear for 1942 NCAA Men's Basketball All-Americans team </search>
+
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Converse (shoe company)") Converse is an American shoe company that primarily produces skating shoes and lifestyle brand footwear and apparel. Founded in 1908, Converse is one of America's most iconic footwear companies, and has been a subsidiary of Nike, Inc. since 2003..
+Doc 2(Title: "Wildsmith Shoes") Wildsmith Shoes is a high-end English handmade footwear manufacturer, founded in London in 1847 by husband and wife team, Matthew and Rebecca Wildsmith. They based their business on making and repairing boots for the Household Cavalry. Wildsmith is owned by Savile Row tailoring company, Cad & The Dandy in association with Chay Cooper, previously of English shoe maker Alfred Sargent., producing luxury ready-to-wear men’s footwear.
+Doc 3(Title: "Sneakers") Sneakers (also known as athletic shoes, tennis shoes, gym shoes, runners, takkies, or trainers) are shoes primarily designed for sports or other forms of physical exercise, but which are now also often used for everyday wear. The term generally describes a type of footwear with a flexible sole made of rubber or synthetic material and an upper part made of leather or synthetic materials. Examples of such shoes include athletic footwear such as: basketball shoes, tennis shoes, cross trainers and other shoes worn for specific sports.</information>
+
+
+--- MODEL ---
+<answer> Converse </answer>
+
+================================================================================
+
+### question: Which American shoe company that primarily produces skating shoes and lifestyle brand footwear must a player have won honors from to earn the "consensus" status for the 1942 NCAA Men's Basketball All-Americans team?
+### gold: ['Converse'] | predicted: 'Converse' | reward: 1.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+To answer this question, we need to determine which American shoe company primarily produces skating shoes and lifestyle brand footwear and must a player have won honors from the 1942 NCAA Men's Basketball All-Americans team to earn the "consensus" status.
+</think>
+
+<search> which american shoe company produces skating shoes and lifestyle brand footwear and must a 1942 NCAA Men's Basketball All-Americans team player have won honors from to earn consensus status? </search>
+
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "1942 NCAA Men's Basketball All-Americans") The consensus 1942 College Basketball All-American team, as determined by aggregating the results of four major All-American teams. To earn "consensus" status, a player must win honors from a majority of the following teams: the Helms Athletic Foundation, Converse, Madison Square Garden, and Pic Magazine.
+Doc 2(Title: "Converse (shoe company)") Converse is an American shoe company that primarily produces skating shoes and lifestyle brand footwear and apparel. Founded in 1908, Converse is one of America's most iconic footwear companies, and has been a subsidiary of Nike, Inc. since 2003..
+Doc 3(Title: "Wildsmith Shoes") Wildsmith Shoes is a high-end English handmade footwear manufacturer, founded in London in 1847 by husband and wife team, Matthew and Rebecca Wildsmith. They based their business on making and repairing boots for the Household Cavalry. Wildsmith is owned by Savile Row tailoring company, Cad & The Dandy in association with Chay Cooper, previously of English shoe maker Alfred Sargent., producing luxury ready-to-wear men’s footwear.</information>
+
+
+--- MODEL ---
+<answer> Converse </answer>
+
+================================================================================
+
+### question: Which American shoe company that primarily produces skating shoes and lifestyle brand footwear must a player have won honors from to earn the "consensus" status for the 1942 NCAA Men's Basketball All-Americans team?
+### gold: ['Converse'] | predicted: 'Converse' | reward: 1.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+To answer this question, we need to identify the American shoe company that primarily produces skating shoes and lifestyle brand footwear and was one of the players who won honors from to earn the "consensus" status for the 1942 NCAA Men's Basketball All-Americans team.
+</think>
+
+<search> American shoe company producing skating shoes and lifestyle brand footwear that earned consensus status for 1942 NCAA Men's Basketball All-Americans team </search>
+
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Converse (shoe company)") Converse is an American shoe company that primarily produces skating shoes and lifestyle brand footwear and apparel. Founded in 1908, Converse is one of America's most iconic footwear companies, and has been a subsidiary of Nike, Inc. since 2003..
+Doc 2(Title: "1942 NCAA Men's Basketball All-Americans") The consensus 1942 College Basketball All-American team, as determined by aggregating the results of four major All-American teams. To earn "consensus" status, a player must win honors from a majority of the following teams: the Helms Athletic Foundation, Converse, Madison Square Garden, and Pic Magazine.
+Doc 3(Title: "Wildsmith Shoes") Wildsmith Shoes is a high-end English handmade footwear manufacturer, founded in London in 1847 by husband and wife team, Matthew and Rebecca Wildsmith. They based their business on making and repairing boots for the Household Cavalry. Wildsmith is owned by Savile Row tailoring company, Cad & The Dandy in association with Chay Cooper, previously of English shoe maker Alfred Sargent., producing luxury ready-to-wear men’s footwear.</information>
+
+
+--- MODEL ---
+<answer> Converse </answer>
+
+================================================================================
+
+### question: Which American shoe company that primarily produces skating shoes and lifestyle brand footwear must a player have won honors from to earn the "consensus" status for the 1942 NCAA Men's Basketball All-Americans team?
+### gold: ['Converse'] | predicted: 'Converse' | reward: 1.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+To find the answer, we need to determine which American shoe company primarily produces skating shoes and lifestyle brand footwear and has a connection to 1942 NCAA Men's Basketball All-Americans team consensus status.
+</think>
+
+<search> American shoe company that primarily produces skating shoes and lifestyle brand footwear with 1942 NCAA Men's Basketball All-Americans team consensus status </search>
+
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Converse (shoe company)") Converse is an American shoe company that primarily produces skating shoes and lifestyle brand footwear and apparel. Founded in 1908, Converse is one of America's most iconic footwear companies, and has been a subsidiary of Nike, Inc. since 2003..
+Doc 2(Title: "1942 NCAA Men's Basketball All-Americans") The consensus 1942 College Basketball All-American team, as determined by aggregating the results of four major All-American teams. To earn "consensus" status, a player must win honors from a majority of the following teams: the Helms Athletic Foundation, Converse, Madison Square Garden, and Pic Magazine.
+Doc 3(Title: "Wildsmith Shoes") Wildsmith Shoes is a high-end English handmade footwear manufacturer, founded in London in 1847 by husband and wife team, Matthew and Rebecca Wildsmith. They based their business on making and repairing boots for the Household Cavalry. Wildsmith is owned by Savile Row tailoring company, Cad & The Dandy in association with Chay Cooper, previously of English shoe maker Alfred Sargent., producing luxury ready-to-wear men’s footwear.</information>
+
+
+--- MODEL ---
+<answer> Converse </answer>
+
+================================================================================
+
+### question: Which American shoe company that primarily produces skating shoes and lifestyle brand footwear must a player have won honors from to earn the "consensus" status for the 1942 NCAA Men's Basketball All-Americans team?
+### gold: ['Converse'] | predicted: 'Converse' | reward: 1.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+To find out which American shoe company must a player have won honors from to earn the "consensus" status for the 1942 NCAA Men's Basketball All-Americans team, we need to conduct a search for information on that specific topic.
+</think>
+
+<search> American shoe company that primarily produces skating shoes and lifestyle brand footwear must a player have won honors from to earn the "consensus" status for the 1942 NCAA Men's Basketball All-Americans team </search>
+
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Converse (shoe company)") Converse is an American shoe company that primarily produces skating shoes and lifestyle brand footwear and apparel. Founded in 1908, Converse is one of America's most iconic footwear companies, and has been a subsidiary of Nike, Inc. since 2003..
+Doc 2(Title: "1942 NCAA Men's Basketball All-Americans") The consensus 1942 College Basketball All-American team, as determined by aggregating the results of four major All-American teams. To earn "consensus" status, a player must win honors from a majority of the following teams: the Helms Athletic Foundation, Converse, Madison Square Garden, and Pic Magazine.
+Doc 3(Title: "Wildsmith Shoes") Wildsmith Shoes is a high-end English handmade footwear manufacturer, founded in London in 1847 by husband and wife team, Matthew and Rebecca Wildsmith. They based their business on making and repairing boots for the Household Cavalry. Wildsmith is owned by Savile Row tailoring company, Cad & The Dandy in association with Chay Cooper, previously of English shoe maker Alfred Sargent., producing luxury ready-to-wear men’s footwear.</information>
+
+
+--- MODEL ---
+<answer> Converse </answer>
+
+================================================================================
+

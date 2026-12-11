@@ -1,0 +1,122 @@
+### question: The organization that was trying to make Ireland socialist lost members who disagreed with them to form what movement?
+### gold: ['Republican Sinn Féin'] | predicted: 'Movement of Socialists' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+To answer this question, we need to identify which organization in Ireland was trying to make the country socialist and lost members who disagreed with them.
+
+<search> lost members of socialist Ireland </search>
+
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Socialist Party of Northern Ireland") The Socialist Party of Northern Ireland, sometimes known as the Northern Ireland Socialist Party, was a small socialist group based in Northern Ireland in the 1930s.
+Doc 2(Title: "Movement of Socialists") The Movement of Socialists (Serbian: Покрет социјалиста , "Pokret socijalista", PS) is a socialist political party in Serbia. Founded in 2008, it is currently led by Aleksandar Vulin, a former member of Yugoslav Left. It is a part of the governing coalition with the Serbian Progressive Party (SNS). It is formed by former members of the Socialist Party of Serbia because they disagreed with the pro-EU policy of the party. However, It was a member of the pro-EU SNS-led coalitions in the 2012 parliamentary election (as part of Let's Get Serbia Moving alliance) and in the 2014 parliamentary election.
+Doc 3(Title: "Rick Kuhn") Rick Kuhn (born 18 September 1955) is an Australian Marxian economist, political analyst and reader at the Australian National University in Canberra. He is best known for his biographical study on Henryk Grossman, for which he won the Deutscher Memorial Prize in 2007. Chris Harman of the British Socialist Workers Party and editor of "International Socialism" described the biography as "a valuable addition to our theoretical armour." Kuhn is of Jewish origin and is a member of "Jews Against Oppression and Occupation". He was the convenor of ACTNOW, the umbrella anti-war organisation in Canberra, formed in response to the wars on Afghanistan and Iraq. He is also a long-term member of the Trotskyist organisation Socialist Alternative and was a founding editor of the online journal "Marxist Interventions". Kuhn has published articles in "Socialist Alternative", "International Socialist Review", "Socialist Worker", "New Matilda", "Monthly Review", "CounterPunch", "ZNet", "The Canberra Times" and various</information>
+
+
+--- MODEL ---
+<answer>Movement of Socialists</answer>
+
+================================================================================
+
+### question: The organization that was trying to make Ireland socialist lost members who disagreed with them to form what movement?
+### gold: ['Republican Sinn Féin'] | predicted: 'Movement of Socialists' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+To answer this question, we need to understand the context of the socialist movement in Ireland and a breakaway group that split due to disagreements.
+</think>
+
+<search> socialist movement in Ireland </search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Socialist Party of Northern Ireland") The Socialist Party of Northern Ireland, sometimes known as the Northern Ireland Socialist Party, was a small socialist group based in Northern Ireland in the 1930s.
+Doc 2(Title: "Movement of Socialists") The Movement of Socialists (Serbian: Покрет социјалиста , "Pokret socijalista", PS) is a socialist political party in Serbia. Founded in 2008, it is currently led by Aleksandar Vulin, a former member of Yugoslav Left. It is a part of the governing coalition with the Serbian Progressive Party (SNS). It is formed by former members of the Socialist Party of Serbia because they disagreed with the pro-EU policy of the party. However, It was a member of the pro-EU SNS-led coalitions in the 2012 parliamentary election (as part of Let's Get Serbia Moving alliance) and in the 2014 parliamentary election.
+Doc 3(Title: "Unified Socialist League") The Unified Socialist League (Japanese: "Toitsu shakaishugi domei" , abbreviated Toshado) was a pro-Soviet communist organization in Japan, founded on May 3, 1962. The Unified Socialist League was led by Kasuga Shojiro, formerly a leading figure in the Japanese Communist Party. Makoto Omori was the general secretary of the organization. The organization emerged from a split from the Preparatory Communission for a Socialist Reform Movement (a.k.a. the 'Socialist Renovation' group). The membership of the Unified Socialist League (numbering around 600) was dominated by students, and the organization had a student wing called the Socialist Student Front.</information>
+
+
+--- MODEL ---
+<answer>Movement of Socialists </answer>
+
+================================================================================
+
+### question: The organization that was trying to make Ireland socialist lost members who disagreed with them to form what movement?
+### gold: ['Republican Sinn Féin'] | predicted: 'Republican Sinn Féin' | reward: 1.0 | searches: 2 | type: bridge | stop: answer
+--- MODEL ---
+In the 1920s, members of Sinn Féin, a pro-independence political party, were dissatisfied with the government's socialist policies and formed which movement? <search> Sinn Fein political movement </search>
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "History of Sinn Féin") Sinn Féin (""We Ourselves"", often mistranslated as "Ourselves Alone") is the name of an Irish political party founded in 1905 by Arthur Griffith. It subsequently became a focus for various forms of Irish nationalism, especially Irish republicanism. Its splits during the Irish Civil War in 1922 and again at the beginning of the Troubles in 1969 had dramatic effects on politics in Ireland. Sinn Féin today is a republican, left-wing and secular party.
+Doc 2(Title: "Armalite and ballot box strategy") The Armalite and ballot box strategy was a strategy pursued by the Irish republican movement in the 1980s and early 1990s in which elections in Northern Ireland and the Republic of Ireland were contested by Sinn Féin, while the IRA continued to pursue an armed struggle against the British Army, the Royal Ulster Constabulary, and loyalist paramilitary groups. This strategy was a matter of some controversy within republicanism; some IRA members and supporters who disagreed with the strategy left to form Republican Sinn Féin in 1986.
+Doc 3(Title: "Mick Murphy (Sinn Féin politician)") Michael Murphy (born 6 February 1942) is an Irish nationalist politician in Northern Ireland. Active in Irish republicanism after getting involved with the Northern Ireland Civil Rights Association of the 1960s, he worked as a publican. In 1996 he was elected as a member of the Northern Ireland Forum for Sinn Féin in South Down. Murphy was the unsuccessful Sinn Féin candidate for South Down in the 1997 election to the United Kingdom Parliament; a few months later he was elected to Newry and Mourne District Council.</information>
+
+
+--- MODEL ---
+In 1920, the republican Irish Citizen Army, with the help of other socialists such as Arthur Griffith and William Thomas (of the Labour Party) implemented armalite and ballot box strategy aiming to abolish the British Empire, but lost
+in the following election. <search> Armalite ballot box</search>
+
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Armalite and ballot box strategy") The Armalite and ballot box strategy was a strategy pursued by the Irish republican movement in the 1980s and early 1990s in which elections in Northern Ireland and the Republic of Ireland were contested by Sinn Féin, while the IRA continued to pursue an armed struggle against the British Army, the Royal Ulster Constabulary, and loyalist paramilitary groups. This strategy was a matter of some controversy within republicanism; some IRA members and supporters who disagreed with the strategy left to form Republican Sinn Féin in 1986.
+Doc 2(Title: "Buys Ballot's law") In meteorology, Buys Ballot's law (] ) may be expressed as follows: In the Northern Hemisphere, if a person stands with his back to the wind, the atmospheric pressure is low to the left, high to the right. This is because wind travels counterclockwise around low pressure zones in the Northern Hemisphere. It is approximately true in the higher latitudes of the Northern Hemisphere, and is reversed in the Southern Hemisphere, but the angle between the pressure gradient force and wind is not a right angle in low latitudes.
+Doc 3(Title: "Write-in candidate") A write-in candidate is a candidate in an election whose name does not appear on the ballot, but for whom voters may vote nonetheless by writing in the person's name. The system is almost totally confined to elections in the United States. Some U.S. states and local jurisdictions allow a voter to affix a sticker, with the write-in candidate's name, to the ballot in lieu of actually writing in the candidate's name. Write-in candidacies are sometimes a result of a candidate being legally or procedurally ineligible to run under his or her own name or party; write-in candidacies may be permitted where term limits bar an incumbent candidate from being officially nominated for, or being listed on the ballot for, re-election. In some cases, write-in campaigns have been organized to support a candidate who is not personally involved in running; this may be a form of draft campaign.</information>
+
+
+--- MODEL ---
+In 1920, the republican Irish Citizen Army (a people's democratic military organization) with the help of other socialists such as Arthur Griffith (a socialist writer and the former president of Sinn Féin) and William Thomas (of the Labour Party) implemented a people's democratic military strategy to overthrow the British colonial rule. But this goal was completely lost in the following elections, and the republican supporters lost their social movement and slogan in the next stage.
+
+<answer> Republican Sinn Féin </answer>
+
+================================================================================
+
+### question: The organization that was trying to make Ireland socialist lost members who disagreed with them to form what movement?
+### gold: ['Republican Sinn Féin'] | predicted: 'Northern Ireland Socialist Party' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+To answer this question, we need to understand the context described. The question is asking about an organization trying to make Ireland socialist that ended up losing members to form another movement.
+</think>
+
+<search> socialist parties history </search>
+
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Socialist Party of Connecticut") The Socialist Party of Connecticut (SPCT) is a socialist political party in the U.S. state of Connecticut. Founded as an affiliate of the Socialist Party of America, the party split with the SPA in 1936 and joined the Social Democratic Federation. In 1957, the Social Democratic Federation reunified with the Socialist Party of America. In 1973, the SPA voted to reform and rename itself Social Democrats, USA, which sought to reform the Democratic Party. The current Socialist Party of Connecticut is the state chapter of the Socialist Party USA.
+Doc 2(Title: "Socialist Party of Northern Ireland") The Socialist Party of Northern Ireland, sometimes known as the Northern Ireland Socialist Party, was a small socialist group based in Northern Ireland in the 1930s.
+Doc 3(Title: "Socialist Party of Transylvania") The Socialist Party of Transylvania was a political party in Romania, active primarily in Transylvania. Born out of the ethnic Romanian section of the Social Democratic Party of Hungary (MSZDP), it gradually attracted other socialist and social-democratic groups active in the Transleithanian lands of Austro-Hungary incorporated into the Kingdom of Romania after World War I. Although initially it claimed, under the title Social Democratic Party of Transylvania and Banat, the adherence of the MSZDP party sections in Banat, the latter, while maintaining close links with the Transylvania party, constituted themselves as a distinct political organization. The party also actively sought the cooperation of the socialist parties active in other regions of Romania, working towards a unified political party of the working class. Such plans were however soon thwarted by repression from the part of the Romanian authorities, as well as disagreements both inside the party and among the different socialist</information>
+
+
+--- MODEL ---
+<answer> Northern Ireland Socialist Party </answer>
+
+================================================================================
+
+### question: The organization that was trying to make Ireland socialist lost members who disagreed with them to form what movement?
+### gold: ['Republican Sinn Féin'] | predicted: 'Unified Socialist League' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+I need to identify an organization trying to make Ireland socialist that lost members to form a movement with a different ideology. This may involve thinking about Irish history since the 19th century.
+</think>
+
+<search> socialist ireland organizations </search>
+
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Socialist Party of Northern Ireland") The Socialist Party of Northern Ireland, sometimes known as the Northern Ireland Socialist Party, was a small socialist group based in Northern Ireland in the 1930s.
+Doc 2(Title: "Unified Socialist League") The Unified Socialist League (Japanese: "Toitsu shakaishugi domei" , abbreviated Toshado) was a pro-Soviet communist organization in Japan, founded on May 3, 1962. The Unified Socialist League was led by Kasuga Shojiro, formerly a leading figure in the Japanese Communist Party. Makoto Omori was the general secretary of the organization. The organization emerged from a split from the Preparatory Communission for a Socialist Reform Movement (a.k.a. the 'Socialist Renovation' group). The membership of the Unified Socialist League (numbering around 600) was dominated by students, and the organization had a student wing called the Socialist Student Front.
+Doc 3(Title: "Socialist ideology of the Kuomintang") The former socialist ideology of the Kuomintang is a unique form of socialism and socialist thought developed in China during the Republican era. The Tongmenghui revolutionary organization led by Dr. Sun Yatsen was the first to promote socialist ideology in China.</information>
+
+
+--- MODEL ---
+<answer>Unified Socialist League</answer>
+
+================================================================================
+

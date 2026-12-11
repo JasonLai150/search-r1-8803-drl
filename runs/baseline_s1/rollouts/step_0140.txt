@@ -1,0 +1,101 @@
+### question: The solo artist of what made an album containing her own rendition of popular European classical songs, such as a Brazilian bossa nova jazz song that wasa worldwide hit in the mid-1960s and won a Grammy for Record of the Year in 1965?
+### gold: ['Hello!'] | predicted: 'Sylvia Telles' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+<search> solo artist of album containing her own rendition of popular European classical songs, such as a Brazilian bossa nova jazz song that was a worldwide hit in the mid-1960s and won a Grammy for Record of the Year in 1965 </search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "The Girl from Ipanema") "Garota de Ipanema" ("The Girl from Ipanema") is a Brazilian bossa nova jazz song. It was a worldwide hit in the mid-1960s and won a Grammy for Record of the Year in 1965. It was written in 1962, with music by Antônio Carlos Jobim and Portuguese lyrics by Vinicius de Moraes. English lyrics were written later by Norman Gimbel.
+Doc 2(Title: "Sylvia Telles") Sylvia Telles (August 27, 1934 – December 17, 1966) was a Brazilian jazz samba and bossa nova singer of the 1950s and 1960s. Perhaps one of the most highly spoken of singers of the time, Telles preceded the advent of bossa nova, and then began covering songs by such influential composers as Antonio Carlos Jobim, and worked with others such as Luiz Bonfá. She also did several tribute albums to Antonio Carlos Jobim. One of the most famous classic bossa nova songs was written for her by Jobim, its namesake her nickname - "Dindi".
+Doc 3(Title: "Bossa nova") Bossa nova is a genre of Brazilian music, which developed and was popularized in the 1950s and 1960s and is today one of the best-known Brazilian music genres abroad. The phrase "bossa nova" means literally "new trend" (] ). A lyrical fusion of samba and jazz, bossa nova acquired a large following in the 1960s, initially among young musicians and college students.</information>
+
+
+--- MODEL ---
+</think>
+
+<answer> Sylvia Telles </answer>
+
+================================================================================
+
+### question: The solo artist of what made an album containing her own rendition of popular European classical songs, such as a Brazilian bossa nova jazz song that wasa worldwide hit in the mid-1960s and won a Grammy for Record of the Year in 1965?
+### gold: ['Hello!'] | predicted: 'Sylvia Telles' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+<search> solo artist of album containing her own rendition of popular European classical songs, such as a Brazilian bossa nova jazz song that was worldwide hit in the mid-1960s and won a Grammy for Record of the Year in 1965 </search>
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "The Girl from Ipanema") "Garota de Ipanema" ("The Girl from Ipanema") is a Brazilian bossa nova jazz song. It was a worldwide hit in the mid-1960s and won a Grammy for Record of the Year in 1965. It was written in 1962, with music by Antônio Carlos Jobim and Portuguese lyrics by Vinicius de Moraes. English lyrics were written later by Norman Gimbel.
+Doc 2(Title: "Sylvia Telles") Sylvia Telles (August 27, 1934 – December 17, 1966) was a Brazilian jazz samba and bossa nova singer of the 1950s and 1960s. Perhaps one of the most highly spoken of singers of the time, Telles preceded the advent of bossa nova, and then began covering songs by such influential composers as Antonio Carlos Jobim, and worked with others such as Luiz Bonfá. She also did several tribute albums to Antonio Carlos Jobim. One of the most famous classic bossa nova songs was written for her by Jobim, its namesake her nickname - "Dindi".
+Doc 3(Title: "Bossa nova") Bossa nova is a genre of Brazilian music, which developed and was popularized in the 1950s and 1960s and is today one of the best-known Brazilian music genres abroad. The phrase "bossa nova" means literally "new trend" (] ). A lyrical fusion of samba and jazz, bossa nova acquired a large following in the 1960s, initially among young musicians and college students.</information>
+
+
+--- MODEL ---
+</think>
+
+<answer> Sylvia Telles </answer>
+
+================================================================================
+
+### question: The solo artist of what made an album containing her own rendition of popular European classical songs, such as a Brazilian bossa nova jazz song that wasa worldwide hit in the mid-1960s and won a Grammy for Record of the Year in 1965?
+### gold: ['Hello!'] | predicted: 'Sylvia Telles' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+<search> solo artist of album containing her own rendition of popular European classical songs, Brazilian bossa nova jazz song that was a worldwide hit in mid-1960s and won a Grammy for Record of the Year in 1965 </search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "The Girl from Ipanema") "Garota de Ipanema" ("The Girl from Ipanema") is a Brazilian bossa nova jazz song. It was a worldwide hit in the mid-1960s and won a Grammy for Record of the Year in 1965. It was written in 1962, with music by Antônio Carlos Jobim and Portuguese lyrics by Vinicius de Moraes. English lyrics were written later by Norman Gimbel.
+Doc 2(Title: "Sylvia Telles") Sylvia Telles (August 27, 1934 – December 17, 1966) was a Brazilian jazz samba and bossa nova singer of the 1950s and 1960s. Perhaps one of the most highly spoken of singers of the time, Telles preceded the advent of bossa nova, and then began covering songs by such influential composers as Antonio Carlos Jobim, and worked with others such as Luiz Bonfá. She also did several tribute albums to Antonio Carlos Jobim. One of the most famous classic bossa nova songs was written for her by Jobim, its namesake her nickname - "Dindi".
+Doc 3(Title: "Bossa nova") Bossa nova is a genre of Brazilian music, which developed and was popularized in the 1950s and 1960s and is today one of the best-known Brazilian music genres abroad. The phrase "bossa nova" means literally "new trend" (] ). A lyrical fusion of samba and jazz, bossa nova acquired a large following in the 1960s, initially among young musicians and college students.</information>
+
+
+--- MODEL ---
+<answer> Sylvia Telles </answer>
+
+================================================================================
+
+### question: The solo artist of what made an album containing her own rendition of popular European classical songs, such as a Brazilian bossa nova jazz song that wasa worldwide hit in the mid-1960s and won a Grammy for Record of the Year in 1965?
+### gold: ['Hello!'] | predicted: 'Kaori Iida' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+<search> solo artist of album containing her own rendition of popular European classical songs, a Brazilian bossa nova jazz song that won a Grammy in 1965 </search>
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Osavurio: Ai wa Matte Kurenai") Osavurio: Ai wa Matte Kurenai (オサヴリオ ～愛は待ってくれない～ ) is Kaori Iida's first album as a solo artist of Hello! Project and her first album covering songs in European languages. It contains her own rendition of popular European classical songs, such as "La Vie en Rose" and "Garota de Ipanema." It was released on April 23, 2003, when she was still a member of the idol group, Morning Musume.
+Doc 2(Title: "Sylvia Telles") Sylvia Telles (August 27, 1934 – December 17, 1966) was a Brazilian jazz samba and bossa nova singer of the 1950s and 1960s. Perhaps one of the most highly spoken of singers of the time, Telles preceded the advent of bossa nova, and then began covering songs by such influential composers as Antonio Carlos Jobim, and worked with others such as Luiz Bonfá. She also did several tribute albums to Antonio Carlos Jobim. One of the most famous classic bossa nova songs was written for her by Jobim, its namesake her nickname - "Dindi".
+Doc 3(Title: "The Girl from Ipanema") "Garota de Ipanema" ("The Girl from Ipanema") is a Brazilian bossa nova jazz song. It was a worldwide hit in the mid-1960s and won a Grammy for Record of the Year in 1965. It was written in 1962, with music by Antônio Carlos Jobim and Portuguese lyrics by Vinicius de Moraes. English lyrics were written later by Norman Gimbel.</information>
+
+
+--- MODEL ---
+</think>
+
+<answer> Kaori Iida </answer>
+
+================================================================================
+
+### question: The solo artist of what made an album containing her own rendition of popular European classical songs, such as a Brazilian bossa nova jazz song that wasa worldwide hit in the mid-1960s and won a Grammy for Record of the Year in 1965?
+### gold: ['Hello!'] | predicted: 'Sylvia Telles' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+<search>The solo artist of an album containing her own rendition of popular European classical songs, such as a Brazilian bossa nova jazz song that was a worldwide hit in the mid-1960s and won a Grammy for Record of the Year in 1965</search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "The Girl from Ipanema") "Garota de Ipanema" ("The Girl from Ipanema") is a Brazilian bossa nova jazz song. It was a worldwide hit in the mid-1960s and won a Grammy for Record of the Year in 1965. It was written in 1962, with music by Antônio Carlos Jobim and Portuguese lyrics by Vinicius de Moraes. English lyrics were written later by Norman Gimbel.
+Doc 2(Title: "Sylvia Telles") Sylvia Telles (August 27, 1934 – December 17, 1966) was a Brazilian jazz samba and bossa nova singer of the 1950s and 1960s. Perhaps one of the most highly spoken of singers of the time, Telles preceded the advent of bossa nova, and then began covering songs by such influential composers as Antonio Carlos Jobim, and worked with others such as Luiz Bonfá. She also did several tribute albums to Antonio Carlos Jobim. One of the most famous classic bossa nova songs was written for her by Jobim, its namesake her nickname - "Dindi".
+Doc 3(Title: "Bossa nova") Bossa nova is a genre of Brazilian music, which developed and was popularized in the 1950s and 1960s and is today one of the best-known Brazilian music genres abroad. The phrase "bossa nova" means literally "new trend" (] ). A lyrical fusion of samba and jazz, bossa nova acquired a large following in the 1960s, initially among young musicians and college students.</information>
+
+
+--- MODEL ---
+</think>
+
+<answer> Sylvia Telles </answer>
+
+================================================================================
+

@@ -1,0 +1,123 @@
+### question: What was the population in 2010 of the county in which the Georgia Bureau of Investigation is headquartered?
+### gold: ['691,893'] | predicted: '26,600' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+To answer this question, we need to determine the county in which the Georgia Bureau of Investigation (GBI) is headquartered and then find the population of that county in 2010.
+</think>
+
+<search> Georgia Bureau of Investigation location and population in 2010 </search>
+
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Georgia Bureau of Investigation") The Georgia Bureau of Investigation (GBI) is the U.S. state of Georgia's state bureau of investigation. It is an independent, statewide agency that provides assistance to Georgia's criminal justice system in the areas of criminal investigations, forensic laboratory services and computerized criminal justice information. Its headquarters is located in unincorporated DeKalb County, near Decatur and in Greater Atlanta.
+Doc 2(Title: "Duluth, Georgia") Duluth is a city in Gwinnett County, Georgia, United States. It is a suburb of Atlanta. As of the 2010 census, Duluth had a population of 26,600, and the U.S. Census Bureau estimated the population to be 29,331 as of 2016.
+Doc 3(Title: "Vernon Keenan") Vernon M. Keenan is the director of the Georgia Bureau of Investigation (GBI), that state's primary investigation and law enforcement agency.</information>
+
+
+--- MODEL ---
+<answer>26,600</answer>
+
+================================================================================
+
+### question: What was the population in 2010 of the county in which the Georgia Bureau of Investigation is headquartered?
+### gold: ['691,893'] | predicted: '691,893' | reward: 1.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+To answer this question, we need information about the population of the county in which the Georgia Bureau of Investigation (GBI) is headquartered in 2010.
+</think>
+
+<search> population of Georgia county </search>
+
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "DeKalb County, Georgia") DeKalb County ( ) is a county in the U.S. state of Georgia. As of the 2010 census, the population was 691,893, making it Georgia's fourth-most populous county. Its county seat is Decatur.
+Doc 2(Title: "Gwinnett County, Georgia") Gwinnett County is a county in the north central portion of the U.S. state of Georgia. As of 2016, the population is estimated to be 907,135, making it the second-most populous county in Georgia. Its county seat is Lawrenceville. The county is named for Button Gwinnett, one of the signers of the Declaration of Independence.
+Doc 3(Title: "Mitchell County, Georgia") Mitchell County is a county in the U.S. state of Georgia. As of the 2010 census, the population was 23,498. The county seat is Camilla. Mitchell County was created on December 21, 1857. It was named for David Brydie Mitchell, 27th Governor of Georgia.</information>
+
+
+--- MODEL ---
+<answer>691,893</answer>
+
+================================================================================
+
+### question: What was the population in 2010 of the county in which the Georgia Bureau of Investigation is headquartered?
+### gold: ['691,893'] | predicted: '26,600' | reward: 0.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+To answer this question, we need to determine the county in which the Georgia Bureau of Investigation (GBI) is headquartered and find its 2010 population.
+</think>
+
+<search> population of Georgia Bureau of Investigation headquarters county 2010 </search>
+
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Georgia Bureau of Investigation") The Georgia Bureau of Investigation (GBI) is the U.S. state of Georgia's state bureau of investigation. It is an independent, statewide agency that provides assistance to Georgia's criminal justice system in the areas of criminal investigations, forensic laboratory services and computerized criminal justice information. Its headquarters is located in unincorporated DeKalb County, near Decatur and in Greater Atlanta.
+Doc 2(Title: "Duluth, Georgia") Duluth is a city in Gwinnett County, Georgia, United States. It is a suburb of Atlanta. As of the 2010 census, Duluth had a population of 26,600, and the U.S. Census Bureau estimated the population to be 29,331 as of 2016.
+Doc 3(Title: "DeKalb County, Georgia") DeKalb County ( ) is a county in the U.S. state of Georgia. As of the 2010 census, the population was 691,893, making it Georgia's fourth-most populous county. Its county seat is Decatur.</information>
+
+
+--- MODEL ---
+<answer>26,600</answer>
+
+================================================================================
+
+### question: What was the population in 2010 of the county in which the Georgia Bureau of Investigation is headquartered?
+### gold: ['691,893'] | predicted: '691,893' | reward: 1.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+To determine the population in 2010 of the county in which the Georgia Bureau of Investigation is headquartered, we need to identify the correct county and the year 2010.
+</think>
+
+<search> population of Henrico County in 2010 </search>
+
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Virginia State Route 150") State Route 150 (SR 150) is a state highway in the U.S. state of Virginia. Known as Chippenham Parkway, the state highway runs 15.19 mi from Interstate 95 (I-95) and SR 895 in Bensley north to Parham Road and River Road near Tuckahoe in Henrico County. SR 150 is a four- to six-lane circumferential highway that connects the Chesterfield County suburbs of Richmond with western Henrico County and, via SR 895, eastern Henrico County and Richmond International Airport. The highway is a freeway except for a short stretch east of SR 147 in Richmond. SR 150 has junctions with all of the radial highways south of the James River, including I-95, U.S. Route 1, US 301, US 360, US 60, and SR 76.
+Doc 2(Title: "DeKalb County, Georgia") DeKalb County ( ) is a county in the U.S. state of Georgia. As of the 2010 census, the population was 691,893, making it Georgia's fourth-most populous county. Its county seat is Decatur.
+Doc 3(Title: "Van Tassell, Wyoming") Van Tassell is a town in Niobrara County, Wyoming, United States. The population was 15 at the 2010 census. It is the least populous town in the least populous county of the least populous state in the U.S.</information>
+
+
+--- MODEL ---
+<answer> 691,893 </answer>
+
+================================================================================
+
+### question: What was the population in 2010 of the county in which the Georgia Bureau of Investigation is headquartered?
+### gold: ['691,893'] | predicted: '691,893' | reward: 1.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+To answer the question, let's break it down step by step:
+
+<think>
+
+The question is asking about the population of a county in which the Georgia Bureau of Investigation is headquartered in 2010.
+
+First, I need to identify the county where the Georgia Bureau of Investigation is headquartered.
+
+The Georgia Bureau of Investigation has its headquarters in metro Atlanta. Atlanta is the county seat of Fulton County, which is in the northern part of the state.
+
+However, the question does not provide the population of Fulton County in 2010. So, I need to search for this information.
+
+<search> population of Fulton County in 2010 </search>
+
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Atlanta") Atlanta is the capital of and the most populous city in the U.S. state of Georgia, with an estimated 2016 population of 472,522. Atlanta is the cultural and economic center of the Atlanta metropolitan area, home to 5,710,795 people and the ninth-largest metropolitan area in the United States. Atlanta is the county seat of Fulton County, and a small portion of the city extends eastward into DeKalb County.
+Doc 2(Title: "DeKalb County, Georgia") DeKalb County ( ) is a county in the U.S. state of Georgia. As of the 2010 census, the population was 691,893, making it Georgia's fourth-most populous county. Its county seat is Decatur.
+Doc 3(Title: "Van Tassell, Wyoming") Van Tassell is a town in Niobrara County, Wyoming, United States. The population was 15 at the 2010 census. It is the least populous town in the least populous county of the least populous state in the U.S.</information>
+
+
+--- MODEL ---
+<answer> 691,893 </answer>
+
+================================================================================
+

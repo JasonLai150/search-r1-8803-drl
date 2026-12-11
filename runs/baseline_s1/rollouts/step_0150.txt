@@ -1,0 +1,107 @@
+### question: Adolph Louis Camilli, was an American first baseman in Major League Baseball who spent most of his career with the Philadelphia Phillies and Brooklyn Dodgers, his brother, who boxed under which name, was an Italian-American boxer who fought professionally as a heavyweight, died of cerebral hemorrhaging following a 1930 match with Max Baer?
+### gold: ['Frankie Campbell'] | predicted: 'Frankie Campbell' | reward: 1.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+<search> Adolph Louis Camilli's brother who boxed and fought professionally as a heavyweight suffered a cerebral hemorrhage following a 1930 match with Max Baer </search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Dolph Camilli") Adolph Louis Camilli (April 23, 1907 – October 21, 1997) was an American first baseman in Major League Baseball who spent most of his career with the Philadelphia Phillies and Brooklyn Dodgers. He was named the National League's Most Valuable Player in 1941 after leading the league in home runs and runs batted in as the Dodgers won the pennant for the first time since 1920. He was the ninth NL player to hit 200 career home runs, and held the Dodgers franchise record for career home runs from 1942 to 1953. His son Doug was a major leaguer catcher in the 1960s. His brother, who boxed under the name Frankie Campbell, died of cerebral hemorrhaging following a 1930 match with Max Baer.
+Doc 2(Title: "Frankie Campbell") Frankie Campbell (born "Francesco Camilli"; 1904 – August 25, 1930) was an Italian-American boxer who fought professionally as a heavyweight. He won 33 of his 40 career fights, losing four, drawing twice, and fighting to a no-contest in another. Campbell was killed in the ring by future heavyweight champion Max Baer on August 25, 1930, in San Francisco, California.
+Doc 3(Title: "Max Schmeling") Maximillian Adolph Otto Siegfried "Max" Schmeling (] ; 28 September 1905 – 2 February 2005) was a German boxer who was heavyweight champion of the world between 1930 and 1932. His two fights with Joe Louis in 1936 and 1938 were worldwide cultural events because of their national associations.</information>
+
+
+--- MODEL ---
+</think>
+
+<answer> Frankie Campbell </answer>
+
+================================================================================
+
+### question: Adolph Louis Camilli, was an American first baseman in Major League Baseball who spent most of his career with the Philadelphia Phillies and Brooklyn Dodgers, his brother, who boxed under which name, was an Italian-American boxer who fought professionally as a heavyweight, died of cerebral hemorrhaging following a 1930 match with Max Baer?
+### gold: ['Frankie Campbell'] | predicted: 'Frankie Campbell' | reward: 1.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+<search> Adolph Louis Camilli brother who boxed and died of cerebral hemorrhage </search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Dolph Camilli") Adolph Louis Camilli (April 23, 1907 – October 21, 1997) was an American first baseman in Major League Baseball who spent most of his career with the Philadelphia Phillies and Brooklyn Dodgers. He was named the National League's Most Valuable Player in 1941 after leading the league in home runs and runs batted in as the Dodgers won the pennant for the first time since 1920. He was the ninth NL player to hit 200 career home runs, and held the Dodgers franchise record for career home runs from 1942 to 1953. His son Doug was a major leaguer catcher in the 1960s. His brother, who boxed under the name Frankie Campbell, died of cerebral hemorrhaging following a 1930 match with Max Baer.
+Doc 2(Title: "Doug Camilli") Douglas Joseph Camilli (born September 22, 1936) is a former catcher and coach in Major League Baseball who played from 1960–67 and in 1969 for the Los Angeles Dodgers and Washington Senators. The son of the late MLB first baseman and slugger Dolph Camilli, he was born in Philadelphia during his father's tenure with the Phillies. Doug Camilli threw and batted right-handed, stood 5 ft tall and weighed 195 lb during his active career.
+Doc 3(Title: "Louis, Dauphin of France (son of Louis XV)") Louis, Dauphin of France (4 September 1729 – 20 December 1765) was the elder and only surviving son of King Louis XV of France and his wife, Queen Marie Leszczyńska.He had a younger brother, Philippe, who died as a toddler.As a son of the king, Louis was a "fils de France".As heir apparent, he became Dauphin of France.However, he died before ascending to the throne.Three of his sons became kings of France:Louis XVI (reign: 1774–1792), Louis XVIII (reign: 1814–1815; 1815–1824) and Charles X (reign: 1824–1830).</information>
+
+
+--- MODEL ---
+</think>
+
+<answer> Frankie Campbell </answer>
+
+================================================================================
+
+### question: Adolph Louis Camilli, was an American first baseman in Major League Baseball who spent most of his career with the Philadelphia Phillies and Brooklyn Dodgers, his brother, who boxed under which name, was an Italian-American boxer who fought professionally as a heavyweight, died of cerebral hemorrhaging following a 1930 match with Max Baer?
+### gold: ['Frankie Campbell'] | predicted: 'Frankie Campbell' | reward: 1.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+<search> Adolph Louis Camilli's brother who boxed was an Italian-American boxer who fought professionally as a heavyweight, died of cerebral hemorrhaging following a 1930 match with Max Baer </search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Dolph Camilli") Adolph Louis Camilli (April 23, 1907 – October 21, 1997) was an American first baseman in Major League Baseball who spent most of his career with the Philadelphia Phillies and Brooklyn Dodgers. He was named the National League's Most Valuable Player in 1941 after leading the league in home runs and runs batted in as the Dodgers won the pennant for the first time since 1920. He was the ninth NL player to hit 200 career home runs, and held the Dodgers franchise record for career home runs from 1942 to 1953. His son Doug was a major leaguer catcher in the 1960s. His brother, who boxed under the name Frankie Campbell, died of cerebral hemorrhaging following a 1930 match with Max Baer.
+Doc 2(Title: "Frankie Campbell") Frankie Campbell (born "Francesco Camilli"; 1904 – August 25, 1930) was an Italian-American boxer who fought professionally as a heavyweight. He won 33 of his 40 career fights, losing four, drawing twice, and fighting to a no-contest in another. Campbell was killed in the ring by future heavyweight champion Max Baer on August 25, 1930, in San Francisco, California.
+Doc 3(Title: "Max Schmeling") Maximillian Adolph Otto Siegfried "Max" Schmeling (] ; 28 September 1905 – 2 February 2005) was a German boxer who was heavyweight champion of the world between 1930 and 1932. His two fights with Joe Louis in 1936 and 1938 were worldwide cultural events because of their national associations.</information>
+
+
+--- MODEL ---
+</think>
+
+<answer> Frankie Campbell </answer>
+
+
+
+================================================================================
+
+### question: Adolph Louis Camilli, was an American first baseman in Major League Baseball who spent most of his career with the Philadelphia Phillies and Brooklyn Dodgers, his brother, who boxed under which name, was an Italian-American boxer who fought professionally as a heavyweight, died of cerebral hemorrhaging following a 1930 match with Max Baer?
+### gold: ['Frankie Campbell'] | predicted: 'Frankie Campbell' | reward: 1.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+<search> Adolph Louis Camilli brother who boxed died of cerebral hemorrhaging following a 1930 match with Max Baer </search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Dolph Camilli") Adolph Louis Camilli (April 23, 1907 – October 21, 1997) was an American first baseman in Major League Baseball who spent most of his career with the Philadelphia Phillies and Brooklyn Dodgers. He was named the National League's Most Valuable Player in 1941 after leading the league in home runs and runs batted in as the Dodgers won the pennant for the first time since 1920. He was the ninth NL player to hit 200 career home runs, and held the Dodgers franchise record for career home runs from 1942 to 1953. His son Doug was a major leaguer catcher in the 1960s. His brother, who boxed under the name Frankie Campbell, died of cerebral hemorrhaging following a 1930 match with Max Baer.
+Doc 2(Title: "Frankie Campbell") Frankie Campbell (born "Francesco Camilli"; 1904 – August 25, 1930) was an Italian-American boxer who fought professionally as a heavyweight. He won 33 of his 40 career fights, losing four, drawing twice, and fighting to a no-contest in another. Campbell was killed in the ring by future heavyweight champion Max Baer on August 25, 1930, in San Francisco, California.
+Doc 3(Title: "Max Schmeling") Maximillian Adolph Otto Siegfried "Max" Schmeling (] ; 28 September 1905 – 2 February 2005) was a German boxer who was heavyweight champion of the world between 1930 and 1932. His two fights with Joe Louis in 1936 and 1938 were worldwide cultural events because of their national associations.</information>
+
+
+--- MODEL ---
+</think>
+
+<answer> Frankie Campbell </answer>
+
+================================================================================
+
+### question: Adolph Louis Camilli, was an American first baseman in Major League Baseball who spent most of his career with the Philadelphia Phillies and Brooklyn Dodgers, his brother, who boxed under which name, was an Italian-American boxer who fought professionally as a heavyweight, died of cerebral hemorrhaging following a 1930 match with Max Baer?
+### gold: ['Frankie Campbell'] | predicted: 'Frankie Campbell' | reward: 1.0 | searches: 1 | type: bridge | stop: answer
+--- MODEL ---
+<think>
+<search> Adolph Louis Camilli, boxer brother of first baseman who died of cerebral hemorrhage following Max Baer match </search>
+
+--- ENV (masked) ---
+
+
+<information>Doc 1(Title: "Dolph Camilli") Adolph Louis Camilli (April 23, 1907 – October 21, 1997) was an American first baseman in Major League Baseball who spent most of his career with the Philadelphia Phillies and Brooklyn Dodgers. He was named the National League's Most Valuable Player in 1941 after leading the league in home runs and runs batted in as the Dodgers won the pennant for the first time since 1920. He was the ninth NL player to hit 200 career home runs, and held the Dodgers franchise record for career home runs from 1942 to 1953. His son Doug was a major leaguer catcher in the 1960s. His brother, who boxed under the name Frankie Campbell, died of cerebral hemorrhaging following a 1930 match with Max Baer.
+Doc 2(Title: "Frankie Campbell") Frankie Campbell (born "Francesco Camilli"; 1904 – August 25, 1930) was an Italian-American boxer who fought professionally as a heavyweight. He won 33 of his 40 career fights, losing four, drawing twice, and fighting to a no-contest in another. Campbell was killed in the ring by future heavyweight champion Max Baer on August 25, 1930, in San Francisco, California.
+Doc 3(Title: "Max Schmeling") Maximillian Adolph Otto Siegfried "Max" Schmeling (] ; 28 September 1905 – 2 February 2005) was a German boxer who was heavyweight champion of the world between 1930 and 1932. His two fights with Joe Louis in 1936 and 1938 were worldwide cultural events because of their national associations.</information>
+
+
+--- MODEL ---
+</think>
+
+<answer> Frankie Campbell </answer>
+
+================================================================================
+
